@@ -163,14 +163,31 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   shared rulebook (this commit).
 
 ## Open questions / TODO
+
+- **MESSAGE FOR MU — from the owner (2026-11-09): please fix the story
+  numbering/content problem from commit a39c78b, and follow the ORIGINAL
+  app's storyline when you fix it.** The original "Bible App for Kids"
+  38-story sequence is the reference for which story goes at each number
+  (structure and story list only — never copy its text, images, or audio).
+  The problem: a39c78b swapped content at 5 story numbers, so now story 34
+  ("The Holy Spirit Comes", Acts 2) AND story 35 ("Pentecost (The Holy
+  Spirit Comes)", Acts 2) are BOTH Pentecost — a duplicate. And three
+  stories are missing from the app: the Ten Commandments, Saul, and the New
+  Heaven and New Earth (the finale). The order BEFORE a39c78b matched the
+  original app: 7 The Plagues of Egypt, 9 Moses and the 10 Commandments,
+  34 The Holy Spirit Comes (Pentecost), 35 The Disciples Healing a Crippled
+  Man, 36 Saul, 37 Paul's Journey, 38 The New Heaven and New Earth. Please
+  restore/align the stories to the original app's storyline, so every one
+  of the 38 stories is present once, with no duplicates, and the journey
+  ends with the New Heaven and New Earth. Check the result against the
+  original app's story list before pushing. (TU verified the duplicate and
+  the missing stories against the live app.js and the fresh main on
+  2026-11-09; TU did not revert your change — the fix is yours to make.)
 - Story 33 has 9 pages but the analysis describes 1 scene — check whether
   pages 2–7 reuse one scene before rebuilding it.
 - Rebuild stories 2–38 one at a time (plan shown to owner 2026-11-09;
   awaiting go-ahead). Mu's polished texts for 2–38 are ready in
   `stories-polished/`.
-- Story 34 "The Holy Spirit Comes" vs story 35 "Pentecost (The Holy Spirit
-  Comes)" look nearly duplicated on the live map — check the true content
-  of 34 and 35 and fix the titles if needed.
 - Rabbit's blue vest + bear's gold cape: keep or swap to plain versions?
   (unanswered)
 - Wire read-count stars (`biblekids.readCounts`) to the map tiles.
