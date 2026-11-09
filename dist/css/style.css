@@ -809,15 +809,15 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 56px;
-  height: 56px;
+  width: 64px;
+  height: 64px;
   border-radius: 50%;
   background: #FFFDF5;
   border: 3px solid #A9713F;
   box-shadow: 0 4px 12px rgba(74, 50, 38, 0.3);
   text-decoration: none;
   color: #4A3226;
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 800;
   line-height: 1;
   z-index: 2;
@@ -973,9 +973,9 @@ p {
 
 @media (max-width: 480px) {
   .map-stop {
-    width: 48px;
-    height: 48px;
-    font-size: 1.05rem;
+    width: 56px;
+    height: 56px;
+    font-size: 1.2rem;
   }
   .map-stop-pop .map-stop-medal {
     width: 88px;

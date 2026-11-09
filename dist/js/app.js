@@ -1700,18 +1700,16 @@ function smoothPath(pts) {
 }
 
 /* One big illustrated map: the background image IS the map. The 38
-   stations are numbered dots placed along the winding road in the
-   image, traced from the illustration (Creation garden -> Ark ->
-   Red Sea -> manger -> river bridge -> golden city), snaking in
-   S-curves. Tapping a dot opens that story; dragging the strip
-   travels along the map. */
+   stations are numbered dots placed along the dirt road in the image,
+   traced from the illustration left to right (Creation garden -> Ark ->
+   Red Sea -> manger -> river bridge -> golden city). Tapping a dot
+   opens that story; dragging the strip travels along the map. */
 const MAP_PATH = [
-  [0.02, 0.90], [0.14, 0.84], [0.26, 0.78], [0.30, 0.64],
-  [0.22, 0.50], [0.28, 0.38], [0.38, 0.31], [0.48, 0.31],
-  [0.56, 0.25], [0.66, 0.26], [0.74, 0.28], [0.82, 0.36],
-  [0.78, 0.48], [0.68, 0.55], [0.58, 0.63], [0.62, 0.75],
-  [0.74, 0.75], [0.82, 0.63], [0.86, 0.46], [0.88, 0.28],
-  [0.90, 0.14]
+  [0.02, 0.62], [0.08, 0.58], [0.16, 0.52], [0.24, 0.46],
+  [0.30, 0.40], [0.38, 0.37], [0.46, 0.35], [0.52, 0.36],
+  [0.56, 0.44], [0.54, 0.56], [0.48, 0.66], [0.38, 0.74],
+  [0.50, 0.82], [0.62, 0.78], [0.70, 0.70], [0.76, 0.62],
+  [0.83, 0.52], [0.89, 0.42], [0.94, 0.30], [0.97, 0.24]
 ];
 
 /* Sample n evenly spaced points (by arc length) along a polyline. */
@@ -1753,9 +1751,9 @@ function buildMap() {
 
   const H = (wrap && wrap.clientHeight) || 500;
   const N = STORIES.length;
-  // The background image is 1920x1280 (3:2); the strip is exactly as
+  // The background image is 2736x912 (3:1); the strip is exactly as
   // wide as the image at this height.
-  const W = Math.round(H * 1.5);
+  const W = Math.round(H * 3);
   const pathPx = MAP_PATH.map(([fx, fy]) => ({ x: fx * W, y: fy * H }));
   const pts = samplePath(pathPx, N);
 
@@ -1797,14 +1795,15 @@ function buildMap() {
 
   // Labels, placed clear of the dots.
   if (startEl) {
-    // Above the first dot: the road leaves up-right, so above is clear.
+    // Below the first dot: the road leaves up-right, so below is clear.
     startEl.style.left = Math.max(pts[0].x, 70).toFixed(1) + 'px';
-    startEl.style.top = (pts[0].y - 88).toFixed(1) + 'px';
+    startEl.style.top = (pts[0].y + 42).toFixed(1) + 'px';
   }
   if (waymarkerEl) {
-    // New Testament begins at story 20 (the manger): high above the dots.
+    // New Testament begins at story 20 (the manger): high above the dots,
+    // clear of the hover medal (which reaches 52px above the dot).
     waymarkerEl.style.left = pts[19].x.toFixed(1) + 'px';
-    waymarkerEl.style.top = (pts[19].y - 88).toFixed(1) + 'px';
+    waymarkerEl.style.top = (pts[19].y - 104).toFixed(1) + 'px';
   }
   if (endEl) {
     // Above the last dot, at the golden city.
