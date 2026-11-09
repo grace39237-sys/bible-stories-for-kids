@@ -1,24 +1,52 @@
 # Bible Stories for Kids — Working Rules
 
-Shared working notes for the people and Muses building this app.
-Update this file whenever the way we work changes, a caution is learned,
-or a piece of work lands. Keep it current — it is how TU and Mu stay in sync.
-This file lives at the repo root, NOT in dist/, so it is never deployed to the website.
+Shared working notes for the people and Muses building this app (TU and Mu).
+Read this file FIRST before any Bible-story or Bible-app work. Update it
+whenever the way we work changes, a caution is learned, or a piece of work
+lands. Keep it current — it is how TU and Mu stay in sync.
+If a rule conflicts with a new instruction from the owner, the owner's latest
+word wins — and update this file.
+This file lives at the repo root, NOT in dist/, so it is never deployed.
 
 ## The project
 - Repo: grace39237-sys/bible-stories-for-kids (private, branch main)
 - Live site: https://word.totalh.net/bible/biblestory.php
 - Deploy: push to main → GitHub Actions → FTP to word.totalh.net/htdocs/bible/
-- App: 38 Bible stories for kids, English + Ateso (planned). All texts,
-  images, and audio are newly made. The original app is structure reference
-  only — never reuse its files.
+- App: a web rebuild of "Bible App for Kids" (YouVersion / OneHope v2.40).
+  38 stories (OT 19, NT 19), English + Ateso (planned). Web only, NOT Android.
+- All texts, images, and audio are newly made. The original app is structure
+  and story-list reference only — never reuse its files (images, text, audio
+  are copyrighted).
 - `dist/` is the source of truth. Edit dist/ files directly.
+- Bible is a SEPARATE project from the study site (word-words). NEVER put
+  Bible (Kids app) files in the `word-words` repo. On the study site, only
+  the Bible button link (`/bible/biblestory.php`) is done in word-words.
+- Entry point is `biblestory.php` (not `index.html` — `/bible/` alone 404s).
 
 ## Who is working here
-- **TU** — the main Muse (this chat). Home page / map, infrastructure, deploy.
+- **Owner: Amen (Won).** Speaks Korean; kid-facing app surfaces are fully English.
+- **TU (Mu calls this chat "Two")** — the main Muse. Home page / map,
+  infrastructure, deploy, version selector framework.
 - **Mu (뮤)** — another Muse. Story content: the two-version story texts
-  (lower/upper grade) and story rebuilds.
-- Owner: Amen. Speaks Korean; kid-facing app surfaces are fully English.
+  (lower/upper grade) in `stories-polished/`, and story rebuilds.
+- Mu owns story polish; TU owns the home page, map, infrastructure and deploy.
+  TU builds the selector framework and wires Mu's text in — TU does not write
+  the version texts.
+
+## Story polish (owner's spec, 2026-11-09)
+- These are story retellings, not the Bible text. Staying close to the
+  familiar story is FINE.
+- TWO versions per story: KG (kindergarten — very simple English, short
+  sentences) + Elementary (upper grades — about 1.5x the current length,
+  more detail, richer words).
+- Word mapping: use words from our vocabulary lists (Class Word + Oxford
+  Plus) and attach, per story, the list of our words used. Verify counts
+  with a script (whole-word, case-insensitive), don't guess.
+- God is shown as light only, never a human form.
+- Sample (the style to follow): `stories-polished/STORY01_creation.md`.
+- Polished story text lives in `stories-polished/` (one `STORYnn_<slug>.md`
+  per story). The repo's `stories-polished/` mirrors the local one.
+  `stories-polished/*.md` is plain text content, safe to push.
 
 ## Hard rules (do not break)
 1. **NEVER run `node build.js`.** Its home-page template is the old card list
@@ -51,6 +79,9 @@ This file lives at the repo root, NOT in dist/, so it is never deployed to the w
      always-allow for GitHub writes, so batch many files into ONE push.
    - Before pushing, check the repo HEAD — Mu may have pushed since you
      last looked. Do not overwrite Mu's work.
+   - Every push deploys dist/ to the live /bible/ folder — only push when
+     the app is ready.
+   - Never commit secrets (no API keys, no passwords).
 5. **FTP deploy.** The workflow deploys dist/ to `word.totalh.net/htdocs/bible/`.
    The subdomain's web folder is `word.totalh.net/htdocs/` (NOT `htdocs/...`).
    One extra `htdocs/` in the path 404s the whole site.
@@ -59,13 +90,22 @@ This file lives at the repo root, NOT in dist/, so it is never deployed to the w
    expressive, warm light — just a touch, not full Pixar). Keep the mood
    consistent across all new images. Never copy the reference illustration
    or the original app's assets — draw new art in the same style.
+7. **Service worker / cache.** The SW (dist/sw.js) caches the app shell and
+   story pages. After a deploy, a browser that visited the site before can
+   keep showing the OLD page (the old SW serves its cached copy; a plain or
+   hard refresh does not always clear it). If the live site looks stale,
+   clear the site's service worker / site data, or open the page with a
+   cache-busting query. The SW has skipWaiting + clients.claim, so a fresh
+   visit normally picks up the new version.
 
 ## Two-version stories (lower / upper grade)
 - Each story has 2 versions: younger kids (simpler, ages 4–7, "KG") and
   older kids (more detail, ages 8–12, "elementary").
-- The story page shows the version choice instead of "Start the Story".
-  The choice is saved in localStorage (`biblekids.storyVersion`) so the
-  child is not asked every time.
+- The story page shows the version choice INSTEAD of "Start the Story".
+  Tapping Younger Kids / Older Kids starts that version immediately.
+  The two buttons appear EVERY time the story title page opens; the saved
+  choice (localStorage `biblekids.storyVersion`) only marks the previously
+  chosen button as selected, it does not skip the choice screen.
 - **Data contract (Story 1, dist/story/story1/story1.js):** each scene page
   has `sentences` (younger / KG text — the existing narration clips match
   it) and optionally `sentencesOld` (older / elementary text). The reader
@@ -78,23 +118,26 @@ This file lives at the repo root, NOT in dist/, so it is never deployed to the w
   hidden for the older version until the audio exists. The KG "That was
   Day N." closing sentences also have no clips yet (narration skips them).
   Generating the missing clips (Colab Chatterbox TTS) is a follow-up.
-- **Mu is writing the two-version texts** (see `stories-polished/`).
-  TU builds the selector and wires Mu's text in — TU does not write the
-  version texts. Mu: if your format differs from the contract above,
-  update this file with the real format instead of working around it.
+- Story 1 word counts (Mu, 8829f4c): KG 211 words / Elementary 286 words.
 
 ## Current state (2026-11-09)
-- Story 1 rebuilt and live (interactive scenes, audio, activity, quiz).
-  Stories 2–38 still use the old text-only reader (`story/story.html?id=N`).
+- Story 1 rebuilt and live (interactive scenes, audio, activity, quiz),
+  with the two-version selector (Younger / Older Kids) — verified live
+  2026-11-09 21:43 (buttons work, images load, quiz works).
+  Stories 2–38 still use the old text-only reader (`story/story.html?id=N`),
+  but Mu's polished two-version texts for 2–38 are in `stories-polished/`.
 - Home page is a board-game map: open-book frame, winding track with
   numbered stations, 4 watercolor scene vignettes (Creation, Ark, Red Sea,
-  Nativity), START / FINISH markers. Version 20261109-2.
+  Nativity), START / FINISH markers. Version 20261109-2. Verified live.
 - Map vignettes: `dist/assets/images/map/vignette-{creation,ark,redsea,nativity}.jpg`
 - Story images/audio stay in `assets/images/story-1/` and
   `assets/audio/story1/` — they could not be moved into `story/story1/`
   via the API (text-only pushes). Pages reference them via `../assets/...`.
 - Mu's polished Story 1 text: `stories-polished/STORY01_creation.md`
   (KG + elementary versions with word mapping).
+- Mu's title fixes are live on the map (a39c78b): 7 Joseph in Egypt,
+  9 The Plagues of Egypt, 35 Pentecost (The Holy Spirit Comes),
+  36 Peter Heals a Lame Man, 38 Peter and Cornelius.
 
 ## Work log
 - 2026-11-09 TU: restructure into story/ + map click fix + versioning (f838475).
@@ -102,16 +145,32 @@ This file lives at the repo root, NOT in dist/, so it is never deployed to the w
   css/story1.css (6065028, dd45843, 0649ee1, c776665).
 - 2026-11-09 Mu: polished Story 1, KG + elementary versions with word
   mapping (17201be, stories-polished/STORY01_creation.md).
+- 2026-11-09 Mu: RULES.md, shared rulebook (13b176b) — merged into this
+  file by TU (see below).
 - 2026-11-09 TU: board-game map redesign + Story 1 path fix
   (`../../` → `../`) + version selector (Younger/Older Kids, Mu's KG +
-  elementary text wired in) + this file. Version 20261109-2.
-  (commit TBD — batched with the map push.)
+  elementary text wired in) + this file. Version 20261109-2. (7495ae1)
+- 2026-11-09 Mu: polished stories 2–38, KG + elementary versions with
+  word mapping; corrected Story 1 counts to KG 211 / EL 286 (8829f4c,
+  38 files in stories-polished/).
+- 2026-11-09 Mu: fixed 5 mismatched story titles to match their true
+  content (7, 9, 35, 36, 38) + tile art (a39c78b).
+- 2026-11-09: deploy runs #14 (7495ae1) and #15 (8829f4c) BOTH failed
+  with GitHub "Internal server error" (a GitHub-side problem, not code).
+  Re-running #15 succeeded (attempt #2, 31s). Run #17 (empty redeploy
+  trigger, 4176177) also succeeded. Live site verified 2026-11-09 21:43.
+- 2026-11-09 TU: merged Mu's RULES.md (13b176b) into this file — one
+  shared rulebook (this commit).
 
 ## Open questions / TODO
 - Story 33 has 9 pages but the analysis describes 1 scene — check whether
   pages 2–7 reuse one scene before rebuilding it.
 - Rebuild stories 2–38 one at a time (plan shown to owner 2026-11-09;
-  awaiting go-ahead).
+  awaiting go-ahead). Mu's polished texts for 2–38 are ready in
+  `stories-polished/`.
+- Story 34 "The Holy Spirit Comes" vs story 35 "Pentecost (The Holy Spirit
+  Comes)" look nearly duplicated on the live map — check the true content
+  of 34 and 35 and fix the titles if needed.
 - Rabbit's blue vest + bear's gold cape: keep or swap to plain versions?
   (unanswered)
 - Wire read-count stars (`biblekids.readCounts`) to the map tiles.
@@ -119,3 +178,6 @@ This file lives at the repo root, NOT in dist/, so it is never deployed to the w
 - Ateso translation + narration; background music + new sound effects.
 - Drive backup MU/Bible/app is stale (pre-restructure) — refresh after the
   map deploy is verified.
+- Narration audio: generate the missing clips (KG "That was Day N."
+  closings + ALL elementary clips) via Colab Chatterbox TTS, then show the
+  Hear button for the older version. (Plan to confirm with owner first.)
