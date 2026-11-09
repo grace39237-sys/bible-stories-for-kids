@@ -1,7 +1,7 @@
-const CACHE_NAME = 'bible-stories-v1';
+const CACHE_NAME = 'bible-stories-v2';
 const urlsToCache = [
   '/',
-  '/index.html',
+  '/biblestory.php',
   '/story.html',
   '/css/style.css',
   '/js/app.js',

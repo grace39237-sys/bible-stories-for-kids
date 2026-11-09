@@ -918,7 +918,7 @@ function renderPage(pageIdx) {
     els.sceneText.innerHTML = `<h1>${page.title}</h1><p>${page.text}</p><div class="end-buttons"><button id="play-again-btn" class="btn-primary">Play Again</button><button id="try-activity-btn" class="btn-secondary">Try the Activity</button><button id="back-stories-btn" class="btn-secondary">Back to Stories</button></div>`;
     document.getElementById('play-again-btn')?.addEventListener('click', () => goToPage(0));
     document.getElementById('try-activity-btn')?.addEventListener('click', () => showActivity());
-    document.getElementById('back-stories-btn')?.addEventListener('click', () => window.location.href = 'index.html');
+    document.getElementById('back-stories-btn')?.addEventListener('click', () => window.location.href = 'biblestory.php');
     if (els.hearBtn) els.hearBtn.style.display = 'none';
   } else {
     els.textPanel.classList.add('subtitle-mode');

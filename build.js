@@ -1788,7 +1788,7 @@ if ('serviceWorker' in navigator) {
 fs.writeFileSync('dist/js/app.js', js);
 console.log('Generated JavaScript');
 
-// Generate index.html
+// Generate biblestory.php
 const oldTestamentStories = stories.filter(s => s.testament === 'old');
 const newTestamentStories = stories.filter(s => s.testament === 'new');
 
@@ -1834,7 +1834,7 @@ const indexHtml = `<!DOCTYPE html>
 <body>
   <header class="header" role="banner">
     <div class="header-inner">
-      <a href="index.html" class="logo" aria-label="Bible Stories for Kids - Home">
+      <a href="biblestory.php" class="logo" aria-label="Bible Stories for Kids - Home">
         <div class="logo-icon" aria-hidden="true">📖</div>
         <span class="logo-text">Bible Stories for Kids</span>
       </a>
@@ -1898,8 +1898,8 @@ const indexHtml = `<!DOCTYPE html>
 </body>
 </html>`;
 
-fs.writeFileSync('dist/index.html', indexHtml);
-console.log('Generated index.html');
+fs.writeFileSync('dist/biblestory.php', indexHtml);
+console.log('Generated biblestory.php');
 
 // Generate story.html
 const storyHtml = `<!DOCTYPE html>
@@ -1919,7 +1919,7 @@ const storyHtml = `<!DOCTYPE html>
 <body>
   <header class="header" role="banner">
     <div class="header-inner">
-      <a href="index.html" class="logo" aria-label="Bible Stories for Kids - Home">
+      <a href="biblestory.php" class="logo" aria-label="Bible Stories for Kids - Home">
         <div class="logo-icon" aria-hidden="true">📖</div>
         <span class="logo-text">Bible Stories for Kids</span>
       </a>
@@ -2000,7 +2000,7 @@ const manifest = {
   name: "Bible Stories for Kids",
   short_name: "Bible Kids",
   description: "38 cheerful Bible stories with illustrations and quizzes for children ages 4-10",
-  start_url: "/index.html",
+  start_url: "/biblestory.php",
   display: "standalone",
   background_color: "#FFFDF5",
   theme_color: "#4A90D9",
@@ -2048,10 +2048,10 @@ fs.writeFileSync('dist/assets/images/icon-192.svg', icon192);
 fs.writeFileSync('dist/assets/images/icon-512.svg', icon512);
 
 // Generate service worker
-const sw = `const CACHE_NAME = 'bible-stories-v1';
+const sw = `const CACHE_NAME = 'bible-stories-v2';
 const urlsToCache = [
   '/',
-  '/index.html',
+  '/biblestory.php',
   '/story.html',
   '/css/style.css',
   '/js/app.js',
