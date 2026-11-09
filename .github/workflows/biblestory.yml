@@ -18,4 +18,4 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./dist/
-          server-dir: htdocs/word.totalh.net/htdocs/bible/
+          server-dir: word.totalh.net/htdocs/bible/
