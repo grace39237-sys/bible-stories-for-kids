@@ -697,30 +697,26 @@ p {
 }
 
 /* ===== Story map home =====
-   A winding trail across a parchment map, travelled sideways.
-   One bold element: the path. Everything else is quiet: round
-   medallions, small cream signs, soft edge fades that hint at more. */
+   One big picture fills the whole screen: the map IS the page.
+   Numbered dots sit on the road; hovering one grows it into the
+   original big medal with its cover art and title. */
 .map-viewport {
   position: relative;
   background: #7A4A21;
-  padding: 12px;
-  border-radius: 22px;
-  box-shadow: 0 12px 32px rgba(74, 50, 38, 0.35), inset 0 0 0 3px #C98F2E;
+  padding: 0;
 }
 
 .map-wrap {
   overflow-x: auto;
   overflow-y: hidden;
-  height: calc(100dvh - 330px);
-  min-height: 440px;
-  max-height: 620px;
+  height: calc(100dvh - 64px);
+  min-height: 480px;
   scrollbar-width: thin;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;
   touch-action: pan-x pan-y;
   cursor: grab;
   background: #FFF6DC;
-  border-radius: 12px;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -750,8 +746,8 @@ p {
 /* Soft fades at the travel edges: shown only when there is more to see. */
 .map-edge-fade {
   position: absolute;
-  top: 12px;
-  bottom: 12px;
+  top: 0;
+  bottom: 0;
   width: 84px;
   pointer-events: none;
   z-index: 5;
@@ -760,12 +756,12 @@ p {
 }
 
 .map-edge-fade.left {
-  left: 12px;
+  left: 0;
   background: linear-gradient(to right, rgba(255, 246, 220, 0.95), rgba(255, 246, 220, 0));
 }
 
 .map-edge-fade.right {
-  right: 12px;
+  right: 0;
   background: linear-gradient(to left, rgba(255, 246, 220, 0.95), rgba(255, 246, 220, 0));
 }
 
@@ -813,15 +809,15 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   background: #FFFDF5;
   border: 3px solid #A9713F;
   box-shadow: 0 4px 12px rgba(74, 50, 38, 0.3);
   text-decoration: none;
   color: #4A3226;
-  font-size: 1rem;
+  font-size: 1.2rem;
   font-weight: 800;
   line-height: 1;
   z-index: 2;
@@ -834,34 +830,103 @@ p {
 .map-stop:hover,
 .map-stop:active,
 .map-stop:focus-visible {
-  transform: translate(-50%, -50%) scale(1.14);
-  box-shadow: 0 8px 18px rgba(74, 50, 38, 0.38);
+  z-index: 6;
 }
 
-/* Story title tooltip on hover / keyboard focus. */
-.map-stop::after {
-  content: attr(data-title);
+/* Hover: the dot grows into the original big medal with its cover
+   art and title. The popover never blocks the tap (pointer-events
+   none) and never shifts the layout (position absolute). */
+.map-stop-pop {
   position: absolute;
-  bottom: calc(100% + 8px);
   left: 50%;
-  transform: translateX(-50%) translateY(4px);
-  background: #4A3226;
-  color: #FFFDF5;
-  font-size: 0.8rem;
-  font-weight: 700;
-  padding: 4px 10px;
-  border-radius: 9999px;
-  white-space: nowrap;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.4);
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.15s ease, transform 0.15s ease;
-  z-index: 3;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: opacity 0.18s ease, transform 0.18s ease;
 }
 
-.map-stop:hover::after,
-.map-stop:focus-visible::after {
+.map-stop:hover .map-stop-pop,
+.map-stop:focus-visible .map-stop-pop {
   opacity: 1;
-  transform: translateX(-50%) translateY(0);
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.map-stop-pop .map-stop-medal {
+  display: block;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: #FFFDF5;
+  border: 5px solid #FFFDF5;
+  box-shadow: 0 10px 26px rgba(74, 50, 38, 0.4);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.map-stop-pop .map-stop-medal img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.map-stop-pop .map-stop-medal .map-stop-num-fallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #4A90D9;
+  background: #EAF3FC;
+}
+
+.map-stop.img-missing .map-stop-medal img {
+  display: none;
+}
+
+.map-stop.img-missing .map-stop-medal .map-stop-num-fallback {
+  display: flex;
+}
+
+.map-stop-pop .map-stop-sign {
+  margin-top: 8px;
+  background: #FFFDF5;
+  border: 2px solid #E3D3AC;
+  border-radius: 12px;
+  padding: 6px 12px 7px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(74, 50, 38, 0.25);
+  max-width: 200px;
+  white-space: normal;
+}
+
+.map-stop-pop .map-stop-title {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #4A3226;
+}
+
+.map-stop-pop .map-stop-stars {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  line-height: 1;
+  color: #E9A93F;
+  letter-spacing: 1px;
+  min-height: 0.85rem;
+}
+
+.map-stop-pop .map-stop-stars:empty {
+  display: none;
 }
 
 .map-start {
@@ -895,31 +960,28 @@ p {
 .map-end {
   position: absolute;
   transform: translateX(-50%);
-  width: 340px;
-  text-align: center;
   z-index: 2;
-}
-
-.map-end-title {
-  font-size: 1.1rem;
-  font-weight: 800;
-  color: #FFFDF5;
   background: #B4762A;
-  padding: 6px 16px;
-  border-radius: var(--radius-full);
-  display: inline-block;
-}
-
-.map-end-text {
+  color: #FFFDF5;
+  font-weight: 800;
   font-size: 1rem;
-  color: #6B5847;
-  margin-top: 0.25rem;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  box-shadow: 0 3px 10px rgba(74, 50, 38, 0.25);
+  white-space: nowrap;
 }
 
 @media (max-width: 480px) {
   .map-stop {
-    width: 40px;
-    height: 40px;
-    font-size: 0.95rem;
+    width: 48px;
+    height: 48px;
+    font-size: 1.05rem;
+  }
+  .map-stop-pop .map-stop-medal {
+    width: 88px;
+    height: 88px;
+  }
+  .map-stop-pop .map-stop-sign {
+    max-width: 160px;
   }
 }
