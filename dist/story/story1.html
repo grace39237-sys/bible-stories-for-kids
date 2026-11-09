@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Creation of the World - Bible Stories for Kids</title>
-  <link rel="stylesheet" href="../css/style.css?v=20261109-10">
-  <link rel="stylesheet" href="story1/story1.css?v=20261109-10">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-11">
+  <link rel="stylesheet" href="story1/story1.css?v=20261109-11">
 </head>
 <body>
   <header class="app-header">
@@ -20,6 +20,9 @@
     <button id="activity-btn" class="activity-btn" aria-label="Open activity">🎨 Activity</button>
     <button id="fullscreen-btn" class="fullscreen-btn" aria-label="Toggle fullscreen">⛶ Fullscreen</button>
   </header>
+  <!-- In fullscreen the header is hidden (it covers too much on
+       mobile), so this small floating button is the way out. -->
+  <button id="fullscreen-exit-btn" class="fullscreen-exit-btn" aria-label="Exit fullscreen">✕</button>
 
   <main>
     <div id="stage" class="stage" role="img" aria-label="Story scene">
@@ -61,6 +64,6 @@
 
   <div id="selftest" class="selftest" hidden></div>
 
-  <script src="story1/story1.js?v=20261109-10"></script>
+  <script src="story1/story1.js?v=20261109-11"></script>
 </body>
 </html>

@@ -1463,6 +1463,8 @@ function bindEvents() {
   els.nextBtn.addEventListener('click', goNext);
   els.activityBtn.addEventListener('click', showActivity);
   els.fullscreenBtn.addEventListener('click', toggleFullscreen);
+  const exitBtn = document.getElementById('fullscreen-exit-btn');
+  if (exitBtn) exitBtn.addEventListener('click', toggleFullscreen);
   document.addEventListener('fullscreenchange', updateFullscreenBtn);
   els.audioToggleBtn.addEventListener('click', () => setAudioOn(!state.audioOn));
   els.autoAdvanceToggleBtn.addEventListener('click', () => setAutoAdvance(!state.autoAdvance));

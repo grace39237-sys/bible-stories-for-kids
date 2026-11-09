@@ -368,7 +368,27 @@
   border-radius: 0;
   box-shadow: none;
 }
-:fullscreen .app-header, :-webkit-full-screen .app-header { flex-shrink: 0; }
+/* In fullscreen the header is hidden: on mobile it covers too much
+   of the scene. A small floating ✕ stays visible as the way out. */
+:fullscreen .app-header, :-webkit-full-screen .app-header { display: none; }
+.fullscreen-exit-btn {
+  display: none;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 60;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+:fullscreen .fullscreen-exit-btn, :-webkit-full-screen .fullscreen-exit-btn { display: flex; }
 :fullscreen .page-nav, :-webkit-full-screen .page-nav { flex-shrink: 0; margin-bottom: 8px; }
 :fullscreen .page-nav .nav-btn, :-webkit-full-screen .page-nav .nav-btn { background: rgba(74, 144, 217, 0.9); }
 

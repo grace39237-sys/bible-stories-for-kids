@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bible-stories-20261109-10';
+const CACHE_NAME = 'bible-stories-20261109-11';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
@@ -40,6 +40,25 @@ self.addEventListener('activate', event => {
 });
 
 self.addEventListener('fetch', event => {
+  const url = new URL(event.request.url);
+  const isHtml = event.request.mode === 'navigate'
+    || url.pathname.endsWith('.php')
+    || url.pathname.endsWith('.html');
+  // HTML pages are always fresh from the network (fall back to cache
+  // offline): otherwise a cached old page keeps referencing old
+  // versioned CSS/JS and new releases never show up.
+  if (isHtml) {
+    event.respondWith(
+      fetch(event.request).then(response => {
+        if (response && response.status === 200) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        }
+        return response;
+      }).catch(() => caches.match(event.request))
+    );
+    return;
+  }
   event.respondWith(
     caches.match(event.request)
       .then(response => {
