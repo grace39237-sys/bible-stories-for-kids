@@ -702,6 +702,10 @@ p {
    medallions, small cream signs, soft edge fades that hint at more. */
 .map-viewport {
   position: relative;
+  background: #7A4A21;
+  padding: 12px;
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(74, 50, 38, 0.35), inset 0 0 0 3px #C98F2E;
 }
 
 .map-wrap {
@@ -715,7 +719,8 @@ p {
   overscroll-behavior-x: contain;
   touch-action: pan-x pan-y;
   cursor: grab;
-  background: #F6EBCF;
+  background: #FFF6DC;
+  border-radius: 12px;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -745,8 +750,8 @@ p {
 /* Soft fades at the travel edges: shown only when there is more to see. */
 .map-edge-fade {
   position: absolute;
-  top: 0;
-  bottom: 0;
+  top: 12px;
+  bottom: 12px;
   width: 84px;
   pointer-events: none;
   z-index: 5;
@@ -755,13 +760,13 @@ p {
 }
 
 .map-edge-fade.left {
-  left: 0;
-  background: linear-gradient(to right, rgba(246, 235, 207, 0.95), rgba(246, 235, 207, 0));
+  left: 12px;
+  background: linear-gradient(to right, rgba(255, 246, 220, 0.95), rgba(255, 246, 220, 0));
 }
 
 .map-edge-fade.right {
-  right: 0;
-  background: linear-gradient(to left, rgba(246, 235, 207, 0.95), rgba(246, 235, 207, 0));
+  right: 12px;
+  background: linear-gradient(to left, rgba(255, 246, 220, 0.95), rgba(255, 246, 220, 0));
 }
 
 .map-viewport:not(.at-start) .map-edge-fade.left {
@@ -774,11 +779,27 @@ p {
 
 .map {
   position: relative;
-  background: #F6EBCF;
+  background: #FFF6DC;
   height: 100%;
   overflow: hidden;
-  border-top: 3px solid #E3D3AC;
-  border-bottom: 3px solid #E3D3AC;
+  border-top: 3px solid #E8C97A;
+  border-bottom: 3px solid #E8C97A;
+}
+
+#map-vignettes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.map-vignette {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 6px solid #FFFDF5;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(74, 50, 38, 0.3);
+  display: block;
 }
 
 #map-svg {
@@ -912,6 +933,13 @@ p {
   display: none;
 }
 
+.map-start {
+  background: #3E7D32;
+  border: 3px solid #FFFDF5;
+  font-size: 1rem;
+  padding: 8px 16px;
+}
+
 .map-start,
 .map-waymarker {
   position: absolute;
@@ -942,9 +970,13 @@ p {
 }
 
 .map-end-title {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
   font-weight: 800;
-  color: #4A3226;
+  color: #FFFDF5;
+  background: #B4762A;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  display: inline-block;
 }
 
 .map-end-text {

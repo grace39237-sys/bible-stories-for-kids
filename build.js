@@ -1920,13 +1920,13 @@ const storyHtml = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-2">
+  <link rel="manifest" href="../manifest.json?v=20261109-2">
 </head>
 <body>
   <header class="header" role="banner">
     <div class="header-inner">
-      <a href="biblestory.php" class="logo" aria-label="Bible Stories for Kids - Home">
+      <a href="../biblestory.php" class="logo" aria-label="Bible Stories for Kids - Home">
         <div class="logo-icon" aria-hidden="true">📖</div>
         <span class="logo-text">Bible Stories for Kids</span>
       </a>
@@ -1995,7 +1995,7 @@ const storyHtml = `<!DOCTYPE html>
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="../js/app.js?v=20261109-2"></script>
 </body>
 </html>`;
 
@@ -2055,7 +2055,7 @@ fs.writeFileSync('dist/assets/images/icon-192.svg', icon192);
 fs.writeFileSync('dist/assets/images/icon-512.svg', icon512);
 
 // Generate service worker
-const sw = `const CACHE_NAME = 'bible-stories-20261109-1';
+const sw = `const CACHE_NAME = 'bible-stories-20261109-2';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
@@ -2066,7 +2066,11 @@ const urlsToCache = [
   '/bible/manifest.json',
   '/bible/assets/images/favicon.svg',
   '/bible/assets/images/icon-192.svg',
-  '/bible/assets/images/icon-512.svg'
+  '/bible/assets/images/icon-512.svg',
+  '/bible/assets/images/map/vignette-creation.jpg',
+  '/bible/assets/images/map/vignette-ark.jpg',
+  '/bible/assets/images/map/vignette-redsea.jpg',
+  '/bible/assets/images/map/vignette-nativity.jpg'
 ];
 
 for (let i = 1; i <= 38; i++) {

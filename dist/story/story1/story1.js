@@ -7,7 +7,7 @@ const STORY1 = {
     {
       id: 'title',
       type: 'title',
-      bg: '../../assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg',
+      bg: '../assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg',
       title: 'Creation of the World',
       subtitle: 'Genesis 1–2',
       narrationId: 'title',
@@ -19,7 +19,7 @@ const STORY1 = {
     {
       id: 'scene0',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s0-beach.jpg',
+      bg: '../assets/images/story-1/bg-s0-beach.jpg',
       narrationId: 's0',
       sentences: [
         "Look at our beautiful world!",
@@ -28,14 +28,14 @@ const STORY1 = {
         "Let's go back to the very beginning."
       ],
       layers: [
-        {id: 'elephant', src: '../../assets/images/story-1/cut-elephant.png', left: '20%', bottom: '5%', width: '22%', idle: 'bob', tap: 'bounce'},
-        {id: 'rhino', src: '../../assets/images/story-1/cut-s0-rhino.png', left: '3%', bottom: '12%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'giraffe', src: '../../assets/images/story-1/cut-s0-giraffe.png', right: '4%', bottom: '2%', width: '14%', idle: 'bob', tap: 'bounce'},
-        {id: 'monkey', src: '../../assets/images/story-1/cut-s0-monkey.png', right: '9%', top: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'pelican', src: '../../assets/images/story-1/cut-s0-pelican.png', left: '46%', top: '8%', width: '14%', idle: 'orbit', tap: 'bounce', path: true},
-        {id: 'dolphin', src: '../../assets/images/story-1/cut-s0-dolphin.png', left: '56%', bottom: '32%', width: '16%', idle: 'swim', tap: 'bounce'},
-        {id: 'fish', src: '../../assets/images/story-1/cut-s0-fish.png', left: '40%', bottom: '34%', width: '10%', idle: 'swim', tap: 'bounce'},
-        {id: 'turtle', src: '../../assets/images/story-1/cut-s0-turtle.png', left: '42%', bottom: '6%', width: '12%', idle: 'bob', tap: 'bounce'}
+        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '20%', bottom: '5%', width: '22%', idle: 'bob', tap: 'bounce'},
+        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', left: '3%', bottom: '12%', width: '16%', idle: 'bob', tap: 'bounce'},
+        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', right: '4%', bottom: '2%', width: '14%', idle: 'bob', tap: 'bounce'},
+        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '9%', top: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
+        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '46%', top: '8%', width: '14%', idle: 'orbit', tap: 'bounce', path: true},
+        {id: 'dolphin', src: '../assets/images/story-1/cut-s0-dolphin.png', left: '56%', bottom: '32%', width: '16%', idle: 'swim', tap: 'bounce'},
+        {id: 'fish', src: '../assets/images/story-1/cut-s0-fish.png', left: '40%', bottom: '34%', width: '10%', idle: 'swim', tap: 'bounce'},
+        {id: 'turtle', src: '../assets/images/story-1/cut-s0-turtle.png', left: '42%', bottom: '6%', width: '12%', idle: 'bob', tap: 'bounce'}
       ],
       collectStar: true,
       starPos: {left: '90%', top: '8%'}
@@ -44,14 +44,25 @@ const STORY1 = {
     {
       id: 'scene1',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s1-light.jpg',
-      bgAlt: '../../assets/images/story-1/bg-s1-dark.jpg',
+      bg: '../assets/images/story-1/bg-s1-light.jpg',
+      bgAlt: '../assets/images/story-1/bg-s1-dark.jpg',
       narrationId: 's1',
       sentences: [
         "In the beginning, there was only darkness.",
         "Then God said, 'Let there be light!'",
         "And the light came.",
-        "God called the light Day, and the dark Night."
+        "God called the light Day, and the dark Night.",
+        "That was Day 1."
+      ],
+      sentencesOld: [
+        "In the beginning, there was nothing but darkness.",
+        "The world was empty and quiet.",
+        "Then God spoke.",
+        "\"Let there be light!\" He said.",
+        "And suddenly, light shone everywhere!",
+        "God saw that the light was good.",
+        "He called the light Day, and the darkness Night.",
+        "That was the first day."
       ],
       layers: [],
       collectStar: true,
@@ -62,16 +73,22 @@ const STORY1 = {
     {
       id: 'scene2',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s2-sky.jpg',
+      bg: '../assets/images/story-1/bg-s2-sky.jpg',
       narrationId: 's2',
       sentences: [
         "Then God made the sky.",
-        "He put the waters above and the waters below, and the sky in between."
+        "He put the waters above and the waters below, and the sky in between.",
+        "That was Day 2."
+      ],
+      sentencesOld: [
+        "On the second day, God made the sky.",
+        "He put some water above the sky and some water below it.",
+        "The sky was like a big blue roof over the world."
       ],
       layers: [
-        {id: 'cloud-dog', src: '../../assets/images/story-1/cut-s2-cloud-dog.png', left: '5%', top: '20%', width: '26%', idle: 'drift', tap: 'float'},
-        {id: 'cloud-bird', src: '../../assets/images/story-1/cut-s2-cloud-bird.png', left: '38%', top: '5%', width: '22%', idle: 'drift', tap: 'float'},
-        {id: 'cloud-butterfly', src: '../../assets/images/story-1/cut-s2-cloud-butterfly.png', right: '5%', top: '18%', width: '22%', idle: 'drift', tap: 'float'}
+        {id: 'cloud-dog', src: '../assets/images/story-1/cut-s2-cloud-dog.png', left: '5%', top: '20%', width: '26%', idle: 'drift', tap: 'float'},
+        {id: 'cloud-bird', src: '../assets/images/story-1/cut-s2-cloud-bird.png', left: '38%', top: '5%', width: '22%', idle: 'drift', tap: 'float'},
+        {id: 'cloud-butterfly', src: '../assets/images/story-1/cut-s2-cloud-butterfly.png', right: '5%', top: '18%', width: '22%', idle: 'drift', tap: 'float'}
       ],
       collectStar: false
     },
@@ -79,15 +96,25 @@ const STORY1 = {
     {
       id: 'scene3',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s3-land.jpg',
+      bg: '../assets/images/story-1/bg-s3-land.jpg',
       narrationId: 's3',
       sentences: [
         "God gathered the water together, and dry land appeared.",
         "Then green plants grew.",
-        "Grass, flowers, and trees."
+        "Grass, flowers, and trees.",
+        "That was Day 3."
+      ],
+      sentencesOld: [
+        "On the third day, God gathered the water together.",
+        "Dry land appeared, and God called it Earth.",
+        "Then He made green plants grow.",
+        "Soft grass covered the ground.",
+        "Bright flowers opened.",
+        "Tall trees reached up to the sky.",
+        "God saw that it was good."
       ],
       layers: [
-        {id: 'splash', src: '../../assets/images/story-1/cut-s3-splash.png', left: '40%', bottom: '8%', width: '20%', idle: 'breathe', tap: 'splash'}
+        {id: 'splash', src: '../assets/images/story-1/cut-s3-splash.png', left: '40%', bottom: '8%', width: '20%', idle: 'breathe', tap: 'splash'}
       ],
       collectStar: true,
       starPos: {left: '4%', bottom: '6%'},
@@ -97,21 +124,28 @@ const STORY1 = {
     {
       id: 'scene4',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s4-space.jpg',
+      bg: '../assets/images/story-1/bg-s4-space.jpg',
       narrationId: 's4',
       sentences: [
         "God made the sun for the day, and the moon and stars for the night.",
-        "They shine in the sky."
+        "They shine in the sky.",
+        "That was Day 4."
+      ],
+      sentencesOld: [
+        "On the fourth day, God made the sun to shine in the day and the moon and stars to shine at night.",
+        "The sun is big and warm.",
+        "The moon is soft and gentle.",
+        "The stars twinkle like tiny lights."
       ],
       layers: [
-        {id: 'mercury', src: '../../assets/images/story-1/cut-s4-mercury.png', left: '5%', top: '45%', width: '7%', idle: 'orbit', tap: 'planet', order: 0},
-        {id: 'venus', src: '../../assets/images/story-1/cut-s4-venus.png', left: '14%', top: '38%', width: '9%', idle: 'orbit', tap: 'planet', order: 1},
-        {id: 'earth', src: '../../assets/images/story-1/cut-s4-earth.png', left: '25%', top: '32%', width: '11%', idle: 'orbit', tap: 'planet', order: 2},
-        {id: 'mars', src: '../../assets/images/story-1/cut-s4-mars.png', left: '38%', top: '28%', width: '8%', idle: 'orbit', tap: 'planet', order: 3},
-        {id: 'jupiter', src: '../../assets/images/story-1/cut-s4-jupiter.png', left: '48%', top: '22%', width: '16%', idle: 'orbit', tap: 'planet', order: 4},
-        {id: 'saturn', src: '../../assets/images/story-1/cut-s4-saturn.png', left: '66%', top: '20%', width: '15%', idle: 'orbit', tap: 'planet', order: 5},
-        {id: 'uranus', src: '../../assets/images/story-1/cut-s4-uranus.png', left: '82%', top: '25%', width: '10%', idle: 'orbit', tap: 'planet', order: 6},
-        {id: 'neptune', src: '../../assets/images/story-1/cut-s4-neptune.png', right: '4%', top: '30%', width: '10%', idle: 'orbit', tap: 'planet', order: 7}
+        {id: 'mercury', src: '../assets/images/story-1/cut-s4-mercury.png', left: '5%', top: '45%', width: '7%', idle: 'orbit', tap: 'planet', order: 0},
+        {id: 'venus', src: '../assets/images/story-1/cut-s4-venus.png', left: '14%', top: '38%', width: '9%', idle: 'orbit', tap: 'planet', order: 1},
+        {id: 'earth', src: '../assets/images/story-1/cut-s4-earth.png', left: '25%', top: '32%', width: '11%', idle: 'orbit', tap: 'planet', order: 2},
+        {id: 'mars', src: '../assets/images/story-1/cut-s4-mars.png', left: '38%', top: '28%', width: '8%', idle: 'orbit', tap: 'planet', order: 3},
+        {id: 'jupiter', src: '../assets/images/story-1/cut-s4-jupiter.png', left: '48%', top: '22%', width: '16%', idle: 'orbit', tap: 'planet', order: 4},
+        {id: 'saturn', src: '../assets/images/story-1/cut-s4-saturn.png', left: '66%', top: '20%', width: '15%', idle: 'orbit', tap: 'planet', order: 5},
+        {id: 'uranus', src: '../assets/images/story-1/cut-s4-uranus.png', left: '82%', top: '25%', width: '10%', idle: 'orbit', tap: 'planet', order: 6},
+        {id: 'neptune', src: '../assets/images/story-1/cut-s4-neptune.png', right: '4%', top: '30%', width: '10%', idle: 'orbit', tap: 'planet', order: 7}
       ],
       collectStar: false
     },
@@ -119,19 +153,26 @@ const STORY1 = {
     {
       id: 'scene5',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s5-sea.jpg',
+      bg: '../assets/images/story-1/bg-s5-sea.jpg',
       narrationId: 's5',
       sentences: [
         "God made the fish to swim in the sea, and the birds to fly in the sky.",
-        "'Fill the world!' He said."
+        "'Fill the world!' He said.",
+        "That was Day 5."
+      ],
+      sentencesOld: [
+        "On the fifth day, God filled the sea with fish and the sky with birds.",
+        "Big fish and little fish swam in the deep blue sea.",
+        "Colourful birds flew high in the sky.",
+        "\"Fill the world!\" God said."
       ],
       layers: [
-        {id: 'fish', src: '../../assets/images/story-1/cut-s5-fish.png', left: '10%', top: '55%', width: '12%', idle: 'swim', tap: 'bounce'},
-        {id: 'whale', src: '../../assets/images/story-1/cut-s5-whale.png', left: '25%', top: '35%', width: '26%', idle: 'swim', tap: 'bounce'},
-        {id: 'shark', src: '../../assets/images/story-1/cut-s5-shark.png', right: '15%', top: '45%', width: '20%', idle: 'swim', tap: 'bounce'},
-        {id: 'crab', src: '../../assets/images/story-1/cut-s5-crab.png', left: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'oyster', src: '../../assets/images/story-1/cut-s5-oyster.png', right: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'pelican', src: '../../assets/images/story-1/cut-s0-pelican.png', left: '50%', top: '5%', width: '14%', idle: 'orbit', tap: 'bounce', path: true}
+        {id: 'fish', src: '../assets/images/story-1/cut-s5-fish.png', left: '10%', top: '55%', width: '12%', idle: 'swim', tap: 'bounce'},
+        {id: 'whale', src: '../assets/images/story-1/cut-s5-whale.png', left: '25%', top: '35%', width: '26%', idle: 'swim', tap: 'bounce'},
+        {id: 'shark', src: '../assets/images/story-1/cut-s5-shark.png', right: '15%', top: '45%', width: '20%', idle: 'swim', tap: 'bounce'},
+        {id: 'crab', src: '../assets/images/story-1/cut-s5-crab.png', left: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
+        {id: 'oyster', src: '../assets/images/story-1/cut-s5-oyster.png', right: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
+        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '50%', top: '5%', width: '14%', idle: 'orbit', tap: 'bounce', path: true}
       ],
       collectStar: true,
       starPos: {right: '8%', top: '8%'}
@@ -140,20 +181,26 @@ const STORY1 = {
     {
       id: 'scene6',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s6-savanna.jpg',
+      bg: '../assets/images/story-1/bg-s6-savanna.jpg',
       narrationId: 's6',
       sentences: [
         "Then God made the animals.",
         "Big ones and small ones, wild ones and tame ones.",
         "So many animals!"
       ],
+      sentencesOld: [
+        "On the sixth day, God made the animals.",
+        "Big elephants and tiny mice.",
+        "Wild lions and gentle sheep.",
+        "So many animals, all different and all wonderful!"
+      ],
       layers: [
-        {id: 'donkey', src: '../../assets/images/story-1/cut-s6-donkey.png', left: '3%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'giraffe', src: '../../assets/images/story-1/cut-s0-giraffe.png', left: '22%', bottom: '8%', width: '14%', idle: 'bob', tap: 'bounce'},
-        {id: 'elephant', src: '../../assets/images/story-1/cut-elephant.png', left: '38%', bottom: '3%', width: '20%', idle: 'bob', tap: 'bounce'},
-        {id: 'monkey', src: '../../assets/images/story-1/cut-s0-monkey.png', right: '18%', bottom: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'bear', src: '../../assets/images/story-1/cut-s6-bear.png', right: '5%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'rhino', src: '../../assets/images/story-1/cut-s0-rhino.png', right: '22%', bottom: '8%', width: '15%', idle: 'bob', tap: 'bounce'}
+        {id: 'donkey', src: '../assets/images/story-1/cut-s6-donkey.png', left: '3%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
+        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', left: '22%', bottom: '8%', width: '14%', idle: 'bob', tap: 'bounce'},
+        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '38%', bottom: '3%', width: '20%', idle: 'bob', tap: 'bounce'},
+        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '18%', bottom: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
+        {id: 'bear', src: '../assets/images/story-1/cut-s6-bear.png', right: '5%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
+        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', right: '22%', bottom: '8%', width: '15%', idle: 'bob', tap: 'bounce'}
       ],
       collectStar: false
     },
@@ -161,20 +208,26 @@ const STORY1 = {
     {
       id: 'scene7',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s7-garden.jpg',
+      bg: '../assets/images/story-1/bg-s7-garden.jpg',
       narrationId: 's7',
       sentences: [
         "Last of all, God made people.",
         "A man and a woman.",
-        "'Take care of the world,' He said."
+        "'Take care of the world,' He said.",
+        "That was Day 6."
+      ],
+      sentencesOld: [
+        "Last of all, God made people \u2014 a man and a woman.",
+        "\"Take care of the world,\" God said.",
+        "\"It is yours to love and to look after.\""
       ],
       layers: [
-        {id: 'adam', src: '../../assets/images/story-1/cut-s7-adam-tiger.png', left: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'adam'},
-        {id: 'eve', src: '../../assets/images/story-1/cut-s7-eve-croc.png', right: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'eve'},
-        {id: 'lion', src: '../../assets/images/story-1/cut-s6-lion.png', left: '3%', bottom: '8%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'rabbit', src: '../../assets/images/story-1/cut-s7-rabbit.png', left: '18%', bottom: '5%', width: '10%', idle: 'bob', tap: 'bounce'},
-        {id: 'bird', src: '../../assets/images/story-1/cut-s7-bird.png', left: '45%', top: '5%', width: '10%', idle: 'drift', tap: 'bounce'},
-        {id: 'otter', src: '../../assets/images/story-1/cut-s7-otter.png', right: '8%', bottom: '5%', width: '14%', idle: 'bob', tap: 'bounce'}
+        {id: 'adam', src: '../assets/images/story-1/cut-s7-adam-tiger.png', left: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'adam'},
+        {id: 'eve', src: '../assets/images/story-1/cut-s7-eve-croc.png', right: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'eve'},
+        {id: 'lion', src: '../assets/images/story-1/cut-s6-lion.png', left: '3%', bottom: '8%', width: '16%', idle: 'bob', tap: 'bounce'},
+        {id: 'rabbit', src: '../assets/images/story-1/cut-s7-rabbit.png', left: '18%', bottom: '5%', width: '10%', idle: 'bob', tap: 'bounce'},
+        {id: 'bird', src: '../assets/images/story-1/cut-s7-bird.png', left: '45%', top: '5%', width: '10%', idle: 'drift', tap: 'bounce'},
+        {id: 'otter', src: '../assets/images/story-1/cut-s7-otter.png', right: '8%', bottom: '5%', width: '14%', idle: 'bob', tap: 'bounce'}
       ],
       collectStar: true,
       starPos: {right: '5%', bottom: '8%'},
@@ -184,22 +237,29 @@ const STORY1 = {
     {
       id: 'scene8',
       type: 'scene',
-      bg: '../../assets/images/story-1/bg-s8-night.jpg',
+      bg: '../assets/images/story-1/bg-s8-night.jpg',
       narrationId: 's8',
       sentences: [
         "God looked at all He had made.",
         "'It is very good!' He said.",
-        "Then on the seventh day, God rested."
+        "Then on the seventh day, God rested.",
+        "God made our world, and He made it very good."
+      ],
+      sentencesOld: [
+        "Then God looked at everything He had made.",
+        "\"It is very good!\" He said.",
+        "On the seventh day, God rested.",
+        "He had made a beautiful world, and it was very good."
       ],
       layers: [
-        {id: 'rhino', src: '../../assets/images/story-1/cut-s8-rhino.png', left: '3%', bottom: '10%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'lion', src: '../../assets/images/story-1/cut-s8-lion.png', left: '18%', bottom: '12%', width: '16%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'hippo', src: '../../assets/images/story-1/cut-s8-hippo.png', left: '35%', bottom: '8%', width: '18%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'giraffe', src: '../../assets/images/story-1/cut-s8-giraffe.png', left: '53%', bottom: '5%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'elephant', src: '../../assets/images/story-1/cut-s8-elephant.png', left: '68%', bottom: '10%', width: '16%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'turtle', src: '../../assets/images/story-1/cut-s8-turtle.png', right: '18%', bottom: '15%', width: '12%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'donkey', src: '../../assets/images/story-1/cut-s8-donkey.png', right: '8%', bottom: '12%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
-        {id: 'monkey', src: '../../assets/images/story-1/cut-s8-monkey.png', right: '3%', bottom: '18%', width: '12%', idle: 'zzz', tap: 'wake', sleeping: true}
+        {id: 'rhino', src: '../assets/images/story-1/cut-s8-rhino.png', left: '3%', bottom: '10%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'lion', src: '../assets/images/story-1/cut-s8-lion.png', left: '18%', bottom: '12%', width: '16%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'hippo', src: '../assets/images/story-1/cut-s8-hippo.png', left: '35%', bottom: '8%', width: '18%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'giraffe', src: '../assets/images/story-1/cut-s8-giraffe.png', left: '53%', bottom: '5%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'elephant', src: '../assets/images/story-1/cut-s8-elephant.png', left: '68%', bottom: '10%', width: '16%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'turtle', src: '../assets/images/story-1/cut-s8-turtle.png', right: '18%', bottom: '15%', width: '12%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'donkey', src: '../assets/images/story-1/cut-s8-donkey.png', right: '8%', bottom: '12%', width: '14%', idle: 'zzz', tap: 'wake', sleeping: true},
+        {id: 'monkey', src: '../assets/images/story-1/cut-s8-monkey.png', right: '3%', bottom: '18%', width: '12%', idle: 'zzz', tap: 'wake', sleeping: true}
       ],
       collectStar: true,
       starPos: {left: '50%', top: '5%'}
@@ -208,7 +268,7 @@ const STORY1 = {
     {
       id: 'end',
       type: 'end',
-      bg: '../../assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg',
+      bg: '../assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg',
       title: 'The End',
       text: "God made our world, and He made it very good.",
       layers: [],
@@ -222,9 +282,9 @@ const STORY1 = {
       question: "What did God make on Day 1?",
       type: 'image',
       options: [
-        {id: 'earth', img: '../../assets/images/story-1/trivia-earth.jpg', label: 'Light / Earth', correct: true},
-        {id: 'tree', img: '../../assets/images/story-1/trivia-tree.jpg', label: 'Tree', correct: false},
-        {id: 'elephant', img: '../../assets/images/story-1/trivia-elephant.jpg', label: 'Elephant', correct: false}
+        {id: 'earth', img: '../assets/images/story-1/trivia-earth.jpg', label: 'Light / Earth', correct: true},
+        {id: 'tree', img: '../assets/images/story-1/trivia-tree.jpg', label: 'Tree', correct: false},
+        {id: 'elephant', img: '../assets/images/story-1/trivia-elephant.jpg', label: 'Elephant', correct: false}
       ],
       multiTry: true
     },
@@ -250,14 +310,14 @@ const STORY1 = {
     }
   ],
   activityBackgrounds: [
-    '../../assets/images/story-1/bg-s0-beach.jpg',
-    '../../assets/images/story-1/bg-s1-light.jpg',
-    '../../assets/images/story-1/bg-s2-sky.jpg',
-    '../../assets/images/story-1/bg-s3-land.jpg',
-    '../../assets/images/story-1/bg-s4-space.jpg',
-    '../../assets/images/story-1/bg-s5-sea.jpg',
-    '../../assets/images/story-1/bg-s6-savanna.jpg',
-    '../../assets/images/story-1/bg-s7-garden.jpg'
+    '../assets/images/story-1/bg-s0-beach.jpg',
+    '../assets/images/story-1/bg-s1-light.jpg',
+    '../assets/images/story-1/bg-s2-sky.jpg',
+    '../assets/images/story-1/bg-s3-land.jpg',
+    '../assets/images/story-1/bg-s4-space.jpg',
+    '../assets/images/story-1/bg-s5-sea.jpg',
+    '../assets/images/story-1/bg-s6-savanna.jpg',
+    '../assets/images/story-1/bg-s7-garden.jpg'
   ]
 };
 
@@ -283,6 +343,7 @@ const state = {
   audioOn: true,
   textOn: true,
   autoAdvance: true, // advance to the next scene when narration ends
+  version: 'young', // 'young' (KG) or 'old' (elementary); persisted below
   autoAdvanceTimer: null, // pending setTimeout id, or null
   autoAdvanceWaitingTrivia: false, // narration ended while a trivia modal was open
   audioBlocked: false, // true when the browser refused autoplay (no gesture yet)
@@ -443,7 +504,9 @@ function playSynth(type) {
 }
 
 function sentenceClipUrl(page, idx) {
-  return `../../assets/audio/story1/sentences/${page.narrationId}-${idx + 1}.mp3`;
+  // Older-version clips are named ${narrationId}-old-N.mp3 (to be recorded).
+  const suffix = state.version === 'old' ? '-old' : '';
+  return `../assets/audio/story1/sentences/${page.narrationId}${suffix}-${idx + 1}.mp3`;
 }
 
 function highlightSentence(idx) {
@@ -464,7 +527,7 @@ function setHearBtnLabel() {
 // Play the current page's narration sentence by sentence, highlighting the
 // sentence being spoken. One audio file per sentence = exact boundaries.
 function playNarrationSentences(page) {
-  if (!page || !page.narrationId || !page.sentences) return;
+  if (!page || !page.narrationId || !pageSentences(page).length) return;
   stopNarration();
   state.narrationPlaying = true;
   state.narrationPageIdx = state.currentPage;
@@ -474,7 +537,7 @@ function playNarrationSentences(page) {
 
 function playSentenceClip(page, idx) {
   if (!state.narrationPlaying || state.narrationPageIdx !== state.currentPage) return;
-  if (idx >= page.sentences.length) {
+  if (idx >= pageSentences(page).length) {
     stopNarration();
     scheduleAutoAdvance();
     return;
@@ -541,7 +604,29 @@ function loadPrefs() {
     if (t !== null) state.textOn = t === '1';
     const v = localStorage.getItem(LS_AUTOADVANCE_KEY);
     if (v !== null) state.autoAdvance = v === '1';
+    const ver = localStorage.getItem(LS_VERSION_KEY);
+    if (ver !== null) state.version = ver === 'old' ? 'old' : 'young';
   } catch (e) {}
+}
+
+// ===== STORY VERSION (younger / older kids) =====
+// Mu writes the two-version texts (stories-polished/STORY01_creation.md).
+// `sentences` = younger (KG) text — the existing narration clips match it.
+// `sentencesOld` = older (elementary) text — needs its own clips
+//   (${narrationId}-old-N.mp3), not recorded yet.
+const LS_VERSION_KEY = 'biblekids.storyVersion';
+function pageSentences(page) {
+  if (!page) return [];
+  if (state.version === 'old' && Array.isArray(page.sentencesOld) && page.sentencesOld.length) return page.sentencesOld;
+  return page.sentences || [];
+}
+function versionHasAudio() {
+  // Elementary narration clips are not recorded yet.
+  return state.version === 'young';
+}
+function setVersion(v) {
+  state.version = v === 'old' ? 'old' : 'young';
+  try { localStorage.setItem(LS_VERSION_KEY, state.version); } catch (e) {}
 }
 
 function updateAudioToggleBtn() {
@@ -606,7 +691,7 @@ function setAutoAdvance(on) {
 // blocks it (no user gesture yet), playSentenceClip's catch sets
 // audioBlocked and the first tap/keypress resumes it.
 function maybeAutoplayNarration(page) {
-  if (!state.audioOn || !page || !page.narrationId || !page.sentences) return;
+  if (!state.audioOn || !page || !page.narrationId || !pageSentences(page).length || !versionHasAudio()) return;
   if (state.narrationPlaying) return;
   playNarrationSentences(page);
 }
@@ -909,8 +994,9 @@ function renderPage(pageIdx) {
   if (page.type === 'title') {
     els.textPanel.classList.add('panel-card');
     els.textPanel.classList.remove('subtitle-mode');
-    els.sceneText.innerHTML = `<h1 class="sentence" data-i="0">${page.title}</h1><p>${page.subtitle}</p><button id="start-story-btn" class="btn-primary">Start the Story</button>`;
-    document.getElementById('start-story-btn')?.addEventListener('click', () => goToPage(1));
+    els.sceneText.innerHTML = `<h1 class="sentence" data-i="0">${page.title}</h1><p>${page.subtitle}</p><p class="version-prompt">Choose your version</p><div class="version-choice"><button id="version-young-btn" class="version-btn${state.version === 'young' ? ' selected' : ''}"><span class="version-btn-title">🧒 Younger Kids</span><span class="version-btn-sub">Ages 4–7 · Short and simple</span></button><button id="version-old-btn" class="version-btn${state.version === 'old' ? ' selected' : ''}"><span class="version-btn-title">🧑 Older Kids</span><span class="version-btn-sub">Ages 8–12 · More detail</span></button></div>`;
+    document.getElementById('version-young-btn')?.addEventListener('click', () => { setVersion('young'); goToPage(1); });
+    document.getElementById('version-old-btn')?.addEventListener('click', () => { setVersion('old'); goToPage(1); });
     if (els.hearBtn) els.hearBtn.style.display = page.narrationId ? 'inline-flex' : 'none';
   } else if (page.type === 'end') {
     els.textPanel.classList.add('panel-card');
@@ -918,13 +1004,13 @@ function renderPage(pageIdx) {
     els.sceneText.innerHTML = `<h1>${page.title}</h1><p>${page.text}</p><div class="end-buttons"><button id="play-again-btn" class="btn-primary">Play Again</button><button id="try-activity-btn" class="btn-secondary">Try the Activity</button><button id="back-stories-btn" class="btn-secondary">Back to Stories</button></div>`;
     document.getElementById('play-again-btn')?.addEventListener('click', () => goToPage(0));
     document.getElementById('try-activity-btn')?.addEventListener('click', () => showActivity());
-    document.getElementById('back-stories-btn')?.addEventListener('click', () => window.location.href = '../../biblestory.php');
+    document.getElementById('back-stories-btn')?.addEventListener('click', () => window.location.href = '../biblestory.php');
     if (els.hearBtn) els.hearBtn.style.display = 'none';
   } else {
     els.textPanel.classList.add('subtitle-mode');
     els.textPanel.classList.remove('panel-card');
-    els.sceneText.innerHTML = page.sentences.map((s, i) => `<span class="sentence" data-i="${i}">${s}</span>`).join(' ');
-    if (els.hearBtn) els.hearBtn.style.display = page.narrationId ? 'inline-flex' : 'none';
+    els.sceneText.innerHTML = pageSentences(page).map((s, i) => `<span class="sentence" data-i="${i}">${s}</span>`).join(' ');
+    if (els.hearBtn) els.hearBtn.style.display = (page.narrationId && versionHasAudio()) ? 'inline-flex' : 'none';
   }
 
   // Hear button: sentence-by-sentence narration with highlight
@@ -1360,7 +1446,7 @@ async function runSelfTestStep() {
     async () => { await wait(600); logSelfTest('Autoplay attempted on entry', state.audioBlocked || state.narrationPlaying); },
     // Page 0: Title
     async () => { showPage(0); await wait(100); logSelfTest('Page 0 rendered'); },
-    async () => { document.getElementById('start-story-btn')?.click(); await wait(500); logSelfTest('Start button clicked'); },
+    async () => { document.getElementById('version-young-btn')?.click(); await wait(500); logSelfTest('Version button clicked'); },
     // New UI: fullscreen button, subtitle overlay, sentence highlight
     async () => { logSelfTest('Fullscreen button present', !!document.getElementById('fullscreen-btn')); },
     async () => {
@@ -1371,7 +1457,7 @@ async function runSelfTestStep() {
     },
     async () => {
       const spans = els.sceneText.querySelectorAll('.sentence');
-      const countOk = spans.length === STORY1.pages[1].sentences.length;
+      const countOk = spans.length === pageSentences(STORY1.pages[1]).length;
       highlightSentence(0);
       const first = els.sceneText.querySelector('.sentence.active');
       const firstOk = !!first && first.dataset.i === '0';
@@ -1556,12 +1642,12 @@ function endNarrationForTest() {
   const page = STORY1.pages[state.currentPage];
   state.narrationPlaying = true;
   state.narrationPageIdx = state.currentPage;
-  playSentenceClip(page, page.sentences.length);
+  playSentenceClip(page, pageSentences(page).length);
 }
 
 function checkSentenceClips(pageIdx) {
   const page = STORY1.pages[pageIdx];
-  const checks = page.sentences.map((_, i) => new Promise((resolve) => {
+  const checks = pageSentences(page).map((_, i) => new Promise((resolve) => {
     const a = new Audio(sentenceClipUrl(page, i));
     let settled = false;
     const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };

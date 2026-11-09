@@ -1764,12 +1764,17 @@ function buildMap() {
     if (!clear) continue;
     s += '<g opacity="0.55"><rect x="' + (tx - 3) + '" y="' + ty + '" width="6" height="14" fill="#8A6B45"/><circle cx="' + tx + '" cy="' + (ty - 6) + '" r="15" fill="#6FA860"/></g>';
   }
-  // The trail itself: wide dirt stroke, dotted lighter centre line.
-  // It runs on past the last stop to the city gates.
+  // The trail itself: a board-game path — brown edge, cream middle,
+  // dotted centre line. It runs on past the last stop to the city gates.
   const cityX = W - 210;
   const d = smoothPath(pts.concat([{ x: cityX, y: midY }]));
-  s += '<path d="' + d + '" fill="none" stroke="#C08A4E" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>';
-  s += '<path d="' + d + '" fill="none" stroke="#EFD9A7" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 14"/>';
+  s += '<path d="' + d + '" fill="none" stroke="#A9713F" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>';
+  s += '<path d="' + d + '" fill="none" stroke="#F7EBCB" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>';
+  s += '<path d="' + d + '" fill="none" stroke="#C08A4E" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 14"/>';
+  // Station rings: a white pad under each stop, like a board-game space.
+  for (let i = 0; i < N; i++) {
+    s += '<circle cx="' + pts[i].x.toFixed(1) + '" cy="' + pts[i].y.toFixed(1) + '" r="62" fill="#FFFDF5" stroke="#A9713F" stroke-width="3"/>';
+  }
   // Golden city at the end of the journey, far right.
   const cy = H - 200;
   s += '<g fill="#E9A93F" opacity="0.85">'
@@ -1811,11 +1816,37 @@ function buildMap() {
     stopsEl.appendChild(a);
   });
 
+  // Board-game scene vignettes: watercolor illustrations pinned on the
+  // board near their story, clear of the stops. Top vignettes sit above
+  // low stops; the Nativity sits below its high stop.
+  const vignettesEl = document.getElementById('map-vignettes');
+  const VIGNETTES = [
+    { story: 1, src: 'assets/images/map/vignette-creation.jpg', side: 'top', w: 140, y: 64 },
+    { story: 3, src: 'assets/images/map/vignette-ark.jpg', side: 'top', w: 170, y: 70 },
+    { story: 10, src: 'assets/images/map/vignette-redsea.jpg', side: 'top', w: 170, y: 70 },
+    { story: 20, src: 'assets/images/map/vignette-nativity.jpg', side: 'bottom', w: 170, y: 70 }
+  ];
+  if (vignettesEl) {
+    vignettesEl.innerHTML = '';
+    VIGNETTES.forEach((v, k) => {
+      const img = document.createElement('img');
+      img.className = 'map-vignette';
+      img.src = v.src;
+      img.alt = '';
+      img.draggable = false;
+      img.style.width = v.w + 'px';
+      img.style.left = pts[v.story - 1].x.toFixed(1) + 'px';
+      img.style.top = (v.side === 'top' ? v.y : H - v.y).toFixed(1) + 'px';
+      img.style.transform = 'translate(-50%, -50%) rotate(' + (k % 2 === 0 ? -2 : 2) + 'deg)';
+      vignettesEl.appendChild(img);
+    });
+  }
+
   // Labels.
   if (startEl) {
-    // Label sits fully above the first tile (its bottom clears the tile).
-    startEl.style.left = pts[0].x.toFixed(1) + 'px';
-    startEl.style.top = (pts[0].y - medal / 2 - 52 - 34).toFixed(1) + 'px';
+    // START signpost sits to the left of the first tile.
+    startEl.style.left = (pts[0].x - 120).toFixed(1) + 'px';
+    startEl.style.top = pts[0].y.toFixed(1) + 'px';
   }
   if (waymarkerEl) {
     // On the river band, near the top, clear of the trail and the stops.

@@ -456,3 +456,49 @@
 
 /* Page fade transition */
 .stage.fading .stage-bg, .stage.fading .layer, .stage.fading .collect-star { opacity: 0; transition: opacity 0.4s ease; }
+
+/* Version choice on the title page: Younger / Older Kids. */
+.version-prompt {
+  font-weight: 800;
+  color: #4A3226;
+  margin: 12px 0 8px;
+}
+.version-choice {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.version-btn {
+  font-family: 'Nunito', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 18px;
+  border-radius: 16px;
+  border: 3px solid #E3D3AC;
+  background: #FFFDF5;
+  color: #4A3226;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(74, 50, 38, 0.16);
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+.version-btn:hover, .version-btn:focus-visible {
+  transform: scale(1.04);
+  border-color: #4A90D9;
+  outline: none;
+}
+.version-btn.selected {
+  border-color: #4A90D9;
+  background: #EAF3FC;
+}
+.version-btn-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+.version-btn-sub {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #6B5847;
+}
