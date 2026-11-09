@@ -18,7 +18,7 @@
   <main class="main" role="main">
     <section class="hero" aria-labelledby="hero-title">
       <h1 id="hero-title" class="hero-title">Bible Stories for Kids</h1>
-      <p class="hero-subtitle">Follow the path from Creation to the new heaven and new earth. Tap a stop to read its story. Drag, or hold your mouse at either edge to travel.</p>
+      <p class="hero-subtitle">Follow the path from Creation to Peter and Cornelius. Tap a stop to read its story. Drag, or hold your mouse at either edge to travel.</p>
     </section>
   </main>
 
@@ -32,7 +32,7 @@
         <div class="map-waymarker" id="map-waymarker">New Testament</div>
         <div class="map-end" id="map-end">
           <p class="map-end-title">🏁 FINISH</p>
-          <p class="map-end-text">The journey ends in the new heaven and new earth. You walked the whole Bible, from the first day to forever.</p>
+          <p class="map-end-text">The journey ends with Peter and Cornelius. You walked the whole Bible, from the first day to forever.</p>
         </div>
       </div>
     </section>
