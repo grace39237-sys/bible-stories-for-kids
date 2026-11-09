@@ -1,18 +1,19 @@
-const CACHE_NAME = 'bible-stories-v2';
+const CACHE_NAME = 'bible-stories-20261109-1';
 const urlsToCache = [
-  '/',
-  '/biblestory.php',
-  '/story.html',
-  '/css/style.css',
-  '/js/app.js',
-  '/manifest.json',
-  '/assets/images/favicon.svg',
-  '/assets/images/icon-192.svg',
-  '/assets/images/icon-512.svg'
+  '/bible/',
+  '/bible/biblestory.php',
+  '/bible/story/story.html',
+  '/bible/story/story1.html',
+  '/bible/css/style.css',
+  '/bible/js/app.js',
+  '/bible/manifest.json',
+  '/bible/assets/images/favicon.svg',
+  '/bible/assets/images/icon-192.svg',
+  '/bible/assets/images/icon-512.svg'
 ];
 
 for (let i = 1; i <= 38; i++) {
-  urlsToCache.push('/assets/images/story-' + i + '.svg');
+  urlsToCache.push('/bible/assets/images/story-' + i + '.svg');
 }
 
 self.addEventListener('install', event => {

@@ -1617,23 +1617,32 @@ function setupMapScroll() {
   }
 
   // Drag to scroll (mouse only; touch uses native swipe).
+  // Pointer capture is taken only once a real drag starts (moved > 6px):
+  // capturing on pointerdown retargets the click to the wrapper, so a
+  // plain tap on a story tile never reaches its link.
+  let captureSet = false;
   wrap.addEventListener('pointerdown', (e) => {
     if (e.pointerType !== 'mouse' || e.button !== 0) return;
     state.dragging = true; state.moved = 0;
     state.startX = e.clientX; state.startScroll = wrap.scrollLeft;
+    captureSet = false;
     wrap.classList.add('dragging');
-    try { wrap.setPointerCapture(e.pointerId); } catch (err) {}
     stopAuto();
   });
   wrap.addEventListener('pointermove', (e) => {
     if (!state.dragging || e.pointerType !== 'mouse') return;
     const dx = e.clientX - state.startX;
     state.moved = Math.max(state.moved, Math.abs(dx));
+    if (state.moved > 6 && !captureSet) {
+      captureSet = true;
+      try { wrap.setPointerCapture(e.pointerId); } catch (err) {}
+    }
     wrap.scrollLeft = state.startScroll - dx;
   });
   function endDrag() {
     if (!state.dragging) return;
     state.dragging = false;
+    captureSet = false;
     wrap.classList.remove('dragging');
     if (state.moved > 6) suppressClickUntil = Date.now() + 250;
   }
@@ -1782,7 +1791,7 @@ function buildMap() {
   STORIES.forEach((story, i) => {
     const a = document.createElement('a');
     a.className = 'map-stop ' + story.testament;
-    a.href = story.id === 1 ? 'story1.html' : 'story.html?id=' + story.id;
+    a.href = story.id === 1 ? 'story/story1.html' : 'story/story.html?id=' + story.id;
     // Links are natively draggable: without this, a drag-to-scroll
     // turns into a link drag after the first move and swallows the rest.
     a.setAttribute('draggable', 'false');
@@ -1835,7 +1844,7 @@ function initStoryReader() {
 function renderStory(story) {
   const illustration = document.getElementById('story-illustration');
   if (illustration) {
-    illustration.src = 'assets/images/story-' + story.id + '.svg';
+    illustration.src = '/bible/assets/images/story-' + story.id + '.svg';
     illustration.alt = 'Illustration for ' + story.title;
   }
   
@@ -2154,6 +2163,13 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/bible/sw.js').catch(() => {});
+  });
+  // When a new version takes over, reload once so the visitor always
+  // sees the latest files instead of the old cached ones. Only reload
+  // if this page was already controlled (not on first visit).
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) window.location.reload();
   });
 }

@@ -1780,7 +1780,14 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/bible/sw.js').catch(() => {});
+  });
+  // When a new version takes over, reload once so the visitor always
+  // sees the latest files instead of the old cached ones. Only reload
+  // if this page was already controlled (not on first visit).
+  const hadController = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) window.location.reload();
   });
 }
 `;
@@ -1794,7 +1801,7 @@ const newTestamentStories = stories.filter(s => s.testament === 'new');
 
 let oldTestamentHtml = '';
 oldTestamentStories.forEach(story => {
-  oldTestamentHtml += '<a href="story.html?id=' + story.id + '" class="story-card old" role="listitem" tabindex="0">\n';
+  oldTestamentHtml += '<a href="story/story.html?id=' + story.id + '" class="story-card old" role="listitem" tabindex="0">\n';
   oldTestamentHtml += '  <img class="story-card-image" src="assets/images/story-' + story.id + '.svg" alt="" loading="lazy" width="400" height="300">\n';
   oldTestamentHtml += '  <div class="story-card-content">\n';
   oldTestamentHtml += '    <span class="story-number">Story ' + story.id + '</span>\n';
@@ -1806,7 +1813,7 @@ oldTestamentStories.forEach(story => {
 
 let newTestamentHtml = '';
 newTestamentStories.forEach(story => {
-  newTestamentHtml += '<a href="story.html?id=' + story.id + '" class="story-card new" role="listitem" tabindex="0">\n';
+  newTestamentHtml += '<a href="story/story.html?id=' + story.id + '" class="story-card new" role="listitem" tabindex="0">\n';
   newTestamentHtml += '  <img class="story-card-image" src="assets/images/story-' + story.id + '.svg" alt="" loading="lazy" width="400" height="300">\n';
   newTestamentHtml += '  <div class="story-card-content">\n';
   newTestamentHtml += '    <span class="story-number">Story ' + story.id + '</span>\n';
@@ -2048,21 +2055,22 @@ fs.writeFileSync('dist/assets/images/icon-192.svg', icon192);
 fs.writeFileSync('dist/assets/images/icon-512.svg', icon512);
 
 // Generate service worker
-const sw = `const CACHE_NAME = 'bible-stories-v2';
+const sw = `const CACHE_NAME = 'bible-stories-20261109-1';
 const urlsToCache = [
-  '/',
-  '/biblestory.php',
-  '/story.html',
-  '/css/style.css',
-  '/js/app.js',
-  '/manifest.json',
-  '/assets/images/favicon.svg',
-  '/assets/images/icon-192.svg',
-  '/assets/images/icon-512.svg'
+  '/bible/',
+  '/bible/biblestory.php',
+  '/bible/story/story.html',
+  '/bible/story/story1.html',
+  '/bible/css/style.css',
+  '/bible/js/app.js',
+  '/bible/manifest.json',
+  '/bible/assets/images/favicon.svg',
+  '/bible/assets/images/icon-192.svg',
+  '/bible/assets/images/icon-512.svg'
 ];
 
 for (let i = 1; i <= 38; i++) {
-  urlsToCache.push('/assets/images/story-' + i + '.svg');
+  urlsToCache.push('/bible/assets/images/story-' + i + '.svg');
 }
 
 self.addEventListener('install', event => {

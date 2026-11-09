@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creation of the World - Bible Stories for Kids</title>
+  <link rel="stylesheet" href="../css/style.css?v=20261109-1">
+  <link rel="stylesheet" href="story1/story1.css?v=20261109-1">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <a href="../biblestory.php" class="home-btn" aria-label="Back to Home">← Home</a>
+    </div>
+    <h1>Creation of the World</h1>
+    <div class="header-stars">
+      <span id="quiz-stars" class="star-count" aria-label="Quiz stars">⭐ 0 / 3</span>
+      <span id="collect-stars" class="star-count" aria-label="Collected stars">⭐ 0 / 6</span>
+    </div>
+    <button id="activity-btn" class="activity-btn" aria-label="Open activity">🎨 Activity</button>
+    <button id="fullscreen-btn" class="fullscreen-btn" aria-label="Toggle fullscreen">⛶ Fullscreen</button>
+  </header>
+
+  <main>
+    <div id="stage" class="stage" role="img" aria-label="Story scene">
+      <div class="stage-bg"></div>
+      <div class="stage-layers"></div>
+      <div id="stage-toggles" class="stage-toggles">
+        <button id="audio-toggle-btn" class="icon-btn" aria-label="Turn audio off" aria-pressed="true">🔊</button>
+        <button id="autoadvance-toggle-btn" class="icon-btn" aria-label="Turn auto-advance off" aria-pressed="true">⏩</button>
+        <button id="text-toggle-btn" class="icon-btn" aria-label="Hide subtitles" aria-pressed="true">💬</button>
+      </div>
+      <div id="text-panel" class="text-panel">
+        <p id="scene-text" class="scene-text"></p>
+      </div>
+    </div>
+
+    <nav class="page-nav">
+      <button id="prev-btn" class="nav-btn" aria-label="Previous page">◀ Prev</button>
+      <div id="progress" class="progress-dots" aria-label="Page progress"></div>
+      <button id="next-btn" class="nav-btn" aria-label="Next page">Next ▶</button>
+    </nav>
+  </main>
+
+  <div id="trivia-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="trivia-title" hidden>
+    <div class="modal-content">
+      <h2 id="trivia-title" class="trivia-title"></h2>
+      <div id="trivia-body" class="trivia-body"></div>
+    </div>
+  </div>
+
+  <div id="activity-view" class="activity-view" hidden>
+    <div class="activity-content">
+      <h2>Put the story in order!</h2>
+      <p class="activity-instruction">Drag the pictures into the right order, from the beginning to the end.</p>
+      <div id="activity-grid" class="activity-grid" role="list"></div>
+      <button id="activity-check" class="check-btn">Check</button>
+      <button id="activity-back" class="back-btn">Back to Story</button>
+    </div>
+  </div>
+
+  <div id="selftest" class="selftest" hidden></div>
+
+  <script src="story1/story1.js?v=20261109-1"></script>
+</body>
+</html>

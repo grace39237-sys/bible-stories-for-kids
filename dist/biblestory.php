@@ -1,3 +1,4 @@
+<?php $APP_VERSION = '20261109-1'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css?v=<?= $APP_VERSION ?>">
+  <link rel="manifest" href="manifest.json?v=<?= $APP_VERSION ?>">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=<?= $APP_VERSION ?>">
 </head>
 <body>
   <main class="main" role="main">
@@ -45,6 +46,6 @@
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=<?= $APP_VERSION ?>"></script>
 </body>
 </html>
