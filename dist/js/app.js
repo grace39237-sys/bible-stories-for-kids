@@ -240,40 +240,40 @@ const STORIES = [
   },
   {
     "id": 7,
-    "title": "Joseph in Egypt",
-    "reference": "Genesis 39-45",
+    "title": "The Plagues of Egypt",
+    "reference": "Exodus 7-12",
     "testament": "old",
-    "text": "Joseph worked in Egypt. God was with him. But a lie put Joseph in prison. God was with him there. Joseph told Pharaoh what his dreams meant: seven good years, then seven bad years with no food. Pharaoh put Joseph in charge of all Egypt. Joseph saved food in the good years. When his brothers came to buy food, Joseph was kind to them. God took care of them all.",
+    "text": "God's people were slaves in Egypt. God sent Moses to tell Pharaoh to let them go. Pharaoh said no. So God sent ten plagues: water turned to blood, frogs, bugs, flies, sick animals, sores, hail, locusts, darkness, and the worst — the firstborn sons died. Finally Pharaoh let God's people go.",
     "quiz": [
       {
-        "q": "Who told Pharaoh what his dreams meant?",
+        "q": "Who was the leader of Egypt?",
         "options": [
-          "Joseph",
-          "Moses",
-          "Aaron",
-          "David"
+          "Pharaoh",
+          "King",
+          "Emperor",
+          "Caesar"
         ],
         "answer": 0
       },
       {
-        "q": "What did the dreams mean?",
+        "q": "How many plagues did God send?",
         "options": [
-          "Seven good years, then seven bad years",
-          "A big flood",
-          "A new king",
-          "A long war"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "What did Pharaoh do?",
-        "options": [
-          "Put Joseph in prison",
-          "Put Joseph in charge of all Egypt",
-          "Sent Joseph away",
-          "Made Joseph a soldier"
+          "Five",
+          "Ten",
+          "Seven",
+          "Twelve"
         ],
         "answer": 1
+      },
+      {
+        "q": "What was the last plague?",
+        "options": [
+          "Darkness",
+          "Locusts",
+          "Firstborn sons died",
+          "Hail"
+        ],
+        "answer": 2
       }
     ]
   },
@@ -318,40 +318,40 @@ const STORIES = [
   },
   {
     "id": 9,
-    "title": "The Plagues of Egypt",
-    "reference": "Exodus 7-12",
+    "title": "Moses and the 10 Commandments",
+    "reference": "Exodus 20",
     "testament": "old",
-    "text": "God's people were slaves in Egypt. God sent Moses to tell Pharaoh to let them go. Pharaoh said no. So God sent ten plagues: water turned to blood, frogs, bugs, flies, sick animals, sores, hail, locusts, darkness, and the worst — the firstborn sons died. Finally Pharaoh let God's people go.",
+    "text": "God's people camped at Mount Sinai. God called Moses up the mountain. There God gave him ten good rules for living. They were written on stone tablets. The rules said: love God, don't make idols, respect God's name, keep a rest day, honor parents, don't hurt others, keep promises, don't steal, don't lie, don't be jealous.",
     "quiz": [
       {
-        "q": "Who was the leader of Egypt?",
+        "q": "Where did God give the commandments?",
         "options": [
-          "Pharaoh",
-          "King",
-          "Emperor",
-          "Caesar"
+          "Mount Sinai",
+          "Mount Everest",
+          "Mount Olympus",
+          "Mount Ararat"
         ],
         "answer": 0
       },
       {
-        "q": "How many plagues did God send?",
+        "q": "What were the commandments written on?",
         "options": [
-          "Five",
-          "Ten",
-          "Seven",
-          "Twelve"
+          "Paper",
+          "Stone tablets",
+          "Wood",
+          "Clay"
         ],
         "answer": 1
       },
       {
-        "q": "What was the last plague?",
+        "q": "How many commandments were there?",
         "options": [
-          "Darkness",
-          "Locusts",
-          "Firstborn sons died",
-          "Hail"
+          "Five",
+          "Ten",
+          "Twelve",
+          "Seven"
         ],
-        "answer": 2
+        "answer": 1
       }
     ]
   },
@@ -1332,46 +1332,7 @@ const STORIES = [
   },
   {
     "id": 35,
-    "title": "Pentecost (The Holy Spirit Comes)",
-    "reference": "Acts 2",
-    "testament": "new",
-    "text": "Jesus' friends waited in Jerusalem. Jesus had told them to wait. God would send a gift. One morning, a sound like a strong wind filled the house. Little flames of fire rested on each friend. The Holy Spirit had come! The friends spoke in many languages. Peter told the people about Jesus. That day, about three thousand people believed and were baptized. The church had begun.",
-    "quiz": [
-      {
-        "q": "What came down on Jesus' friends?",
-        "options": [
-          "Rain",
-          "The Holy Spirit",
-          "Snow",
-          "A storm"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "What did the friends begin to do?",
-        "options": [
-          "Speak in many languages",
-          "Sing songs",
-          "Build a house",
-          "Go home"
-        ],
-        "answer": 0
-      },
-      {
-        "q": "How many people believed that day?",
-        "options": [
-          "About three thousand",
-          "About three hundred",
-          "About thirty",
-          "About three"
-        ],
-        "answer": 0
-      }
-    ]
-  },
-  {
-    "id": 36,
-    "title": "Peter Heals a Lame Man",
+    "title": "The Disciples Healing a Crippled Man",
     "reference": "Acts 3",
     "testament": "new",
     "text": "Peter and John went to the temple to pray. A man who couldn't walk sat at the gate begging. He asked for money. Peter said, 'I don't have silver or gold, but I'll give you what I have. In Jesus' name, walk!' He took the man's hand and pulled him up. The man's feet and ankles got strong instantly! He walked, jumped, and praised God!",
@@ -1405,6 +1366,45 @@ const STORIES = [
           "Cried"
         ],
         "answer": 0
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Saul",
+    "reference": "Acts 9",
+    "testament": "new",
+    "text": "Saul hated Christians and arrested them. On the road to Damascus, a bright light blinded him! A voice said, 'Saul, why do you hurt Me?' It was Jesus. Saul couldn't see for three days. Then a man named Ananias prayed for him. Scales fell from his eyes! Saul believed, got baptized, and became Paul — a great missionary who told everyone about Jesus.",
+    "quiz": [
+      {
+        "q": "What happened to Saul on the road?",
+        "options": [
+          "He fell",
+          "A bright light blinded him",
+          "He got lost",
+          "He met a friend"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Who spoke to Saul?",
+        "options": [
+          "An angel",
+          "Jesus",
+          "Peter",
+          "Ananias"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What name did Saul take after believing?",
+        "options": [
+          "Peter",
+          "John",
+          "Paul",
+          "James"
+        ],
+        "answer": 2
       }
     ]
   },
@@ -1449,40 +1449,40 @@ const STORIES = [
   },
   {
     "id": 38,
-    "title": "Peter and Cornelius",
-    "reference": "Acts 10",
+    "title": "The New Heaven and New Earth",
+    "reference": "Revelation 21-22",
     "testament": "new",
-    "text": "Cornelius was a kind man. He prayed to God every day. An angel told him to send for Peter. Peter saw a vision: a big sheet came down from heaven, full of animals. God said, 'Do not call unclean what God has made clean.' Peter went to Cornelius' house and told them about Jesus. The Holy Spirit came to them all! God loves people from every land.",
+    "text": "God showed John a vision of the future. A new heaven and new earth — no more sadness, pain, or death! God will live with His people. The city shines like a precious jewel. A river of life flows from God's throne. The tree of life gives fruit every month. Jesus says, 'I'm coming soon!' Everyone who loves Him will live with God forever in perfect joy.",
     "quiz": [
       {
-        "q": "Who did the angel tell Cornelius to send for?",
+        "q": "What will be gone in the new earth?",
         "options": [
-          "Peter",
-          "Paul",
-          "John",
-          "James"
+          "Animals",
+          "Sadness, pain, and death",
+          "Plants",
+          "Water"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What flows from God's throne?",
+        "options": [
+          "A river of life",
+          "Gold",
+          "Light",
+          "Music"
         ],
         "answer": 0
       },
       {
-        "q": "What did Peter see in his vision?",
+        "q": "What does Jesus say at the end?",
         "options": [
-          "A big sheet full of animals",
-          "A bright star",
-          "A burning bush",
-          "A river"
+          "Goodbye",
+          "I'm coming soon!",
+          "The end",
+          "Wait here"
         ],
-        "answer": 0
-      },
-      {
-        "q": "What did God show Peter?",
-        "options": [
-          "God loves people from every land",
-          "God loves only one land",
-          "Peter should stay home",
-          "Cornelius was wrong"
-        ],
-        "answer": 0
+        "answer": 1
       }
     ]
   }
@@ -1699,9 +1699,46 @@ function smoothPath(pts) {
   return d;
 }
 
-/* One layout function drives both the path and the tiles, so the trail
-   always passes through every medallion. The map is one wide strip
-   travelled sideways: x runs left to right, y winds gently. */
+/* One big illustrated map: the background image IS the map. The 38
+   stations are numbered dots placed along the dirt road in the image,
+   traced from the illustration left to right (Creation garden -> Ark ->
+   Red Sea -> manger -> river bridge -> golden city). Tapping a dot
+   opens that story; dragging the strip travels along the map. */
+const MAP_PATH = [
+  [0.02, 0.62], [0.08, 0.58], [0.16, 0.52], [0.24, 0.46],
+  [0.30, 0.40], [0.38, 0.37], [0.46, 0.35], [0.52, 0.36],
+  [0.56, 0.44], [0.54, 0.56], [0.48, 0.66], [0.40, 0.73],
+  [0.46, 0.78], [0.58, 0.76], [0.68, 0.70], [0.76, 0.62],
+  [0.83, 0.52], [0.89, 0.42], [0.94, 0.30], [0.97, 0.24]
+];
+
+/* Sample n evenly spaced points (by arc length) along a polyline. */
+function samplePath(pts, n) {
+  const segLen = [];
+  let total = 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const len = Math.hypot(pts[i + 1].x - pts[i].x, pts[i + 1].y - pts[i].y);
+    segLen.push(len);
+    total += len;
+  }
+  const out = [];
+  for (let k = 0; k < n; k++) {
+    const target = (k / (n - 1)) * total;
+    let acc = 0;
+    let j = 0;
+    while (j < segLen.length - 1 && acc + segLen[j] < target) {
+      acc += segLen[j];
+      j++;
+    }
+    const t = segLen[j] ? (target - acc) / segLen[j] : 0;
+    out.push({
+      x: pts[j].x + (pts[j + 1].x - pts[j].x) * t,
+      y: pts[j].y + (pts[j + 1].y - pts[j].y) * t
+    });
+  }
+  return out;
+}
+
 function buildMap() {
   const map = document.getElementById('map');
   const wrap = document.getElementById('map-wrap');
@@ -1713,85 +1750,22 @@ function buildMap() {
   if (!map || !svg || !stopsEl) return;
 
   const H = (wrap && wrap.clientHeight) || 500;
-  const medal = wrap && wrap.clientWidth < 480 ? 92 : 104;
-  const LEFT_PAD = 170;
-  const STEP_X = 200;
-  const END_SPACE = 700;
   const N = STORIES.length;
-  const W = LEFT_PAD + (N - 1) * STEP_X + END_SPACE;
-  const midY = Math.round(H * 0.46);
-  const amp = Math.min(100, Math.round(H * 0.20));
-
-  const pts = STORIES.map((s, i) => ({
-    x: LEFT_PAD + i * STEP_X,
-    y: midY + amp * Math.sin(i * 0.9)
-  }));
+  // The background image is 2736x912 (3:1); the strip is exactly as
+  // wide as the image at this height.
+  const W = Math.round(H * 3);
+  const pathPx = MAP_PATH.map(([fx, fy]) => ({ x: fx * W, y: fy * H }));
+  const pts = samplePath(pathPx, N);
 
   map.style.width = W + 'px';
   svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
   svg.setAttribute('width', W);
   svg.setAttribute('height', H);
+  // The illustration already has the road, hills, river and city:
+  // draw nothing over it.
+  svg.innerHTML = '';
 
-  // River band between story 19 and story 20 (the crossing).
-  const rx1 = pts[18].x + STEP_X * 0.55;
-  const rx2 = pts[18].x + STEP_X * 0.95;
-  const riverMidX = (rx1 + rx2) / 2;
-
-  let s = '';
-  // Soft hills along the top and bottom edges: green in the Old
-  // Testament, gold after.
-  for (let i = 0; i < N; i += 3) {
-    const top = (i % 6 === 0);
-    const hx = pts[i].x + (i % 6 === 0 ? -140 : 140);
-    const hy = top ? 34 : H - 34;
-    const fill = i < 19 ? '#7BAF6B' : '#E9A93F';
-    s += '<ellipse cx="' + hx + '" cy="' + hy + '" rx="86" ry="24" fill="' + fill + '" opacity="0.16"/>';
-  }
-  // River band: a gentle vertical S-curve from top to bottom.
-  s += '<path d="M ' + rx1.toFixed(1) + ' 0 C ' + (rx1 + 20).toFixed(1) + ' ' + (H * 0.33).toFixed(1) + ' ' + (rx1 - 20).toFixed(1) + ' ' + (H * 0.66).toFixed(1) + ' ' + rx1.toFixed(1) + ' ' + H
-    + ' L ' + rx2.toFixed(1) + ' ' + H + ' C ' + (rx2 - 20).toFixed(1) + ' ' + (H * 0.66).toFixed(1) + ' ' + (rx2 + 20).toFixed(1) + ' ' + (H * 0.33).toFixed(1) + ' ' + rx2.toFixed(1) + ' 0 Z" fill="#6FA3C8" opacity="0.25"/>';
-  // A few small trees, kept clear of the stops, the waymarker and the end.
-  for (let k = 0; k < 26; k++) {
-    const tx = 100 + ((k * 97 + 31) % 100) / 100 * (W - 200);
-    const ty = 70 + ((k * 53 + 17) % 100) / 100 * (H - 160);
-    let clear = true;
-    for (let i = 0; i < N; i++) {
-      if (Math.abs(pts[i].x - tx) < 110 && Math.abs(pts[i].y - ty) < 120) { clear = false; break; }
-    }
-    if (tx > rx1 - 24 && tx < rx2 + 24) clear = false;
-    if (Math.abs(tx - riverMidX) < 120 && ty < 130) clear = false;
-    if (tx > W - 560 && ty > H - 200) clear = false;
-    if (!clear) continue;
-    s += '<g opacity="0.55"><rect x="' + (tx - 3) + '" y="' + ty + '" width="6" height="14" fill="#8A6B45"/><circle cx="' + tx + '" cy="' + (ty - 6) + '" r="15" fill="#6FA860"/></g>';
-  }
-  // The trail itself: a board-game path — brown edge, cream middle,
-  // dotted centre line. It runs on past the last stop to the city gates.
-  const cityX = W - 210;
-  const d = smoothPath(pts.concat([{ x: cityX, y: midY }]));
-  s += '<path d="' + d + '" fill="none" stroke="#A9713F" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>';
-  s += '<path d="' + d + '" fill="none" stroke="#F7EBCB" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>';
-  s += '<path d="' + d + '" fill="none" stroke="#C08A4E" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 14"/>';
-  // Station rings: a white pad under each stop, like a board-game space.
-  for (let i = 0; i < N; i++) {
-    s += '<circle cx="' + pts[i].x.toFixed(1) + '" cy="' + pts[i].y.toFixed(1) + '" r="62" fill="#FFFDF5" stroke="#A9713F" stroke-width="3"/>';
-  }
-  // Golden city at the end of the journey, far right.
-  const cy = H - 200;
-  s += '<g fill="#E9A93F" opacity="0.85">'
-    + '<rect x="' + (cityX - 78) + '" y="' + (cy + 18) + '" width="34" height="52"/>'
-    + '<rect x="' + (cityX - 24) + '" y="' + cy + '" width="48" height="70"/>'
-    + '<rect x="' + (cityX + 44) + '" y="' + (cy + 26) + '" width="30" height="44"/>'
-    + '</g><g fill="#C98F2E" opacity="0.9">'
-    + '<path d="M ' + (cityX - 82) + ' ' + (cy + 18) + ' L ' + (cityX - 61) + ' ' + (cy - 2) + ' L ' + (cityX - 40) + ' ' + (cy + 18) + ' Z"/>'
-    + '<path d="M ' + (cityX - 28) + ' ' + cy + ' L ' + cityX + ' ' + (cy - 24) + ' L ' + (cityX + 28) + ' ' + cy + ' Z"/>'
-    + '<path d="M ' + (cityX + 40) + ' ' + (cy + 26) + ' L ' + (cityX + 59) + ' ' + (cy + 8) + ' L ' + (cityX + 78) + ' ' + (cy + 26) + ' Z"/>'
-    + '</g>';
-  svg.innerHTML = s;
-
-  // Tiles. Cover art loads eagerly: on a strip this wide, lazy images
-  // below the first screen never load until scrolled to, so stops past
-  // the first view stayed blank white circles.
-  const counts = readCounts();
+  // Numbered dots on the road. Tap one to open its story.
   stopsEl.innerHTML = '';
   STORIES.forEach((story, i) => {
     const a = document.createElement('a');
@@ -1803,59 +1777,24 @@ function buildMap() {
     a.style.left = pts[i].x.toFixed(1) + 'px';
     a.style.top = pts[i].y.toFixed(1) + 'px';
     a.setAttribute('aria-label', 'Story ' + story.id + ': ' + story.title);
-    const imgSrc = story.id === 1
-      ? 'assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg'
-      : 'assets/images/story-' + story.id + '.svg';
-    const stars = '★'.repeat(starCount(counts[story.id] || 0));
-    a.innerHTML = '<span class="map-stop-medal-wrap"><span class="map-stop-medal">'
-      + '<img src="' + imgSrc + '" alt="" loading="eager" decoding="async" draggable="false" onerror="this.closest(\'.map-stop\').classList.add(\'img-missing\')">'
-      + '<span class="map-stop-num-fallback">' + story.id + '</span></span>'
-      + '<span class="map-stop-num">' + story.id + '</span></span>'
-      + '<span class="map-stop-sign"><span class="map-stop-title">' + story.title + '</span>'
-      + '<span class="map-stop-stars">' + stars + '</span></span>';
+    a.setAttribute('data-title', story.title);
+    a.textContent = story.id;
     stopsEl.appendChild(a);
   });
 
-  // Board-game scene vignettes: watercolor illustrations pinned on the
-  // board near their story, clear of the stops. Top vignettes sit above
-  // low stops; the Nativity sits below its high stop.
-  const vignettesEl = document.getElementById('map-vignettes');
-  const VIGNETTES = [
-    { story: 1, src: 'assets/images/map/vignette-creation.jpg', side: 'top', w: 140, y: 64 },
-    { story: 3, src: 'assets/images/map/vignette-ark.jpg', side: 'top', w: 170, y: 70 },
-    { story: 10, src: 'assets/images/map/vignette-redsea.jpg', side: 'top', w: 170, y: 70 },
-    { story: 20, src: 'assets/images/map/vignette-nativity.jpg', side: 'bottom', w: 170, y: 70 }
-  ];
-  if (vignettesEl) {
-    vignettesEl.innerHTML = '';
-    VIGNETTES.forEach((v, k) => {
-      const img = document.createElement('img');
-      img.className = 'map-vignette';
-      img.src = v.src;
-      img.alt = '';
-      img.draggable = false;
-      img.style.width = v.w + 'px';
-      img.style.left = pts[v.story - 1].x.toFixed(1) + 'px';
-      img.style.top = (v.side === 'top' ? v.y : H - v.y).toFixed(1) + 'px';
-      img.style.transform = 'translate(-50%, -50%) rotate(' + (k % 2 === 0 ? -2 : 2) + 'deg)';
-      vignettesEl.appendChild(img);
-    });
-  }
-
-  // Labels.
+  // Labels, clamped so they stay inside the strip.
   if (startEl) {
-    // START signpost sits to the left of the first tile.
-    startEl.style.left = (pts[0].x - 120).toFixed(1) + 'px';
-    startEl.style.top = pts[0].y.toFixed(1) + 'px';
+    startEl.style.left = Math.max(pts[0].x, 70).toFixed(1) + 'px';
+    startEl.style.top = (pts[0].y - 56).toFixed(1) + 'px';
   }
   if (waymarkerEl) {
-    // On the river band, near the top, clear of the trail and the stops.
-    waymarkerEl.style.left = riverMidX.toFixed(1) + 'px';
-    waymarkerEl.style.top = '56px';
+    // New Testament begins at story 20 (the manger).
+    waymarkerEl.style.left = pts[19].x.toFixed(1) + 'px';
+    waymarkerEl.style.top = (pts[19].y - 56).toFixed(1) + 'px';
   }
   if (endEl) {
-    endEl.style.left = cityX.toFixed(1) + 'px';
-    endEl.style.top = (H - 118).toFixed(1) + 'px';
+    endEl.style.left = Math.min(pts[N - 1].x, W - 180).toFixed(1) + 'px';
+    endEl.style.top = (pts[N - 1].y + 36).toFixed(1) + 'px';
   }
 
   if (window.__mapScroll) window.__mapScroll.refresh();

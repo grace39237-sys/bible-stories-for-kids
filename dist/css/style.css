@@ -779,27 +779,21 @@ p {
 
 .map {
   position: relative;
-  background: #FFF6DC;
   height: 100%;
   overflow: hidden;
-  border-top: 3px solid #E8C97A;
-  border-bottom: 3px solid #E8C97A;
 }
 
-#map-vignettes {
+/* The big illustrated map: one picture is the whole board. */
+#map-bg {
   position: absolute;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.map-vignette {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  border: 6px solid #FFFDF5;
-  border-radius: 12px;
-  box-shadow: 0 6px 16px rgba(74, 50, 38, 0.3);
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: auto;
   display: block;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 #map-svg {
@@ -811,126 +805,63 @@ p {
   pointer-events: none;
 }
 
+/* Numbered station dots on the road in the picture, like the
+   reference board book. Tap one to open its story. */
 .map-stop {
   position: absolute;
   transform: translate(-50%, -50%);
   display: flex;
-  flex-direction: column;
   align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #FFFDF5;
+  border: 3px solid #A9713F;
+  box-shadow: 0 4px 12px rgba(74, 50, 38, 0.3);
   text-decoration: none;
-  color: inherit;
-  width: 160px;
+  color: #4A3226;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1;
   z-index: 2;
 }
 
-.map-stop-medal-wrap {
-  position: relative;
-  display: block;
-  width: 104px;
-  height: 104px;
-  flex-shrink: 0;
+.map-stop.new {
+  border-color: #B4762A;
 }
 
-.map-stop-medal {
-  display: block;
-  position: relative;
-  width: 104px;
-  height: 104px;
-  border-radius: 50%;
-  background: #FFFDF5;
-  border: 5px solid #FFFDF5;
-  box-shadow: 0 6px 18px rgba(74, 50, 38, 0.28);
-  overflow: hidden;
-  flex-shrink: 0;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+.map-stop:hover,
+.map-stop:active,
+.map-stop:focus-visible {
+  transform: translate(-50%, -50%) scale(1.14);
+  box-shadow: 0 8px 18px rgba(74, 50, 38, 0.38);
 }
 
-.map-stop-medal img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.map-stop-medal .map-stop-num-fallback {
-  display: none;
-  width: 100%;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  font-size: 2.5rem;
-  font-weight: 800;
-  color: #4A90D9;
-  background: #EAF3FC;
-}
-
-.map-stop.img-missing .map-stop-medal img {
-  display: none;
-}
-
-.map-stop.img-missing .map-stop-medal .map-stop-num-fallback {
-  display: flex;
-}
-
-.map-stop:active .map-stop-medal,
-.map-stop:hover .map-stop-medal {
-  transform: scale(1.06);
-  box-shadow: 0 10px 24px rgba(74, 50, 38, 0.34);
-}
-
-.map-stop-num {
+/* Story title tooltip on hover / keyboard focus. */
+.map-stop::after {
+  content: attr(data-title);
   position: absolute;
-  top: -4px;
-  right: -4px;
-  min-width: 30px;
-  height: 30px;
-  padding: 0 6px;
-  border-radius: var(--radius-full);
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
   background: #4A3226;
   color: #FFFDF5;
-  font-size: 0.9rem;
-  font-weight: 800;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 2px 6px rgba(74, 50, 38, 0.3);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  z-index: 3;
 }
 
-.map-stop.new .map-stop-num {
-  background: #B4762A;
-}
-
-.map-stop-sign {
-  margin-top: 8px;
-  background: #FFFDF5;
-  border: 2px solid #E3D3AC;
-  border-radius: 12px;
-  padding: 6px 10px 7px;
-  text-align: center;
-  box-shadow: 0 3px 10px rgba(74, 50, 38, 0.16);
-  max-width: 160px;
-}
-
-.map-stop-title {
-  display: block;
-  font-size: 0.92rem;
-  font-weight: 800;
-  line-height: 1.25;
-  color: #4A3226;
-}
-
-.map-stop-stars {
-  display: block;
-  margin-top: 2px;
-  font-size: 0.85rem;
-  line-height: 1;
-  color: #E9A93F;
-  letter-spacing: 1px;
-  min-height: 0.85rem;
-}
-
-.map-stop-stars:empty {
-  display: none;
+.map-stop:hover::after,
+.map-stop:focus-visible::after {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
 }
 
 .map-start {
@@ -987,20 +918,8 @@ p {
 
 @media (max-width: 480px) {
   .map-stop {
-    width: 140px;
-  }
-  .map-stop-medal-wrap {
-    width: 92px;
-    height: 92px;
-  }
-  .map-stop-medal {
-    width: 92px;
-    height: 92px;
-  }
-  .map-stop-sign {
-    max-width: 140px;
-  }
-  .map-stop-title {
-    font-size: 0.85rem;
+    width: 40px;
+    height: 40px;
+    font-size: 0.95rem;
   }
 }

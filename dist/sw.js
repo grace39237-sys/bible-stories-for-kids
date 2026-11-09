@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bible-stories-20261109-2';
+const CACHE_NAME = 'bible-stories-20261109-3';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
@@ -10,10 +10,7 @@ const urlsToCache = [
   '/bible/assets/images/favicon.svg',
   '/bible/assets/images/icon-192.svg',
   '/bible/assets/images/icon-512.svg',
-  '/bible/assets/images/map/vignette-creation.jpg',
-  '/bible/assets/images/map/vignette-ark.jpg',
-  '/bible/assets/images/map/vignette-redsea.jpg',
-  '/bible/assets/images/map/vignette-nativity.jpg'
+  '/bible/assets/images/map/map-bg.jpg'
 ];
 
 for (let i = 1; i <= 38; i++) {
