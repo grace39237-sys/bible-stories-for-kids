@@ -1707,8 +1707,8 @@ function smoothPath(pts) {
 const MAP_PATH = [
   [0.02, 0.62], [0.08, 0.58], [0.16, 0.52], [0.24, 0.46],
   [0.30, 0.40], [0.38, 0.37], [0.46, 0.35], [0.52, 0.36],
-  [0.56, 0.44], [0.54, 0.56], [0.48, 0.66], [0.40, 0.73],
-  [0.46, 0.78], [0.58, 0.76], [0.68, 0.70], [0.76, 0.62],
+  [0.56, 0.44], [0.54, 0.56], [0.48, 0.66], [0.38, 0.74],
+  [0.50, 0.82], [0.62, 0.78], [0.70, 0.70], [0.76, 0.62],
   [0.83, 0.52], [0.89, 0.42], [0.94, 0.30], [0.97, 0.24]
 ];
 
@@ -1782,19 +1782,21 @@ function buildMap() {
     stopsEl.appendChild(a);
   });
 
-  // Labels, clamped so they stay inside the strip.
+  // Labels, clamped so they stay inside the strip and clear of the dots.
   if (startEl) {
+    // Below the first dot: the road leaves up-right, so below is clear.
     startEl.style.left = Math.max(pts[0].x, 70).toFixed(1) + 'px';
-    startEl.style.top = (pts[0].y - 56).toFixed(1) + 'px';
+    startEl.style.top = (pts[0].y + 42).toFixed(1) + 'px';
   }
   if (waymarkerEl) {
-    // New Testament begins at story 20 (the manger).
+    // New Testament begins at story 20 (the manger): high above the dots.
     waymarkerEl.style.left = pts[19].x.toFixed(1) + 'px';
-    waymarkerEl.style.top = (pts[19].y - 56).toFixed(1) + 'px';
+    waymarkerEl.style.top = (pts[19].y - 88).toFixed(1) + 'px';
   }
   if (endEl) {
+    // Below the golden city, clear of the last dots.
     endEl.style.left = Math.min(pts[N - 1].x, W - 180).toFixed(1) + 'px';
-    endEl.style.top = (pts[N - 1].y + 36).toFixed(1) + 'px';
+    endEl.style.top = (pts[N - 1].y + 84).toFixed(1) + 'px';
   }
 
   if (window.__mapScroll) window.__mapScroll.refresh();
