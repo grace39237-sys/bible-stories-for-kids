@@ -794,11 +794,17 @@ function createLayerEl(layer, pageIdx) {
   // Idle animation class
   if (layer.idle) el.classList.add(layer.idle);
   
-  // Tap handler
+  // Tap handler (a drag suppresses the tap action: see makeLayerDraggable).
   el.addEventListener('click', (e) => {
     e.stopPropagation();
+    if (el.dataset.justDragged === '1') {
+      delete el.dataset.justDragged;
+      return;
+    }
     handleLayerTap(layer, el, pageIdx);
   });
+  // Draggable: kids drag the floating picture around the scene.
+  makeLayerDraggable(el);
   
   return el;
 }
@@ -1381,19 +1387,58 @@ function toggleDayNight() {
   playSynth('chime');
 }
 
-// ===== SWIPE NAVIGATION =====
-function handleTouchStart(e) {
-  // Starting a drag/swipe is a scene interaction: drop a pending advance.
-  cancelAutoAdvance();
-  state.touchStartX = e.type === 'mousedown' ? e.clientX : e.touches[0].clientX;
-}
-function handleTouchEnd(e) {
-  const endX = e.type === 'mouseup' ? e.clientX : e.changedTouches[0].clientX;
-  const diff = endX - state.touchStartX;
-  if (Math.abs(diff) > 60 && !state.isTransitioning) {
-    if (diff > 0) goPrev();
-    else goNext();
-  }
+// ===== DRAG LAYERS =====
+// Kids drag the floating pictures around the scene to play with them.
+// Dragging a picture must NEVER turn the page: there is no swipe
+// navigation at all (pages change only via Prev/Next, the progress
+// dots, or the keyboard arrows). A drag moves the picture; a plain
+// tap (no real move) still plays the picture's tap action.
+function makeLayerDraggable(el) {
+  let drag = null;
+  el.addEventListener('pointerdown', (e) => {
+    // A scene interaction cancels a pending auto-advance.
+    cancelAutoAdvance();
+    const stageRect = els.stage.getBoundingClientRect();
+    const r = el.getBoundingClientRect();
+    drag = {
+      startX: e.clientX, startY: e.clientY,
+      startLeft: r.left - stageRect.left,
+      startTop: r.top - stageRect.top,
+      moved: false
+    };
+    el.setPointerCapture(e.pointerId);
+  });
+  el.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.startX;
+    const dy = e.clientY - drag.startY;
+    if (!drag.moved && Math.hypot(dx, dy) < 8) return;
+    if (!drag.moved) {
+      drag.moved = true;
+      el.classList.add('dragging');
+      // Switch to left/top positioning so the drag controls the spot.
+      el.style.right = 'auto';
+      el.style.bottom = 'auto';
+    }
+    const stageRect = els.stage.getBoundingClientRect();
+    const r = el.getBoundingClientRect();
+    let nx = drag.startLeft + dx;
+    let ny = drag.startTop + dy;
+    // Keep the picture inside the stage.
+    nx = Math.max(0, Math.min(nx, stageRect.width - r.width));
+    ny = Math.max(0, Math.min(ny, stageRect.height - r.height));
+    el.style.left = (nx / stageRect.width * 100).toFixed(2) + '%';
+    el.style.top = (ny / stageRect.height * 100).toFixed(2) + '%';
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    const wasDrag = drag.moved;
+    drag = null;
+    el.classList.remove('dragging');
+    if (wasDrag) el.dataset.justDragged = '1';
+  };
+  el.addEventListener('pointerup', endDrag);
+  el.addEventListener('pointercancel', endDrag);
 }
 
 // ===== FULLSCREEN =====
@@ -1447,11 +1492,8 @@ function bindEvents() {
   // propagation or cancel in their own handlers) drops a pending advance.
   els.stage.addEventListener('click', cancelAutoAdvance);
   
-  // Swipe
-  els.stage.addEventListener('mousedown', handleTouchStart);
-  els.stage.addEventListener('mouseup', handleTouchEnd);
-  els.stage.addEventListener('touchstart', handleTouchStart, {passive: true});
-  els.stage.addEventListener('touchend', handleTouchEnd, {passive: true});
+  // No swipe page-turn: dragging moves the floating pictures, it
+  // never changes the page (kids drag pictures to play with them).
   
   // Keyboard
   document.addEventListener('keydown', (e) => {

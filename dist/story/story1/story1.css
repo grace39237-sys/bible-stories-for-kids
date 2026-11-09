@@ -64,6 +64,16 @@
 
 .layer:active, .layer.tapped { transform: scale(0.92); }
 
+/* While a picture is being dragged: pause its idle motion, lift it
+   above the others, and show it is being held. */
+.layer.dragging {
+  animation-play-state: paused;
+  z-index: 20;
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
+  cursor: grabbing;
+  touch-action: none;
+}
+
 @keyframes bounce {
   0%, 100% { transform: scale(1) translateY(0); }
   30% { transform: scale(1.15, 0.9) translateY(-8px); }

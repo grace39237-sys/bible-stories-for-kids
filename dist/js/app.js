@@ -1799,7 +1799,8 @@ function buildMap() {
       ? 'assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg'
       : 'assets/images/story-' + story.id + '.svg';
     const stars = '★'.repeat(starCount(counts[story.id] || 0));
-    a.innerHTML = '<span class="map-stop-dot">' + story.id + '</span>'
+    a.innerHTML = '<img class="map-stop-bg" src="' + imgSrc + '" alt="" loading="eager" decoding="async" draggable="false" onerror="this.remove()">'
+      + '<span class="map-stop-dot">' + story.id + '</span>'
       + '<span class="map-stop-pop"><span class="map-stop-medal">'
       + '<img src="' + imgSrc + '" alt="" loading="eager" decoding="async" draggable="false" onerror="this.closest(\'.map-stop\').classList.add(\'img-missing\')">'
       + '<span class="map-stop-num-fallback">' + story.id + '</span></span>'

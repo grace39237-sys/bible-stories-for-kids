@@ -1,4 +1,4 @@
-<?php $APP_VERSION = '20261109-8'; ?>
+<?php $APP_VERSION = '20261109-9'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,13 +29,6 @@
     <div class="map-edge-fade left" aria-hidden="true"></div>
     <div class="map-edge-fade right" aria-hidden="true"></div>
   </div>
-
-  <footer class="footer" role="contentinfo">
-    <div class="footer-content">
-      <p>Bible Stories for Kids — 38 Original Retellings for Children</p>
-      <p>Built with love for young readers everywhere</p>
-    </div>
-  </footer>
 
   <script src="js/app.js?v=<?= $APP_VERSION ?>"></script>
 </body>
