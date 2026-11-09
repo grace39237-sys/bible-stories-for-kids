@@ -1700,17 +1700,30 @@ function smoothPath(pts) {
 }
 
 /* One big illustrated map: the background image IS the map. The 38
-   stations are numbered dots placed along the dirt road in the image,
-   traced from the illustration left to right (Creation garden -> Ark ->
-   Red Sea -> manger -> river bridge -> golden city). Tapping a dot
+   stations are numbered dots placed along the road in the image.
+   Positions were arranged by the owner in the map editor (2026-11-09):
+   fractions of the image width/height, image 2736x912. Tapping a dot
    opens that story; dragging the strip travels along the map. */
 const MAP_PATH = [
-  [0.02, 0.62], [0.08, 0.58], [0.16, 0.52], [0.24, 0.46],
-  [0.30, 0.40], [0.38, 0.37], [0.46, 0.35], [0.52, 0.36],
-  [0.56, 0.44], [0.54, 0.56], [0.48, 0.66], [0.38, 0.74],
-  [0.50, 0.82], [0.62, 0.78], [0.70, 0.70], [0.76, 0.62],
-  [0.83, 0.52], [0.89, 0.42], [0.94, 0.30], [0.97, 0.24]
+  [0.0800, 0.2102], [0.1256, 0.2619], [0.1695, 0.3368], [0.0359, 0.5724],
+  [0.0853, 0.6137], [0.1310, 0.6875], [0.1831, 0.6965], [0.2258, 0.6160],
+  [0.2616, 0.5051], [0.3100, 0.4533], [0.3607, 0.4221], [0.3974, 0.3202],
+  [0.4160, 0.1822], [0.4550, 0.0791], [0.4982, 0.1370], [0.5090, 0.2750],
+  [0.5044, 0.4210], [0.4732, 0.5260], [0.4270, 0.5965], [0.3976, 0.7679],
+  [0.4444, 0.7608], [0.4961, 0.7124], [0.5362, 0.6228], [0.5617, 0.7410],
+  [0.6060, 0.6821], [0.6463, 0.5956], [0.6623, 0.4583], [0.6985, 0.5483],
+  [0.7403, 0.6197], [0.7797, 0.7033], [0.8247, 0.7690], [0.8569, 0.8763],
+  [0.8897, 0.7592], [0.9312, 0.6919], [0.9467, 0.5601], [0.9101, 0.4663],
+  [0.8650, 0.4367], [0.8616, 0.2995]
 ];
+/* Label offsets from their anchor dot's centre, as fractions of the
+   image width/height (owner-arranged, 2026-11-09). START anchors on
+   dot 1, New Testament on dot 20, FINISH on dot 38. */
+const LABEL_OFFSETS = {
+  start: [-0.0271, -0.1275],
+  waymarker: [-0.0535, 0.1029],
+  end: [0.0604, -0.0199]
+};
 
 /* Sample n evenly spaced points (by arc length) along a polyline. */
 function samplePath(pts, n) {
@@ -1793,22 +1806,20 @@ function buildMap() {
     stopsEl.appendChild(a);
   });
 
-  // Labels, placed clear of the dots.
+  // Labels, placed at the owner-arranged offsets from their anchor dot.
   if (startEl) {
-    // Below the first dot: the road leaves up-right, so below is clear.
-    startEl.style.left = Math.max(pts[0].x, 70).toFixed(1) + 'px';
-    startEl.style.top = (pts[0].y + 42).toFixed(1) + 'px';
+    startEl.style.left = (pts[0].x + LABEL_OFFSETS.start[0] * W).toFixed(1) + 'px';
+    startEl.style.top = (pts[0].y + LABEL_OFFSETS.start[1] * H).toFixed(1) + 'px';
   }
   if (waymarkerEl) {
-    // New Testament begins at story 20 (the manger): high above the dots,
-    // clear of the hover medal (which reaches 52px above the dot).
-    waymarkerEl.style.left = pts[19].x.toFixed(1) + 'px';
-    waymarkerEl.style.top = (pts[19].y - 104).toFixed(1) + 'px';
+    // New Testament begins at story 20 (the manger).
+    waymarkerEl.style.left = (pts[19].x + LABEL_OFFSETS.waymarker[0] * W).toFixed(1) + 'px';
+    waymarkerEl.style.top = (pts[19].y + LABEL_OFFSETS.waymarker[1] * H).toFixed(1) + 'px';
   }
   if (endEl) {
-    // Above the last dot, at the golden city.
-    endEl.style.left = Math.min(pts[N - 1].x, W - 80).toFixed(1) + 'px';
-    endEl.style.top = (pts[N - 1].y - 62).toFixed(1) + 'px';
+    // FINISH at the golden city (story 38).
+    endEl.style.left = (pts[N - 1].x + LABEL_OFFSETS.end[0] * W).toFixed(1) + 'px';
+    endEl.style.top = (pts[N - 1].y + LABEL_OFFSETS.end[1] * H).toFixed(1) + 'px';
   }
 
   if (window.__mapScroll) window.__mapScroll.refresh();

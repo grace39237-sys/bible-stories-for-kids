@@ -28,14 +28,14 @@ const STORY1 = {
         "Let's go back to the very beginning."
       ],
       layers: [
-        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '20%', bottom: '5%', width: '22%', idle: 'bob', tap: 'bounce'},
-        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', left: '3%', bottom: '12%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', right: '4%', bottom: '2%', width: '14%', idle: 'bob', tap: 'bounce'},
-        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '9%', top: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '46%', top: '8%', width: '14%', idle: 'orbit', tap: 'bounce', path: true},
-        {id: 'dolphin', src: '../assets/images/story-1/cut-s0-dolphin.png', left: '56%', bottom: '32%', width: '16%', idle: 'swim', tap: 'bounce'},
-        {id: 'fish', src: '../assets/images/story-1/cut-s0-fish.png', left: '40%', bottom: '34%', width: '10%', idle: 'swim', tap: 'bounce'},
-        {id: 'turtle', src: '../assets/images/story-1/cut-s0-turtle.png', left: '42%', bottom: '6%', width: '12%', idle: 'bob', tap: 'bounce'}
+        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '20%', bottom: '5%', width: '22%', idle: 'bob', tap: 'trumpet'},
+        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', left: '3%', bottom: '12%', width: '16%', idle: 'bob', tap: 'run'},
+        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', right: '4%', bottom: '2%', width: '14%', idle: 'bob', tap: 'wave'},
+        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '9%', top: '15%', width: '12%', idle: 'bob', tap: 'dance'},
+        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '46%', top: '8%', width: '14%', idle: 'orbit', tap: 'fly', path: true},
+        {id: 'dolphin', src: '../assets/images/story-1/cut-s0-dolphin.png', left: '56%', bottom: '32%', width: '16%', idle: 'swim', tap: 'leap'},
+        {id: 'fish', src: '../assets/images/story-1/cut-s0-fish.png', left: '40%', bottom: '34%', width: '10%', idle: 'swim', tap: 'leap'},
+        {id: 'turtle', src: '../assets/images/story-1/cut-s0-turtle.png', left: '42%', bottom: '6%', width: '12%', idle: 'bob', tap: 'hide'}
       ],
       collectStar: true,
       starPos: {left: '90%', top: '8%'}
@@ -167,12 +167,12 @@ const STORY1 = {
         "\"Fill the world!\" God said."
       ],
       layers: [
-        {id: 'fish', src: '../assets/images/story-1/cut-s5-fish.png', left: '10%', top: '55%', width: '12%', idle: 'swim', tap: 'bounce'},
-        {id: 'whale', src: '../assets/images/story-1/cut-s5-whale.png', left: '25%', top: '35%', width: '26%', idle: 'swim', tap: 'bounce'},
-        {id: 'shark', src: '../assets/images/story-1/cut-s5-shark.png', right: '15%', top: '45%', width: '20%', idle: 'swim', tap: 'bounce'},
-        {id: 'crab', src: '../assets/images/story-1/cut-s5-crab.png', left: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'oyster', src: '../assets/images/story-1/cut-s5-oyster.png', right: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '50%', top: '5%', width: '14%', idle: 'orbit', tap: 'bounce', path: true}
+        {id: 'fish', src: '../assets/images/story-1/cut-s5-fish.png', left: '10%', top: '55%', width: '12%', idle: 'swim', tap: 'leap'},
+        {id: 'whale', src: '../assets/images/story-1/cut-s5-whale.png', left: '25%', top: '35%', width: '26%', idle: 'swim', tap: 'leap'},
+        {id: 'shark', src: '../assets/images/story-1/cut-s5-shark.png', right: '15%', top: '45%', width: '20%', idle: 'swim', tap: 'leap'},
+        {id: 'crab', src: '../assets/images/story-1/cut-s5-crab.png', left: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'hide'},
+        {id: 'oyster', src: '../assets/images/story-1/cut-s5-oyster.png', right: '20%', bottom: '5%', width: '12%', idle: 'bob', tap: 'hide'},
+        {id: 'pelican', src: '../assets/images/story-1/cut-s0-pelican.png', left: '50%', top: '5%', width: '14%', idle: 'orbit', tap: 'fly', path: true}
       ],
       collectStar: true,
       starPos: {right: '8%', top: '8%'}
@@ -195,12 +195,12 @@ const STORY1 = {
         "So many animals, all different and all wonderful!"
       ],
       layers: [
-        {id: 'donkey', src: '../assets/images/story-1/cut-s6-donkey.png', left: '3%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', left: '22%', bottom: '8%', width: '14%', idle: 'bob', tap: 'bounce'},
-        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '38%', bottom: '3%', width: '20%', idle: 'bob', tap: 'bounce'},
-        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '18%', bottom: '15%', width: '12%', idle: 'bob', tap: 'bounce'},
-        {id: 'bear', src: '../assets/images/story-1/cut-s6-bear.png', right: '5%', bottom: '5%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', right: '22%', bottom: '8%', width: '15%', idle: 'bob', tap: 'bounce'}
+        {id: 'donkey', src: '../assets/images/story-1/cut-s6-donkey.png', left: '3%', bottom: '5%', width: '16%', idle: 'bob', tap: 'run'},
+        {id: 'giraffe', src: '../assets/images/story-1/cut-s0-giraffe.png', left: '22%', bottom: '8%', width: '14%', idle: 'bob', tap: 'wave'},
+        {id: 'elephant', src: '../assets/images/story-1/cut-elephant.png', left: '38%', bottom: '3%', width: '20%', idle: 'bob', tap: 'trumpet'},
+        {id: 'monkey', src: '../assets/images/story-1/cut-s0-monkey.png', right: '18%', bottom: '15%', width: '12%', idle: 'bob', tap: 'dance'},
+        {id: 'bear', src: '../assets/images/story-1/cut-s6-bear.png', right: '5%', bottom: '5%', width: '16%', idle: 'bob', tap: 'startle'},
+        {id: 'rhino', src: '../assets/images/story-1/cut-s0-rhino.png', right: '22%', bottom: '8%', width: '15%', idle: 'bob', tap: 'run'}
       ],
       collectStar: false
     },
@@ -224,10 +224,10 @@ const STORY1 = {
       layers: [
         {id: 'adam', src: '../assets/images/story-1/cut-s7-adam-tiger.png', left: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'adam'},
         {id: 'eve', src: '../assets/images/story-1/cut-s7-eve-croc.png', right: '8%', top: '25%', width: '30%', idle: 'breathe', tap: 'eve'},
-        {id: 'lion', src: '../assets/images/story-1/cut-s6-lion.png', left: '3%', bottom: '8%', width: '16%', idle: 'bob', tap: 'bounce'},
-        {id: 'rabbit', src: '../assets/images/story-1/cut-s7-rabbit.png', left: '18%', bottom: '5%', width: '10%', idle: 'bob', tap: 'bounce'},
-        {id: 'bird', src: '../assets/images/story-1/cut-s7-bird.png', left: '45%', top: '5%', width: '10%', idle: 'drift', tap: 'bounce'},
-        {id: 'otter', src: '../assets/images/story-1/cut-s7-otter.png', right: '8%', bottom: '5%', width: '14%', idle: 'bob', tap: 'bounce'}
+        {id: 'lion', src: '../assets/images/story-1/cut-s6-lion.png', left: '3%', bottom: '8%', width: '16%', idle: 'bob', tap: 'trumpet'},
+        {id: 'rabbit', src: '../assets/images/story-1/cut-s7-rabbit.png', left: '18%', bottom: '5%', width: '10%', idle: 'bob', tap: 'leap'},
+        {id: 'bird', src: '../assets/images/story-1/cut-s7-bird.png', left: '45%', top: '5%', width: '10%', idle: 'drift', tap: 'fly'},
+        {id: 'otter', src: '../assets/images/story-1/cut-s7-otter.png', right: '8%', bottom: '5%', width: '14%', idle: 'bob', tap: 'leap'}
       ],
       collectStar: true,
       starPos: {right: '5%', bottom: '8%'},
@@ -434,6 +434,20 @@ function playSynth(type) {
         osc.connect(gain).connect(ctx.destination);
         osc.start(now);
         osc.stop(now + 0.26);
+        break;
+      case 'trumpet': // elephant: a brassy two-note blast
+        [220, 330].forEach((f, i) => {
+          osc = ctx.createOscillator();
+          gain = ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(f, now + i * 0.15);
+          osc.frequency.exponentialRampToValueAtTime(f * 1.2, now + i * 0.15 + 0.25);
+          gain.gain.setValueAtTime(0.12, now + i * 0.15);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.15 + 0.3);
+          osc.connect(gain).connect(ctx.destination);
+          osc.start(now + i * 0.15);
+          osc.stop(now + i * 0.15 + 0.35);
+        });
         break;
       case 'splash':
         const bufferSize = ctx.sampleRate * 0.3;
@@ -800,6 +814,47 @@ function handleLayerTap(layer, el, pageIdx) {
       el.classList.add('tap-bounce');
       playSynth('pop');
       setTimeout(() => el.classList.remove('tap-bounce'), 300);
+      break;
+    // Character-fitting tap actions: each animal does its own thing.
+    case 'trumpet': // elephant: rears and shakes its trunk
+      el.classList.add('tap-trumpet');
+      playSynth('trumpet');
+      setTimeout(() => el.classList.remove('tap-trumpet'), 600);
+      break;
+    case 'leap': // dolphin / fish / whale / shark: jumps out of the water
+      el.classList.add('tap-leap');
+      playSynth('splash');
+      setTimeout(() => el.classList.remove('tap-leap'), 600);
+      break;
+    case 'dance': // monkey: dances side to side
+      el.classList.add('tap-dance');
+      playSynth('pop');
+      setTimeout(() => el.classList.remove('tap-dance'), 600);
+      break;
+    case 'hide': // turtle / oyster / crab: ducks into its shell
+      el.classList.add('tap-hide');
+      playSynth('pop');
+      setTimeout(() => el.classList.remove('tap-hide'), 600);
+      break;
+    case 'fly': // pelican / bird / butterfly: flies up and back
+      el.classList.add('tap-fly');
+      playSynth('chime');
+      setTimeout(() => el.classList.remove('tap-fly'), 800);
+      break;
+    case 'wave': // giraffe: sways and waves hello
+      el.classList.add('tap-wave');
+      playSynth('chime');
+      setTimeout(() => el.classList.remove('tap-wave'), 600);
+      break;
+    case 'run': // rhino / donkey: dashes sideways and back
+      el.classList.add('tap-run');
+      playSynth('buzz');
+      setTimeout(() => el.classList.remove('tap-run'), 550);
+      break;
+    case 'startle': // surprise: jumps, then settles
+      el.classList.add('tap-startle');
+      playSynth('pop');
+      setTimeout(() => el.classList.remove('tap-startle'), 500);
       break;
     case 'float':
       el.classList.add('fading');
