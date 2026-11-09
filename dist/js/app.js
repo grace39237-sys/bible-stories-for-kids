@@ -1723,7 +1723,7 @@ const MAP_PATH = [
    dot 22 moved down-right, dot 32 moved up-left. */
 const LABEL_OFFSETS = {
   start: [-0.0271, -0.1275],
-  waymarker: [-0.0700, 0.1400],
+  waymarker: [-0.1100, 0.1900],
   end: [0.0604, -0.0199]
 };
 
