@@ -1,0 +1,50 @@
+/* Shared reader (stories 2-38) — additions only.
+   Stage, text panel, version buttons, quiz button, stars, modal and
+   page nav all come from story1/story1.css (same look as Story 1). */
+
+/* Cover art is the stage backdrop. The story SVGs are pale watercolours,
+   so they sit `contain` on warm cream instead of `cover` (which would
+   crop them) — the art stays whole and the text panel stays readable. */
+.stage-bg.cover-art {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #FFF6DB;
+}
+
+/* Quiz modal: option row + feedback line (Story 1's JS uses these class
+   names too, but no stylesheet defines them — defined here for this reader). */
+.trivia-options-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.trivia-feedback {
+  margin-top: 16px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-color);
+}
+
+/* Title page: narration is not recorded yet for stories 2-38. */
+.audio-note {
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+.story-nav-links {
+  font-size: 0.9rem;
+}
+.story-nav-links a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* End page buttons (Story 1's JS uses .end-buttons with no rule either). */
+.end-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
