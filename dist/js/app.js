@@ -1794,6 +1794,14 @@ function samplePath(pts, n) {
   return out;
 }
 
+// Map-button image: stories with scene illustrations use their first
+// scene as the button/medal image instead of the pale SVG cover.
+// (owner, 2026-11-11). Add new stories here as their scenes land.
+const SCENE_COVER = {
+  2: 'assets/images/story-2/scene-1.webp',
+  3: 'assets/images/story-3/scene-1.webp'
+};
+
 function buildMap() {
   const map = document.getElementById('map');
   const wrap = document.getElementById('map-wrap');
@@ -1837,7 +1845,11 @@ function buildMap() {
     a.setAttribute('data-title', story.title);
     const imgSrc = story.id === 1
       ? 'assets/images/story-1/media-generation-story-1-cover-0-92ad58d6-075f-465a-b202-1f5df8ffd6c5.jpg'
-      : 'assets/images/story-' + story.id + '.svg';
+      // Stories with scene illustrations use their first scene as the
+      // map-button image (owner, 2026-11-11) — the pale SVG cover stays
+      // the reader's title-page backdrop. Add new stories here as their
+      // scenes land.
+      : (SCENE_COVER[story.id] || 'assets/images/story-' + story.id + '.svg');
     const stars = '★'.repeat(starCount(counts[story.id] || 0));
     a.innerHTML = '<img class="map-stop-bg" src="' + imgSrc + '" alt="" loading="eager" decoding="async" draggable="false" onerror="this.remove()">'
       + '<span class="map-stop-dot">' + story.id + '</span>'

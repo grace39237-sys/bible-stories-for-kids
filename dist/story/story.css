@@ -22,13 +22,12 @@
   overflow-wrap: break-word;
 }
 
-/* Shared reader shows the WHOLE paragraph (all sentences at once), unlike
-   Story 1's one-sentence-at-a-time mode. Story 1's v20 rule hides every
-   non-.active sentence in subtitle mode — but this reader never marks a
-   sentence .active, so that rule blanked ALL subtitles here (empty dark
-   bar in v21 live verification). This file loads after story1.css, so
-   this equal-specificity rule restores the paragraph text. */
-.text-panel.subtitle-mode .sentence { display: inline; }
+/* One sentence at a time (owner, 2026-11-11), like Story 1: story1.css
+   hides every non-.active sentence in subtitle mode, and story.js marks
+   the narrated sentence .active (estimated from the paragraph clip's
+   playback position; tap the subtitle to advance manually). Do NOT
+   override .sentence to display:inline here — that blanked the
+   sentence-by-sentence mode by showing the whole paragraph (v22). */
 
 /* Quiz modal: option row + feedback line (Story 1's JS uses these class
    names too, but no stylesheet defines them — defined here for this reader). */

@@ -41,7 +41,8 @@
     isTransitioning: false,
     narrationPlaying: false,
     narrationAudio: null,
-    audioAvailable: null // null = not probed yet for this story+version
+    audioAvailable: null, // null = not probed yet for this story+version
+    sentenceIdx: 0 // subtitle: which sentence of the current paragraph is shown
   };
 
   function loadQuizState() {
@@ -99,6 +100,38 @@
   function splitSentences(paragraph) {
     // One span per sentence, like Story 1 (narration highlight hooks later).
     return paragraph.split(/(?<=[.!?])\s+/).filter(Boolean);
+  }
+
+  // ---------- subtitles: one sentence at a time (owner, 2026-11-11) ----------
+  // Like Story 1: only the sentence being narrated is shown; the others are
+  // hidden by story1.css (.subtitle-mode .sentence { display:none }).
+  // The paragraph clip is one file per page, so sentence timing is
+  // estimated from the clip duration split by each sentence's word count.
+  // Tapping the subtitle advances manually when the narration is not playing.
+  function highlightSentence(idx) {
+    var spans = els.sceneText.querySelectorAll('.sentence');
+    if (!spans.length) return;
+    state.sentenceIdx = Math.max(0, Math.min(idx, spans.length - 1));
+    spans.forEach(function (el) {
+      el.classList.toggle('active', parseInt(el.dataset.i, 10) === state.sentenceIdx);
+    });
+  }
+  function updateSentenceFromAudio() {
+    var audio = state.narrationAudio;
+    if (!audio || !isFinite(audio.duration) || audio.duration <= 0) return;
+    var spans = els.sceneText.querySelectorAll('.sentence');
+    if (spans.length < 2) return;
+    var total = 0, counts = [];
+    spans.forEach(function (el) {
+      var w = el.textContent.trim().split(/\s+/).filter(Boolean).length;
+      counts.push(w); total += w;
+    });
+    if (!total) return;
+    var frac = audio.currentTime / audio.duration, acc = 0;
+    for (var i = 0; i < counts.length; i++) {
+      acc += counts[i] / total;
+      if (frac < acc || i === counts.length - 1) { highlightSentence(i); return; }
+    }
   }
 
   // ---------- version ----------
@@ -176,6 +209,7 @@
     state.narrationAudio = audio;
     state.narrationPlaying = true;
     setHearBtnLabel();
+    audio.addEventListener('timeupdate', updateSentenceFromAudio);
     audio.addEventListener('ended', function () { stopNarration(); });
     audio.addEventListener('error', function () {
       // Clip missing after all (probe raced a partial batch): hide the
@@ -275,7 +309,8 @@
         window.location.href = '../biblestory.php';
       });
     } else {
-      // STORY page: one paragraph, split into sentence spans.
+      // STORY page: one paragraph, split into sentence spans; only the
+      // first sentence shows until the narration (or a tap) advances it.
       els.textPanel.classList.add('subtitle-mode');
       els.textPanel.classList.remove('panel-card');
       splitSentences(pages()[pageIdx - 1]).forEach(function (s, i) {
@@ -286,6 +321,7 @@
         els.sceneText.appendChild(span);
         els.sceneText.appendChild(document.createTextNode(' '));
       });
+      highlightSentence(0);
     }
 
     els.prevBtn.disabled = pageIdx === 0;
@@ -394,6 +430,13 @@
     els.nextBtn.addEventListener('click', goNext);
     els.quizBtn.addEventListener('click', openQuiz);
     if (els.hearBtn) els.hearBtn.addEventListener('click', toggleNarration);
+    // Tap the subtitle to read the next sentence (only when the narration
+    // is not playing — while it plays, the audio drives the highlight).
+    els.textPanel.addEventListener('click', function () {
+      if (!isStoryPage(state.currentPage) || state.narrationPlaying) return;
+      var spans = els.sceneText.querySelectorAll('.sentence');
+      if (spans.length > 1) highlightSentence(state.sentenceIdx + 1);
+    });
     els.textToggleBtn.addEventListener('click', function () {
       state.textOn = !state.textOn;
       localStorage.setItem(LS_TEXT_KEY, state.textOn ? 'on' : 'off');
