@@ -1485,6 +1485,45 @@ const STORIES = [
         "answer": 0
       }
     ]
+  },
+  {
+    "id": 39,
+    "title": "The New Heaven and the New Earth",
+    "reference": "Revelation 21-22",
+    "testament": "new",
+    "text": "John saw a new heaven and a new earth. A beautiful city came down from heaven. God will live with His people. He will wipe away every tear. There will be no more sadness, no more pain, no more death. The river of life flows, and the tree of life gives fruit. God is the light!",
+    "quiz": [
+      {
+        "q": "What did John see?",
+        "options": [
+          "A new heaven and a new earth",
+          "A big storm",
+          "A dark cave",
+          "A tall mountain"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What will God wipe away?",
+        "options": [
+          "Every tear",
+          "Every star",
+          "Every tree",
+          "Every river"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What flows in the city?",
+        "options": [
+          "The river of life",
+          "A river of fire",
+          "A river of sand",
+          "A river of ice"
+        ],
+        "answer": 0
+      }
+    ]
   }
 ];
 
@@ -1699,7 +1738,7 @@ function smoothPath(pts) {
   return d;
 }
 
-/* One big illustrated map: the background image IS the map. The 38
+/* One big illustrated map: the background image IS the map. The 39
    stations are numbered dots placed along the road in the image.
    Positions were arranged by the owner in the map editor (2026-11-09):
    fractions of the image width/height, image 2736x912. Tapping a dot
@@ -1818,7 +1857,7 @@ function buildMap() {
     waymarkerEl.style.top = (pts[19].y + LABEL_OFFSETS.waymarker[1] * H).toFixed(1) + 'px';
   }
   if (endEl) {
-    // FINISH at the golden city (story 38).
+    // FINISH at the golden city (story 39).
     endEl.style.left = (pts[N - 1].x + LABEL_OFFSETS.end[0] * W).toFixed(1) + 'px';
     endEl.style.top = (pts[N - 1].y + LABEL_OFFSETS.end[1] * H).toFixed(1) + 'px';
   }

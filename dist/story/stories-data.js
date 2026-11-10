@@ -2044,5 +2044,63 @@ const STORIES_DATA = {
         "answer": 0
       }
     ]
+  },
+  "39": {
+    "id": 39,
+    "title": "The New Heaven and the New Earth",
+    "reference": "Revelation 21-22",
+    "testament": "new",
+    "cover": "../assets/images/story-39.svg",
+    "kg": [
+      "John was an old man. He loved Jesus very much. One day, God showed John a wonderful vision. It was a picture of the future!",
+      "John saw a new heaven and a new earth. The old world was gone. Everything was made new!",
+      "Then John saw a beautiful city. It came down from heaven. It was called the New Jerusalem. It shone like gold and jewels. It was beautiful, like a bride on her wedding day.",
+      "A loud voice said, \"Look! God will live with His people now. He will wipe away every tear from their eyes. There will be no more sadness. No more pain. No more death. All the old bad things are gone!\"",
+      "In the city, there is a river. It is the river of life. The water is clear and bright. It flows from God's throne.",
+      "There is a tree by the river. It is the tree of life. It gives fruit all year round. Its leaves make people well.",
+      "There is no night in the city. The sun is not needed. God Himself is the light! His light shines always.",
+      "Jesus said, \"I am coming soon!\" John said, \"Yes, Lord Jesus, come!\""
+    ],
+    "el": [
+      "John was now an old man, but he still loved Jesus very much. One day, while John was praying, God showed him a wonderful vision. It was a picture of the future — of what God will do one day!",
+      "John saw a new heaven and a new earth. The first heaven and the first earth had passed away. Everything was made new!",
+      "Then John saw a holy city coming down from heaven. It was the New Jerusalem. It shone with the glory of God, bright like gold and jewels. The walls were made of jasper, and the gates were made of pearl. The streets were made of pure gold, clear like glass. The city was beautiful, like a bride dressed for her wedding day.",
+      "Then John heard a loud voice from the throne. \"Look!\" the voice said. \"God will live with His people now. He will wipe away every tear from their eyes. There will be no more death. No more sadness. No more crying. No more pain. All the old things are gone! I am making everything new!\"",
+      "In the middle of the city, there is a river. It is the river of life. The water is clear as crystal, and it flows from the throne of God. On both sides of the river stands the tree of life. It bears twelve kinds of fruit, one for each month. Its leaves are for the healing of the nations.",
+      "There is no night in the city. The people do not need the light of a lamp or the sun, for the Lord God gives them light. And they will live with Him for ever and ever.",
+      "Jesus said, \"Behold, I am coming soon!\" And John said, \"Amen. Come, Lord Jesus!\""
+    ],
+    "quiz": [
+      {
+        "q": "What did John see?",
+        "options": [
+          "A new heaven and a new earth",
+          "A big storm",
+          "A dark cave",
+          "A tall mountain"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What will God wipe away?",
+        "options": [
+          "Every tear",
+          "Every star",
+          "Every tree",
+          "Every river"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What flows in the city?",
+        "options": [
+          "The river of life",
+          "A river of fire",
+          "A river of sand",
+          "A river of ice"
+        ],
+        "answer": 0
+      }
+    ]
   }
 };
