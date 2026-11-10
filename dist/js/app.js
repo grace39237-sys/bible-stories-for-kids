@@ -1489,7 +1489,7 @@ const STORIES = [
   {
     "id": 39,
     "title": "The New Heaven and the New Earth",
-    "reference": "Revelation 21-22",
+    "reference": "Revelation 21:1–27; Revelation 22:1–5",
     "testament": "new",
     "text": "John saw a new heaven and a new earth. A beautiful city came down from heaven. God will live with His people. He will wipe away every tear. There will be no more sadness, no more pain, no more death. The river of life flows, and the tree of life gives fruit. God is the light!",
     "quiz": [
@@ -1753,11 +1753,14 @@ const MAP_PATH = [
   [0.6074, 0.6792], [0.6463, 0.5956], [0.6623, 0.4583], [0.6985, 0.5483],
   [0.7403, 0.6197], [0.7797, 0.7033], [0.8247, 0.7690], [0.8602, 0.8871],
   [0.8873, 0.7592], [0.9312, 0.6919], [0.9467, 0.5601], [0.9101, 0.4663],
-  [0.8650, 0.4367], [0.8616, 0.2995]
+  [0.8650, 0.4367], [0.8616, 0.2995], [0.9050, 0.2620]
 ];
 /* Label offsets from their anchor dot's centre, as fractions of the
    image width/height (owner-arranged, 2026-11-09). START anchors on
-   dot 1, New Testament on dot 20, FINISH on dot 38. */
+   dot 1, New Testament on dot 20, FINISH on dot 39 (the golden city).
+   Dot 39 itself is TU-placed (2026-11-10): the road from dot 38 runs
+   on up to the city gate, so 39 sits just past 38 toward the gate;
+   the owner can nudge it in the map editor. */
 const LABEL_OFFSETS = {
   start: [-0.0271, -0.1275],
   waymarker: [-0.0429, 0.1686],

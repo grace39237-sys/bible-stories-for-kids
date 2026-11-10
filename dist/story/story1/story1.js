@@ -635,8 +635,39 @@ function pageSentences(page) {
   return page.sentences || [];
 }
 function versionHasAudio() {
-  // Elementary narration clips are not recorded yet.
-  return state.version === 'young';
+  // Audio availability is a runtime fact, not a version flag. The young
+  // (KG) clips exist on the server (27 files); the older-version clips
+  // did not exist yet, so the older version's narration stays off until
+  // its files land. probeVersionAudio() HEAD-checks the first clip of
+  // the current version once per session and caches the result.
+  return audioProbeCache[state.version] === true;
+}
+// null = not probed yet; young clips are known to exist.
+var audioProbeCache = { young: true, old: null };
+function probeVersionAudio(page) {
+  // Probe with an Audio element (same pattern as checkSentenceClips below):
+  // loadedmetadata = the clip exists, error = 404.
+  if (state.version === 'young') return;
+  if (audioProbeCache.old !== null || !page || !page.narrationId) return;
+  audioProbeCache.old = false; // probing: do not re-probe this session
+  var probe = new Audio(sentenceClipUrl(page, 0));
+  var settled = false;
+  var done = function (ok) {
+    if (settled) return;
+    settled = true;
+    audioProbeCache.old = ok;
+    if (ok) refreshHearButton();
+  };
+  probe.addEventListener('loadedmetadata', function () { done(probe.duration > 0.3); });
+  probe.addEventListener('error', function () { done(false); });
+  setTimeout(function () { done(false); }, 3000);
+}
+function refreshHearButton() {
+  // Re-evaluate the Hear button / autoplay gate for the current page
+  // after a probe confirms the older version's clips exist.
+  var page = STORY1.pages[state.currentPage];
+  if (els.hearBtn) els.hearBtn.style.display = (page && page.narrationId && versionHasAudio()) ? 'inline-flex' : 'none';
+  if (page) maybeAutoplayNarration(page);
 }
 function setVersion(v) {
   state.version = v === 'old' ? 'old' : 'young';
@@ -1072,6 +1103,8 @@ function renderPage(pageIdx) {
     els.textPanel.classList.remove('panel-card');
     els.sceneText.innerHTML = pageSentences(page).map((s, i) => `<span class="sentence" data-i="${i}">${s}</span>`).join(' ');
     if (els.hearBtn) els.hearBtn.style.display = (page.narrationId && versionHasAudio()) ? 'inline-flex' : 'none';
+    // Older version: probe once per session whether its clips exist yet.
+    probeVersionAudio(page);
   }
 
   // Hear button: sentence-by-sentence narration with highlight

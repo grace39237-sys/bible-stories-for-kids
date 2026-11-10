@@ -12,6 +12,16 @@
   background-color: #FFF6DB;
 }
 
+/* Subtitle mode: Story 1's sentences are short, so story1.css clamps the
+   subtitle to 2 lines (max-height 3.2em). Stories 2-39 have whole
+   paragraphs (up to ~50 words), and the 2-line clamp cut them off
+   mid-sentence in live verification (story.html?id=2, 2026-11-10).
+   Show up to ~4 lines here; longer paragraphs scroll inside the panel. */
+.text-panel.subtitle-mode .scene-text {
+  max-height: 6.4em;
+  overflow-wrap: break-word;
+}
+
 /* Quiz modal: option row + feedback line (Story 1's JS uses these class
    names too, but no stylesheet defines them — defined here for this reader). */
 .trivia-options-row {

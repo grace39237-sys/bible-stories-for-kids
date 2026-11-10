@@ -1,13 +1,16 @@
 // Shared reader for Stories 2-39 — vanilla JS
-// One reader for all 37 stories, modelled on Story 1 (story1.js):
+// One reader for all 38 stories, modelled on Story 1 (story1.js):
 //   * title page shows Younger Kids / Older Kids every time (saved choice
 //     only marks the previously chosen button)
 //   * one paragraph per page, Prev/Next + progress dots + keyboard arrows
 //   * NO swipe page-turn (owner: kids drag pictures, never turn pages)
 //   * NO auto quiz popup (owner, 2026-11-10): quiz opens only from the
 //     floating ❓ Quiz button; floating stars stay visible in fullscreen
-//   * narration audio: NOT YET for stories 2-39 (audio phase comes after
-//     the stories, owner 2026-11-10), so there is no Hear button here.
+//   * narration audio: one paragraph clip per page per version
+//     (assets/audio/story{N}/s{N}-p{page}-{kg|el}.mp3). The 🔊 Hear
+//     button shows on story pages only when that clip exists — it is
+//     probed once per story+version (Audio element) and hidden if the
+//     file 404s, so the button stays invisible until the audio lands.
 // Data: stories-data.js (STORIES_DATA), generated from Mu's polished
 // texts + the 3 quiz questions per story from app.js. Do NOT hand-edit
 // the data file — re-run tools/build-stories-data.py after Mu updates.
@@ -25,9 +28,6 @@
     window.location.replace('../biblestory.php'); return;
   }
   var STORY = STORIES_DATA[storyId];
-  // Total stories = stories-data entries (2..N) + Story 1 (its own reader).
-  var TOTAL_STORIES = Object.keys(STORIES_DATA).length + 1;
-  var MAX_STORY_ID = Math.max.apply(null, Object.keys(STORIES_DATA).map(Number));
 
   // ---------- state ----------
   var LS_VERSION_KEY = 'biblekids.storyVersion'; // shared with Story 1
@@ -38,7 +38,10 @@
     textOn: localStorage.getItem(LS_TEXT_KEY) !== 'off',
     currentPage: 0, // 0 = title, 1..N = paragraphs, N+1 = end
     quiz: loadQuizState(),
-    isTransitioning: false
+    isTransitioning: false,
+    narrationPlaying: false,
+    narrationAudio: null,
+    audioAvailable: null // null = not probed yet for this story+version
   };
 
   function loadQuizState() {
@@ -54,7 +57,7 @@
   }
   function totalQuizStars() {
     var total = 0;
-    for (var n = 2; n <= MAX_STORY_ID; n++) {
+    for (var n = 2; n <= 39; n++) {
       try {
         var s = JSON.parse(localStorage.getItem('biblekids.quizstars.' + n) || '{}');
         total += s.stars || 0;
@@ -79,6 +82,7 @@
     els.quizBtn = document.getElementById('quiz-btn');
     els.quizStars = document.getElementById('quiz-stars');
     els.collectStars = document.getElementById('collect-stars');
+    els.hearBtn = document.getElementById('hear-btn');
     els.textToggleBtn = document.getElementById('text-toggle-btn');
     els.triviaModal = document.getElementById('trivia-modal');
     els.triviaTitle = document.getElementById('trivia-title');
@@ -101,6 +105,86 @@
   function setVersion(v) {
     state.version = v;
     localStorage.setItem(LS_VERSION_KEY, v);
+    state.audioAvailable = null; // re-probe for the new version
+  }
+
+  // ---------- narration (paragraph clips, one per page per version) ----------
+  function paragraphClipUrl() {
+    // currentPage is the paragraph number on story pages (1-based).
+    var v = state.version === 'old' ? 'el' : 'kg';
+    return '../assets/audio/story' + storyId + '/s' + storyId +
+      '-p' + state.currentPage + '-' + v + '.mp3';
+  }
+  function isStoryPage(pageIdx) {
+    return pageIdx > 0 && pageIdx < pageCount() - 1;
+  }
+  function setHearBtnLabel() {
+    if (!els.hearBtn) return;
+    els.hearBtn.textContent = state.narrationPlaying ? '⏸' : '🔊';
+    els.hearBtn.setAttribute('aria-pressed', String(state.narrationPlaying));
+    els.hearBtn.setAttribute('aria-label',
+      state.narrationPlaying ? 'Stop the narration' : 'Hear the story');
+  }
+  function refreshHearButton() {
+    if (!els.hearBtn) return;
+    if (!isStoryPage(state.currentPage)) {
+      els.hearBtn.style.display = 'none';
+      return;
+    }
+    if (state.audioAvailable === true) {
+      els.hearBtn.style.display = 'inline-flex';
+      return;
+    }
+    if (state.audioAvailable === false) {
+      els.hearBtn.style.display = 'none';
+      return;
+    }
+    // Not probed yet: hide until the HEAD probe confirms the clip exists.
+    els.hearBtn.style.display = 'none';
+    probeParagraphAudio();
+  }
+  function probeParagraphAudio() {
+    // Probe with an Audio element (same pattern as Story 1's
+    // checkSentenceClips): loadedmetadata = clip exists, error = 404.
+    if (state.audioAvailable !== null || !isStoryPage(state.currentPage)) return;
+    state.audioAvailable = false; // probing: do not re-probe this session
+    var probe = new Audio(paragraphClipUrl());
+    var settled = false;
+    var done = function (ok) {
+      if (settled) return;
+      settled = true;
+      state.audioAvailable = ok;
+      refreshHearButton();
+    };
+    probe.addEventListener('loadedmetadata', function () { done(probe.duration > 0.3); });
+    probe.addEventListener('error', function () { done(false); });
+    setTimeout(function () { done(false); }, 3000);
+  }
+  function stopNarration() {
+    if (state.narrationAudio) {
+      state.narrationAudio.pause();
+      state.narrationAudio.currentTime = 0;
+      state.narrationAudio = null;
+    }
+    state.narrationPlaying = false;
+    setHearBtnLabel();
+  }
+  function toggleNarration() {
+    if (!isStoryPage(state.currentPage)) return;
+    if (state.narrationPlaying) { stopNarration(); return; }
+    var audio = new Audio(paragraphClipUrl());
+    state.narrationAudio = audio;
+    state.narrationPlaying = true;
+    setHearBtnLabel();
+    audio.addEventListener('ended', function () { stopNarration(); });
+    audio.addEventListener('error', function () {
+      // Clip missing after all (probe raced a partial batch): hide the
+      // button instead of leaving a dead control.
+      state.audioAvailable = false;
+      stopNarration();
+      refreshHearButton();
+    });
+    audio.play().catch(function () { stopNarration(); });
   }
 
   // ---------- stars ----------
@@ -136,10 +220,10 @@
       els.textPanel.classList.add('panel-card');
       els.textPanel.classList.remove('subtitle-mode');
       var prevId = storyId > 2 ? storyId - 1 : null;
-      var nextId = storyId < MAX_STORY_ID ? storyId + 1 : null;
+      var nextId = storyId < 39 ? storyId + 1 : null;
       els.sceneText.innerHTML =
         '<h1 class="sentence">' + esc(STORY.title) + '</h1>' +
-        '<p>' + esc(STORY.reference) + ' · Story ' + storyId + ' of ' + TOTAL_STORIES + '</p>' +
+        '<p>' + esc(STORY.reference) + ' · Story ' + storyId + ' of 39</p>' +
         '<p class="version-prompt">Choose your version</p>' +
         '<div class="version-choice">' +
           '<button id="version-young-btn" class="version-btn' + (state.version === 'young' ? ' selected' : '') + '">' +
@@ -149,7 +233,7 @@
             '<span class="version-btn-title">🧑 Older Kids</span>' +
             '<span class="version-btn-sub">Ages 8–12 · More detail</span></button>' +
         '</div>' +
-        '<p class="audio-note">🎧 Narration audio coming soon — for now, read together!</p>' +
+        '<p class="audio-note">🎧 Tap 🔊 Hear on a story page to listen.</p>' +
         '<p class="story-nav-links">' +
           (prevId ? '<a href="story.html?id=' + prevId + '">← Previous story</a>' : '') +
           (prevId && nextId ? ' · ' : '') +
@@ -195,11 +279,13 @@
     els.nextBtn.disabled = pageIdx === pageCount() - 1;
     renderProgress();
     applyTextVisibility();
+    refreshHearButton();
   }
 
   function showPage(pageIdx) {
     if (state.isTransitioning || pageIdx === state.currentPage) return;
     if (pageIdx < 0 || pageIdx >= pageCount()) return;
+    stopNarration();
     state.isTransitioning = true;
     els.textPanel.classList.add('transitioning');
     els.stage.classList.add('fading');
@@ -294,6 +380,7 @@
     els.prevBtn.addEventListener('click', goPrev);
     els.nextBtn.addEventListener('click', goNext);
     els.quizBtn.addEventListener('click', openQuiz);
+    if (els.hearBtn) els.hearBtn.addEventListener('click', toggleNarration);
     els.textToggleBtn.addEventListener('click', function () {
       state.textOn = !state.textOn;
       localStorage.setItem(LS_TEXT_KEY, state.textOn ? 'on' : 'off');
