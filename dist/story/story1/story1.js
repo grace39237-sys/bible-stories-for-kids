@@ -1089,12 +1089,9 @@ function renderPage(pageIdx) {
   
   // Progress
   renderProgress();
-  
-  // Trivia on first show
-  if (page.triviaOnFirstShow && !state.triviaShown.has(page.triviaOnFirstShow)) {
-    state.triviaShown.add(page.triviaOnFirstShow);
-    setTimeout(() => showTrivia(page.triviaOnFirstShow), 500);
-  }
+
+  // No auto quiz popup: the quiz opens only when the child taps the
+  // Quiz button (owner, 2026-11-10).
 
   // Master text toggle survives page renders (renderPage never clears it,
   // but re-apply so a fresh panel state can't leak the subtitle back on).
@@ -1165,6 +1162,19 @@ function collectStar(pageIdx, starEl) {
 }
 
 // ===== TRIVIA SYSTEM =====
+// Quiz opens only from the floating Quiz button (no auto popup).
+// Shows the current page's quiz if it has one, else the first
+// unanswered quiz, else the first quiz again (replay).
+function openQuizForCurrentPage() {
+  const page = STORY1.pages[state.currentPage];
+  let triviaId = page && page.triviaOnFirstShow ? page.triviaOnFirstShow : null;
+  if (!triviaId) {
+    const next = STORY1.trivia.find(t => !state.triviaAnswered.has(t.id));
+    triviaId = next ? next.id : STORY1.trivia[0].id;
+  }
+  showTrivia(triviaId);
+}
+
 function showTrivia(triviaId) {
   const trivia = STORY1.trivia.find(t => t.id === triviaId);
   if (!trivia) return;
@@ -1462,6 +1472,8 @@ function bindEvents() {
   els.prevBtn.addEventListener('click', goPrev);
   els.nextBtn.addEventListener('click', goNext);
   els.activityBtn.addEventListener('click', showActivity);
+  const quizBtn = document.getElementById('quiz-btn');
+  if (quizBtn) quizBtn.addEventListener('click', openQuizForCurrentPage);
   els.fullscreenBtn.addEventListener('click', toggleFullscreen);
   const exitBtn = document.getElementById('fullscreen-exit-btn');
   if (exitBtn) exitBtn.addEventListener('click', toggleFullscreen);

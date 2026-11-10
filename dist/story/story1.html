@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Creation of the World - Bible Stories for Kids</title>
-  <link rel="stylesheet" href="../css/style.css?v=20261109-11">
-  <link rel="stylesheet" href="story1/story1.css?v=20261109-11">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-12">
+  <link rel="stylesheet" href="story1/story1.css?v=20261109-12">
 </head>
 <body>
   <header class="app-header">
@@ -13,10 +13,6 @@
       <a href="../biblestory.php" class="home-btn" aria-label="Back to Home">← Home</a>
     </div>
     <h1>Creation of the World</h1>
-    <div class="header-stars">
-      <span id="quiz-stars" class="star-count" aria-label="Quiz stars">⭐ 0 / 3</span>
-      <span id="collect-stars" class="star-count" aria-label="Collected stars">⭐ 0 / 6</span>
-    </div>
     <button id="activity-btn" class="activity-btn" aria-label="Open activity">🎨 Activity</button>
     <button id="fullscreen-btn" class="fullscreen-btn" aria-label="Toggle fullscreen">⛶ Fullscreen</button>
   </header>
@@ -28,6 +24,13 @@
     <div id="stage" class="stage" role="img" aria-label="Story scene">
       <div class="stage-bg"></div>
       <div class="stage-layers"></div>
+      <!-- Floating stars + quiz button: they ride on the scene so they
+           stay visible in fullscreen too (the header is hidden there). -->
+      <div class="stage-stars">
+        <span id="quiz-stars" class="star-count" aria-label="Quiz stars">⭐ 0 / 3</span>
+        <span id="collect-stars" class="star-count" aria-label="Collected stars">⭐ 0 / 6</span>
+      </div>
+      <button id="quiz-btn" class="quiz-float-btn" aria-label="Take the quiz">❓ Quiz</button>
       <div id="stage-toggles" class="stage-toggles">
         <button id="audio-toggle-btn" class="icon-btn" aria-label="Turn audio off" aria-pressed="true">🔊</button>
         <button id="autoadvance-toggle-btn" class="icon-btn" aria-label="Turn auto-advance off" aria-pressed="true">⏩</button>
@@ -64,6 +67,6 @@
 
   <div id="selftest" class="selftest" hidden></div>
 
-  <script src="story1/story1.js?v=20261109-11"></script>
+  <script src="story1/story1.js?v=20261109-12"></script>
 </body>
 </html>
