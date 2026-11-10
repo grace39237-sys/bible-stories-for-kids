@@ -98,6 +98,10 @@ def main():
         # A story with scenes shows one per story page (pageIdx-1) in the
         # shared reader; stories without scenes keep the cover backdrop.
         # The reader falls back to the cover for any page past the scenes.
+        # When KG and EL have different paragraph counts, the older version
+        # needs its own order: an optional scenes-el.json in the same folder
+        # (JSON array of scene filenames, e.g. ["scene-1.webp", ...,
+        # "scene-6.webp"]) becomes "scenesEl", used for the old version.
         scene_dir = ROOT / "dist" / "assets" / "images" / f"story-{num}"
         scenes = []
         i = 1
@@ -117,6 +121,13 @@ def main():
         if scenes:
             entry["scenes"] = scenes
             report[-1] += f" | scenes {len(scenes)}"
+        el_map = scene_dir / "scenes-el.json"
+        if el_map.exists():
+            el_files = json.loads(el_map.read_text(encoding="utf-8"))
+            entry["scenesEl"] = [
+                f"../assets/images/story-{num}/{fn}" for fn in el_files
+            ]
+            report[-1] += f" | scenesEl {len(el_files)}"
         data[num] = entry
     assert sorted(data) == list(range(2, 40)), f"missing stories: {sorted(data)}"
     header = (

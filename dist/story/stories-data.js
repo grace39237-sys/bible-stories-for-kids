@@ -118,6 +118,21 @@ const STORIES_DATA = {
         ],
         "answer": 1
       }
+    ],
+    "scenes": [
+      "../assets/images/story-3/scene-1.webp",
+      "../assets/images/story-3/scene-2.webp",
+      "../assets/images/story-3/scene-3.webp",
+      "../assets/images/story-3/scene-4.webp",
+      "../assets/images/story-3/scene-5.webp",
+      "../assets/images/story-3/scene-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-3/scene-1.webp",
+      "../assets/images/story-3/scene-2.webp",
+      "../assets/images/story-3/scene-3.webp",
+      "../assets/images/story-3/scene-4.webp",
+      "../assets/images/story-3/scene-6.webp"
     ]
   },
   "4": {

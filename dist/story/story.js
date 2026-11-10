@@ -214,8 +214,12 @@
     // the pale cover SVG stays `contain` on cream (the .cover-art class).
     var bg = STORY.cover;
     var isScene = false;
-    if (pageIdx > 0 && pageIdx < pageCount() - 1 && Array.isArray(STORY.scenes)) {
-      var sceneImg = STORY.scenes[pageIdx - 1];
+    // Older version uses its own scene order when the story defines one
+    // (KG and EL can have different paragraph counts — see scenesEl).
+    var scenes = (state.version === 'old' && Array.isArray(STORY.scenesEl))
+      ? STORY.scenesEl : STORY.scenes;
+    if (pageIdx > 0 && pageIdx < pageCount() - 1 && Array.isArray(scenes)) {
+      var sceneImg = scenes[pageIdx - 1];
       if (sceneImg) { bg = sceneImg; isScene = true; }
     }
     els.stageBg.style.backgroundImage = "url('" + bg + "')";
