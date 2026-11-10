@@ -338,6 +338,7 @@ const state = {
   narrationAudio: null,
   narrationPlaying: false,
   narrationPageIdx: -1,
+  sentenceIdx: 0, // sentence currently shown (one at a time, subtitle mode)
   audioCtx: null,
   // Master toggles (defaults ON; persisted in localStorage).
   audioOn: true,
@@ -529,13 +530,18 @@ function sentenceClipUrl(page, idx) {
 }
 
 function highlightSentence(idx) {
+  state.sentenceIdx = idx;
   els.sceneText.querySelectorAll('.sentence').forEach(el => {
     el.classList.toggle('active', parseInt(el.dataset.i, 10) === idx);
   });
 }
 
 function clearSentenceHighlight() {
-  els.sceneText.querySelectorAll('.sentence.active').forEach(el => el.classList.remove('active'));
+  // One sentence is always shown (the current one). Clearing never hides
+  // the text — it only re-asserts the current sentence so no stale
+  // highlight survives a stop. (Before the one-sentence display this
+  // removed .active from all; that would now leave the panel empty.)
+  highlightSentence(state.sentenceIdx || 0);
 }
 
 function setHearBtnLabel() {
@@ -1119,6 +1125,7 @@ function renderPage(pageIdx) {
     els.textPanel.classList.add('subtitle-mode');
     els.textPanel.classList.remove('panel-card');
     els.sceneText.innerHTML = pageSentences(page).map((s, i) => `<span class="sentence" data-i="${i}">${s}</span>`).join(' ');
+    highlightSentence(0); // One sentence at a time: show the first until narration advances it.
     if (els.hearBtn) els.hearBtn.style.display = (page.narrationId && versionHasAudio()) ? 'inline-flex' : 'none';
     // Older version: probe once per session whether its clips exist yet.
     probeVersionAudio(page);

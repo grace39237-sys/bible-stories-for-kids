@@ -348,14 +348,20 @@
   color: #fff;
 }
 
-/* Subtitle mode: at most 2 lines of text visible; scroll if longer. */
+/* Subtitle mode: ONE sentence at a time (owner, 2026-11-10). Only the
+   sentence being narrated is shown; the others are hidden so the panel
+   never overflows — the older version's longer sentences were cut off.
+   Up to ~4 lines so a single long sentence can wrap without clipping. */
 .text-panel.subtitle-mode .scene-text {
-  max-height: 3.2em;
+  max-height: 6.4em;
   overflow-y: auto;
   scrollbar-width: thin;
 }
+.text-panel.subtitle-mode .sentence { display: none; }
+.text-panel.subtitle-mode .sentence.active { display: inline; }
 
-/* Sentence currently being narrated: bold + soft yellow highlight. */
+/* Sentence currently being narrated: bold + soft yellow highlight.
+   (.active is also the visibility switch in subtitle mode — see above.) */
 .sentence.active {
   font-weight: 800;
   background: rgba(255, 235, 59, 0.85);
