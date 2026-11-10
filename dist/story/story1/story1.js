@@ -518,8 +518,13 @@ function playSynth(type) {
 }
 
 function sentenceClipUrl(page, idx) {
-  // Older-version clips are named ${narrationId}-old-N.mp3 (to be recorded).
-  const suffix = state.version === 'old' ? '-old' : '';
+  // Older-version clips are named ${narrationId}-old-N.mp3. But pages
+  // without their own sentencesOld (title, scene s0) share the younger
+  // text in the older version too, so they use the younger clips.
+  // (Without this, the old version looks for s0-old-1.mp3 / title-old-1.mp3,
+  // which do not exist, and the probe below disables all old-version audio.)
+  const hasOld = state.version === 'old' && Array.isArray(page.sentencesOld) && page.sentencesOld.length;
+  const suffix = hasOld ? '-old' : '';
   return `../assets/audio/story1/sentences/${page.narrationId}${suffix}-${idx + 1}.mp3`;
 }
 
@@ -645,12 +650,14 @@ function versionHasAudio() {
 // null = not probed yet; young clips are known to exist.
 var audioProbeCache = { young: true, old: null };
 function probeVersionAudio(page) {
-  // Probe with an Audio element (same pattern as checkSentenceClips below):
-  // loadedmetadata = the clip exists, error = 404.
+  // Probe with a HEAD request (same URL pattern as sentenceClipUrl):
+  // 200 = the clip exists, 404 = it does not. HEAD does not depend on
+  // audio preloading, which mobile browsers often block until the user
+  // taps — an Audio-element probe can hang and time out as "missing".
   if (state.version === 'young') return;
   if (audioProbeCache.old !== null || !page || !page.narrationId) return;
   audioProbeCache.old = false; // probing: do not re-probe this session
-  var probe = new Audio(sentenceClipUrl(page, 0));
+  var url = sentenceClipUrl(page, 0);
   var settled = false;
   var done = function (ok) {
     if (settled) return;
@@ -658,9 +665,19 @@ function probeVersionAudio(page) {
     audioProbeCache.old = ok;
     if (ok) refreshHearButton();
   };
-  probe.addEventListener('loadedmetadata', function () { done(probe.duration > 0.3); });
-  probe.addEventListener('error', function () { done(false); });
-  setTimeout(function () { done(false); }, 3000);
+  if (typeof fetch === 'function') {
+    fetch(url, { method: 'HEAD' }).then(function (r) {
+      done(r.ok);
+    }).catch(function () {
+      done(false);
+    });
+    setTimeout(function () { done(false); }, 5000);
+  } else {
+    var probe = new Audio(url);
+    probe.addEventListener('loadedmetadata', function () { done(probe.duration > 0.3); });
+    probe.addEventListener('error', function () { done(false); });
+    setTimeout(function () { done(false); }, 3000);
+  }
 }
 function refreshHearButton() {
   // Re-evaluate the Hear button / autoplay gate for the current page

@@ -1920,8 +1920,8 @@ const storyHtml = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261109-18">
-  <link rel="manifest" href="../manifest.json?v=20261109-18">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-19">
+  <link rel="manifest" href="../manifest.json?v=20261109-19">
 </head>
 <body>
   <header class="header" role="banner">
@@ -1995,7 +1995,7 @@ const storyHtml = `<!DOCTYPE html>
     </div>
   </footer>
 
-  <script src="../js/app.js?v=20261109-18"></script>
+  <script src="../js/app.js?v=20261109-19"></script>
 </body>
 </html>`;
 
@@ -2055,7 +2055,7 @@ fs.writeFileSync('dist/assets/images/icon-192.svg', icon192);
 fs.writeFileSync('dist/assets/images/icon-512.svg', icon512);
 
 // Generate service worker
-const sw = `const CACHE_NAME = 'bible-stories-20261109-18';
+const sw = `const CACHE_NAME = 'bible-stories-20261109-19';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
