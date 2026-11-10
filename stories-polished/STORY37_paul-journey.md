@@ -1,4 +1,4 @@
-# Story 37 — Paul's Journey and Trials
+# Story 37 — Saul
 
 - Bible reference: Acts 9:1–19
 - Original: 8 scene pages (6 described in the analysis) + title + end; 3 trivia questions; scene_arrange activity

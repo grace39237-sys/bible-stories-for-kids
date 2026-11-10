@@ -16,7 +16,7 @@
   <ellipse cx="280" cy="80" rx="30" ry="15" fill="white" opacity="0.5"/>
   <path d="M0,200 Q100,170 200,190 T400,180 L400,300 L0,300 Z" fill="url(#ground37)"/>
   <path d="M0,230 Q150,200 300,220 T400,210 L400,300 L0,300 Z" fill="#FFAAA5" opacity="0.3"/>
-  <text x="200" y="160" text-anchor="middle" font-size="55">⛵</text><text x="200" y="170" text-anchor="middle" font-size="30">📜</text>
+  <text x="200" y="160" text-anchor="middle" font-size="55">💡</text><text x="200" y="170" text-anchor="middle" font-size="30">🐎</text>
   <rect x="50" y="220" width="300" height="60" rx="15" fill="white" opacity="0.9"/>
-  <text x="200" y="255" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="18" font-weight="bold" fill="#A8E6CF">Paul's Journey and Trials</text>
+  <text x="200" y="255" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="18" font-weight="bold" fill="#A8E6CF">Saul</text>
 </svg>

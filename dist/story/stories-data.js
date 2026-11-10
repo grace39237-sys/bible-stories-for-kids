@@ -441,7 +441,7 @@ const STORIES_DATA = {
   },
   "10": {
     "id": 10,
-    "title": "The Parting of the Red Sea",
+    "title": "The Red Sea and the Ten Commandments",
     "reference": "Exodus 14; Exodus 16:11–16; Exodus 17:1–7; Exodus 19; Exodus 20; Exodus 34:1–9; Exodus 34:29–32",
     "testament": "old",
     "cover": "../assets/images/story-10.svg",
@@ -1712,7 +1712,7 @@ const STORIES_DATA = {
   },
   "33": {
     "id": 33,
-    "title": "Jesus' Ascension",
+    "title": "Jesus Appears to His Disciples",
     "reference": "Mark 16:1–4; Matthew 28:5–8; John 20:3–10; Luke 24:1–12, 36–49",
     "testament": "new",
     "cover": "../assets/images/story-33.svg",
@@ -1769,7 +1769,7 @@ const STORIES_DATA = {
   },
   "34": {
     "id": 34,
-    "title": "The Holy Spirit Comes to the Early Church",
+    "title": "Jesus Goes to Heaven",
     "reference": "Matthew 28:18–20; Acts 1:4–12",
     "testament": "new",
     "cover": "../assets/images/story-34.svg",
@@ -1934,7 +1934,7 @@ const STORIES_DATA = {
   },
   "37": {
     "id": 37,
-    "title": "Paul's Journey and Trials",
+    "title": "Saul",
     "reference": "Acts 9:1–19",
     "testament": "new",
     "cover": "../assets/images/story-37.svg",

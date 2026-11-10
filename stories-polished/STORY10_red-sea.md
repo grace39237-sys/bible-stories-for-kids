@@ -1,4 +1,4 @@
-# Story 10 — The Parting of the Red Sea
+# Story 10 — The Red Sea and the Ten Commandments
 
 - Bible reference: Exodus 14; Exodus 16:11–16; Exodus 17:1–7; Exodus 19; Exodus 20; Exodus 34:1–9; Exodus 34:29–32
 - Original: 8 scenes + title + end; 3 trivia questions; scene_arrange activity

@@ -1,4 +1,4 @@
-# Story 34 — The Holy Spirit Comes to the Early Church
+# Story 34 — Jesus Goes to Heaven
 
 - Bible reference: Matthew 28:18–20; Acts 1:4–12
 - Original: 5 scene pages (4 described in the analysis) + title + end; 4 trivia questions; sticker_sheet activity

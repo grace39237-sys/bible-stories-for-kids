@@ -357,40 +357,40 @@ const STORIES = [
   },
   {
     "id": 10,
-    "title": "The Parting of the Red Sea",
-    "reference": "Exodus 14",
+    "title": "The Red Sea and the Ten Commandments",
+    "reference": "Exodus 14, 19-20",
     "testament": "old",
-    "text": "God's people left Egypt but Pharaoh chased them with his army. They were trapped by the Red Sea. God told Moses to stretch out his hand. A strong wind blew all night and split the sea! The people walked through on dry ground. When the army followed, the water crashed back. God saved His people!",
+    "text": "God's people left Egypt but Pharaoh chased them. They were trapped by the Red Sea. God told Moses to stretch out his hand, and the sea split! The people walked through on dry ground. In the desert, God gave them food and water. Then Moses went up Mount Sinai. God gave him two stones with ten rules — the Ten Commandments. When Moses came down, his face shone with God's light!",
     "quiz": [
       {
-        "q": "What was in front of God's people?",
+        "q": "How did God's people cross the sea?",
         "options": [
-          "A mountain",
-          "The Red Sea",
-          "A desert",
-          "A river"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Who chased them?",
-        "options": [
-          "Pharaoh's army",
-          "Wild animals",
-          "Thieves",
-          "Giant waves"
+          "God split the sea",
+          "They swam",
+          "They built a bridge",
+          "They flew"
         ],
         "answer": 0
       },
       {
-        "q": "How did they cross the sea?",
+        "q": "What did God give Moses on the mountain?",
         "options": [
-          "On a boat",
-          "Swam",
-          "Walked on dry ground",
-          "On a bridge"
+          "Two stones with ten rules",
+          "A golden crown",
+          "A magic staff",
+          "A new robe"
         ],
-        "answer": 2
+        "answer": 0
+      },
+      {
+        "q": "What are God's ten rules called?",
+        "options": [
+          "The Ten Commandments",
+          "The Ten Songs",
+          "The Ten Prayers",
+          "The Ten Gifts"
+        ],
+        "answer": 0
       }
     ]
   },
@@ -1254,38 +1254,38 @@ const STORIES = [
   },
   {
     "id": 33,
-    "title": "Jesus' Ascension",
-    "reference": "Acts 1",
+    "title": "Jesus Appears to His Disciples",
+    "reference": "Luke 24",
     "testament": "new",
-    "text": "For 40 days after rising, Jesus appeared to His friends. He taught them about God's kingdom. One day on a hill, He blessed them. Then He went up into the sky — a cloud hid Him! Two angels said, 'Why look up? Jesus will come back the same way.' The friends worshiped and went to Jerusalem to wait for the Holy Spirit, just as Jesus promised.",
+    "text": "On Sunday morning, women went to Jesus' tomb. But the stone was rolled away! An angel said, 'Jesus is alive! He has risen!' Peter and John ran to see. The tomb was empty. Later that day, Jesus came to His friends. He showed them His hands. He ate fish with them. It was really Him! Jesus said, 'Go and tell everyone the good news.'",
     "quiz": [
       {
-        "q": "How long did Jesus stay after rising?",
+        "q": "What did the women find at the tomb?",
         "options": [
-          "10 days",
-          "40 days",
-          "7 days",
-          "30 days"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "How did Jesus go up?",
-        "options": [
-          "On a cloud",
-          "On a chariot",
-          "Flew like a bird",
-          "Walked up stairs"
+          "The stone rolled away",
+          "A locked door",
+          "A sleeping guard",
+          "A full tomb"
         ],
         "answer": 0
       },
       {
-        "q": "What did the angels promise?",
+        "q": "What did the angel say?",
         "options": [
-          "Jesus will come back",
-          "Jesus is gone forever",
-          "Jesus will send a letter",
-          "Jesus will visit in dreams"
+          "Jesus is alive!",
+          "Jesus is sleeping",
+          "Go home",
+          "Be quiet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "What did Jesus show His friends?",
+        "options": [
+          "His hands",
+          "A new robe",
+          "A golden crown",
+          "A map"
         ],
         "answer": 0
       }
@@ -1293,40 +1293,40 @@ const STORIES = [
   },
   {
     "id": 34,
-    "title": "The Holy Spirit Comes",
-    "reference": "Acts 2",
+    "title": "Jesus Goes to Heaven",
+    "reference": "Acts 1:4-12",
     "testament": "new",
-    "text": "Jesus' friends were together praying. Suddenly a sound like a rushing wind filled the house! Little flames appeared on each person. They were all filled with the Holy Spirit. They started speaking in languages they didn't know! People from many countries heard them praising God in their own languages. Peter preached and 3000 people believed that day!",
+    "text": "After Jesus rose, He met His friends on a hill. He taught them about God's kingdom. He said, 'Go and tell everyone about Me.' Then He blessed them and went up into the sky. A bright cloud took Him up. Two men in white said, 'Jesus will come back in the same way.' His friends went back to Jerusalem to wait for God's gift, the Holy Spirit.",
     "quiz": [
       {
-        "q": "What sound did they hear?",
+        "q": "Where did Jesus meet His friends?",
         "options": [
-          "Thunder",
-          "A rushing wind",
-          "Music",
-          "A bell"
+          "On a hill",
+          "In a boat",
+          "In a cave",
+          "In a garden"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
-        "q": "What appeared on each person?",
+        "q": "How did Jesus go up?",
         "options": [
-          "A crown",
-          "Little flames",
-          "A dove",
-          "A star"
+          "A bright cloud took Him up",
+          "He walked away",
+          "He rode a horse",
+          "He swam away"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
-        "q": "How many people believed after Peter preached?",
+        "q": "What did the men in white promise?",
         "options": [
-          "300",
-          "3000",
-          "30000",
-          "30"
+          "Jesus will come back",
+          "Jesus will stay",
+          "The friends will fly",
+          "The cloud will stay"
         ],
-        "answer": 1
+        "answer": 0
       }
     ]
   },
@@ -1410,40 +1410,40 @@ const STORIES = [
   },
   {
     "id": 37,
-    "title": "Paul's Journey and Trials",
-    "reference": "Acts 13-28",
+    "title": "Saul",
+    "reference": "Acts 9:1-19",
     "testament": "new",
-    "text": "Paul traveled on ships to tell people about Jesus. He went to many cities and started churches. He was beaten, put in jail, shipwrecked, and bitten by a snake — but God protected him! In jail, he sang and an earthquake opened the doors. He even told kings about Jesus. Finally he went to Rome as a prisoner. There he kept teaching. Nothing could stop God's good news!",
+    "text": "Saul did not like people who followed Jesus. He wanted to put them in prison. One day on the road to Damascus, a bright light shone from heaven! Saul fell to the ground. A voice said, 'Saul, why do you hurt Me?' It was Jesus! Saul could not see. His friends led him to Damascus. Then Ananias prayed for him, and Saul could see again! Saul was baptized. He had a new name now: Paul. Now he told everyone about Jesus!",
     "quiz": [
       {
-        "q": "What happened to Paul on his journeys?",
+        "q": "What happened to Saul on the road?",
         "options": [
-          "Only good things",
-          "Beatings, jail, shipwreck, snake bite",
-          "He got rich",
-          "He became a king"
+          "A bright light shone",
+          "It started to rain",
+          "He found gold",
+          "He met a king"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
-        "q": "What happened when Paul sang in jail?",
+        "q": "Who spoke to Saul?",
         "options": [
-          "Nothing",
-          "An earthquake opened the doors",
-          "The guards slept",
-          "He escaped"
+          "Jesus",
+          "An angel",
+          "A soldier",
+          "A farmer"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
-        "q": "Where did Paul end up?",
+        "q": "What was Saul's new name?",
         "options": [
-          "Jerusalem",
-          "Rome",
-          "Athens",
-          "Ephesus"
+          "Paul",
+          "Peter",
+          "John",
+          "James"
         ],
-        "answer": 1
+        "answer": 0
       }
     ]
   },

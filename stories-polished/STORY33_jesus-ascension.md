@@ -1,4 +1,4 @@
-# Story 33 — Jesus' Ascension
+# Story 33 — Jesus Appears to His Disciples
 
 - Bible reference: Mark 16:1–4; Matthew 28:5–8; John 20:3–10; Luke 24:1–12, 36–49
 - Original: 7 scene pages, but only 1 scene JS in the analysis — pages 2–7 reuse that single scene; + title + end; 3 trivia questions; coloring_page activity
