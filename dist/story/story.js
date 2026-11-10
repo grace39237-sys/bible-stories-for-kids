@@ -208,9 +208,18 @@
 
   // ---------- page rendering ----------
   function renderPage(pageIdx) {
-    // Cover art is the stage backdrop on every page (stories 2-39 have
-    // no per-scene illustrations yet — scene art is the next phase).
-    els.stageBg.style.backgroundImage = "url('" + STORY.cover + "')";
+    // Stage backdrop: a per-scene illustration when the story has one
+    // for this page (STORY.scenes[pageIdx-1]); otherwise the cover art.
+    // Scene art is a full illustration, so it fills the stage (`cover`);
+    // the pale cover SVG stays `contain` on cream (the .cover-art class).
+    var bg = STORY.cover;
+    var isScene = false;
+    if (pageIdx > 0 && pageIdx < pageCount() - 1 && Array.isArray(STORY.scenes)) {
+      var sceneImg = STORY.scenes[pageIdx - 1];
+      if (sceneImg) { bg = sceneImg; isScene = true; }
+    }
+    els.stageBg.style.backgroundImage = "url('" + bg + "')";
+    els.stageBg.classList.toggle('cover-art', !isScene);
     els.headerTitle.textContent = STORY.title;
     document.title = STORY.title + ' - Bible Stories for Kids';
     els.sceneText.innerHTML = '';

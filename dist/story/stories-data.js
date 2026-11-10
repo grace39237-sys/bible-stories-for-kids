@@ -57,6 +57,13 @@ const STORIES_DATA = {
         ],
         "answer": 1
       }
+    ],
+    "scenes": [
+      "../assets/images/story-2/scene-1.webp",
+      "../assets/images/story-2/scene-2.webp",
+      "../assets/images/story-2/scene-3.webp",
+      "../assets/images/story-2/scene-4.webp",
+      "../assets/images/story-2/scene-5.webp"
     ]
   },
   "3": {
