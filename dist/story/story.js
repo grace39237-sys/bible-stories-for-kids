@@ -1,4 +1,4 @@
-// Shared reader for Stories 2-38 — vanilla JS
+// Shared reader for Stories 2-39 — vanilla JS
 // One reader for all 37 stories, modelled on Story 1 (story1.js):
 //   * title page shows Younger Kids / Older Kids every time (saved choice
 //     only marks the previously chosen button)
@@ -6,7 +6,7 @@
 //   * NO swipe page-turn (owner: kids drag pictures, never turn pages)
 //   * NO auto quiz popup (owner, 2026-11-10): quiz opens only from the
 //     floating ❓ Quiz button; floating stars stay visible in fullscreen
-//   * narration audio: NOT YET for stories 2-38 (audio phase comes after
+//   * narration audio: NOT YET for stories 2-39 (audio phase comes after
 //     the stories, owner 2026-11-10), so there is no Hear button here.
 // Data: stories-data.js (STORIES_DATA), generated from Mu's polished
 // texts + the 3 quiz questions per story from app.js. Do NOT hand-edit
@@ -25,6 +25,9 @@
     window.location.replace('../biblestory.php'); return;
   }
   var STORY = STORIES_DATA[storyId];
+  // Total stories = stories-data entries (2..N) + Story 1 (its own reader).
+  var TOTAL_STORIES = Object.keys(STORIES_DATA).length + 1;
+  var MAX_STORY_ID = Math.max.apply(null, Object.keys(STORIES_DATA).map(Number));
 
   // ---------- state ----------
   var LS_VERSION_KEY = 'biblekids.storyVersion'; // shared with Story 1
@@ -51,7 +54,7 @@
   }
   function totalQuizStars() {
     var total = 0;
-    for (var n = 2; n <= 38; n++) {
+    for (var n = 2; n <= MAX_STORY_ID; n++) {
       try {
         var s = JSON.parse(localStorage.getItem('biblekids.quizstars.' + n) || '{}');
         total += s.stars || 0;
@@ -121,7 +124,7 @@
 
   // ---------- page rendering ----------
   function renderPage(pageIdx) {
-    // Cover art is the stage backdrop on every page (stories 2-38 have
+    // Cover art is the stage backdrop on every page (stories 2-39 have
     // no per-scene illustrations yet — scene art is the next phase).
     els.stageBg.style.backgroundImage = "url('" + STORY.cover + "')";
     els.headerTitle.textContent = STORY.title;
@@ -133,10 +136,10 @@
       els.textPanel.classList.add('panel-card');
       els.textPanel.classList.remove('subtitle-mode');
       var prevId = storyId > 2 ? storyId - 1 : null;
-      var nextId = storyId < 38 ? storyId + 1 : null;
+      var nextId = storyId < MAX_STORY_ID ? storyId + 1 : null;
       els.sceneText.innerHTML =
         '<h1 class="sentence">' + esc(STORY.title) + '</h1>' +
-        '<p>' + esc(STORY.reference) + ' · Story ' + storyId + ' of 38</p>' +
+        '<p>' + esc(STORY.reference) + ' · Story ' + storyId + ' of ' + TOTAL_STORIES + '</p>' +
         '<p class="version-prompt">Choose your version</p>' +
         '<div class="version-choice">' +
           '<button id="version-young-btn" class="version-btn' + (state.version === 'young' ? ' selected' : '') + '">' +
