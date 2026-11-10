@@ -240,40 +240,40 @@ const STORIES = [
   },
   {
     "id": 7,
-    "title": "The Plagues of Egypt",
-    "reference": "Exodus 7-12",
+    "title": "Joseph in Egypt",
+    "reference": "Genesis 39-45",
     "testament": "old",
-    "text": "God's people were slaves in Egypt. God sent Moses to tell Pharaoh to let them go. Pharaoh said no. So God sent ten plagues: water turned to blood, frogs, bugs, flies, sick animals, sores, hail, locusts, darkness, and the worst — the firstborn sons died. Finally Pharaoh let God's people go.",
+    "text": "Joseph worked in Egypt. God was with him. But a lie put Joseph in prison. God was with him there. Joseph told Pharaoh what his dreams meant: seven good years, then seven bad years with no food. Pharaoh put Joseph in charge of all Egypt. Joseph saved food in the good years. When his brothers came to buy food, Joseph was kind to them. God took care of them all.",
     "quiz": [
       {
-        "q": "Who was the leader of Egypt?",
+        "q": "Who told Pharaoh what his dreams meant?",
         "options": [
-          "Pharaoh",
-          "King",
-          "Emperor",
-          "Caesar"
+          "Joseph",
+          "Moses",
+          "Aaron",
+          "David"
         ],
         "answer": 0
       },
       {
-        "q": "How many plagues did God send?",
+        "q": "What did the dreams mean?",
         "options": [
-          "Five",
-          "Ten",
-          "Seven",
-          "Twelve"
+          "Seven good years, then seven bad years",
+          "A big flood",
+          "A new king",
+          "A long war"
         ],
-        "answer": 1
+        "answer": 0
       },
       {
-        "q": "What was the last plague?",
+        "q": "What did Pharaoh do?",
         "options": [
-          "Darkness",
-          "Locusts",
-          "Firstborn sons died",
-          "Hail"
+          "Put Joseph in prison",
+          "Put Joseph in charge of all Egypt",
+          "Sent Joseph away",
+          "Made Joseph a soldier"
         ],
-        "answer": 2
+        "answer": 1
       }
     ]
   },
@@ -318,40 +318,40 @@ const STORIES = [
   },
   {
     "id": 9,
-    "title": "Moses and the 10 Commandments",
-    "reference": "Exodus 20",
+    "title": "The Plagues of Egypt",
+    "reference": "Exodus 7-12",
     "testament": "old",
-    "text": "God's people camped at Mount Sinai. God called Moses up the mountain. There God gave him ten good rules for living. They were written on stone tablets. The rules said: love God, don't make idols, respect God's name, keep a rest day, honor parents, don't hurt others, keep promises, don't steal, don't lie, don't be jealous.",
+    "text": "God's people were slaves in Egypt. God sent Moses to tell Pharaoh to let them go. Pharaoh said no. So God sent ten plagues: water turned to blood, frogs, bugs, flies, sick animals, sores, hail, locusts, darkness, and the worst — the firstborn sons died. Finally Pharaoh let God's people go.",
     "quiz": [
       {
-        "q": "Where did God give the commandments?",
+        "q": "Who was the leader of Egypt?",
         "options": [
-          "Mount Sinai",
-          "Mount Everest",
-          "Mount Olympus",
-          "Mount Ararat"
+          "Pharaoh",
+          "King",
+          "Emperor",
+          "Caesar"
         ],
         "answer": 0
       },
       {
-        "q": "What were the commandments written on?",
+        "q": "How many plagues did God send?",
         "options": [
-          "Paper",
-          "Stone tablets",
-          "Wood",
-          "Clay"
+          "Five",
+          "Ten",
+          "Seven",
+          "Twelve"
         ],
         "answer": 1
       },
       {
-        "q": "How many commandments were there?",
+        "q": "What was the last plague?",
         "options": [
-          "Five",
-          "Ten",
-          "Twelve",
-          "Seven"
+          "Darkness",
+          "Locusts",
+          "Firstborn sons died",
+          "Hail"
         ],
-        "answer": 1
+        "answer": 2
       }
     ]
   },
@@ -1332,7 +1332,46 @@ const STORIES = [
   },
   {
     "id": 35,
-    "title": "The Disciples Healing a Crippled Man",
+    "title": "Pentecost",
+    "reference": "Acts 2",
+    "testament": "new",
+    "text": "Jesus' friends waited in Jerusalem. Jesus had told them to wait. God would send a gift. One morning, a sound like a strong wind filled the house. Little flames of fire rested on each friend. The Holy Spirit had come! The friends spoke in many languages. Peter told the people about Jesus. That day, about three thousand people believed and were baptized. The church had begun.",
+    "quiz": [
+      {
+        "q": "What came down on Jesus' friends?",
+        "options": [
+          "Rain",
+          "The Holy Spirit",
+          "Snow",
+          "A storm"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "What did the friends begin to do?",
+        "options": [
+          "Speak in many languages",
+          "Sing songs",
+          "Build a house",
+          "Go home"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "How many people believed that day?",
+        "options": [
+          "About three thousand",
+          "About three hundred",
+          "About thirty",
+          "About three"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Peter Heals a Lame Man",
     "reference": "Acts 3",
     "testament": "new",
     "text": "Peter and John went to the temple to pray. A man who couldn't walk sat at the gate begging. He asked for money. Peter said, 'I don't have silver or gold, but I'll give you what I have. In Jesus' name, walk!' He took the man's hand and pulled him up. The man's feet and ankles got strong instantly! He walked, jumped, and praised God!",
@@ -1366,45 +1405,6 @@ const STORIES = [
           "Cried"
         ],
         "answer": 0
-      }
-    ]
-  },
-  {
-    "id": 36,
-    "title": "Saul",
-    "reference": "Acts 9",
-    "testament": "new",
-    "text": "Saul hated Christians and arrested them. On the road to Damascus, a bright light blinded him! A voice said, 'Saul, why do you hurt Me?' It was Jesus. Saul couldn't see for three days. Then a man named Ananias prayed for him. Scales fell from his eyes! Saul believed, got baptized, and became Paul — a great missionary who told everyone about Jesus.",
-    "quiz": [
-      {
-        "q": "What happened to Saul on the road?",
-        "options": [
-          "He fell",
-          "A bright light blinded him",
-          "He got lost",
-          "He met a friend"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "Who spoke to Saul?",
-        "options": [
-          "An angel",
-          "Jesus",
-          "Peter",
-          "Ananias"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "What name did Saul take after believing?",
-        "options": [
-          "Peter",
-          "John",
-          "Paul",
-          "James"
-        ],
-        "answer": 2
       }
     ]
   },
@@ -1449,40 +1449,40 @@ const STORIES = [
   },
   {
     "id": 38,
-    "title": "The New Heaven and New Earth",
-    "reference": "Revelation 21-22",
+    "title": "Peter and Cornelius",
+    "reference": "Acts 10",
     "testament": "new",
-    "text": "God showed John a vision of the future. A new heaven and new earth — no more sadness, pain, or death! God will live with His people. The city shines like a precious jewel. A river of life flows from God's throne. The tree of life gives fruit every month. Jesus says, 'I'm coming soon!' Everyone who loves Him will live with God forever in perfect joy.",
+    "text": "Cornelius was a kind man. He prayed to God every day. An angel told him to send for Peter. Peter saw a vision: a big sheet came down from heaven, full of animals. God said, 'Do not call unclean what God has made clean.' Peter went to Cornelius' house and told them about Jesus. The Holy Spirit came to them all! God loves people from every land.",
     "quiz": [
       {
-        "q": "What will be gone in the new earth?",
+        "q": "Who did the angel tell Cornelius to send for?",
         "options": [
-          "Animals",
-          "Sadness, pain, and death",
-          "Plants",
-          "Water"
-        ],
-        "answer": 1
-      },
-      {
-        "q": "What flows from God's throne?",
-        "options": [
-          "A river of life",
-          "Gold",
-          "Light",
-          "Music"
+          "Peter",
+          "Paul",
+          "John",
+          "James"
         ],
         "answer": 0
       },
       {
-        "q": "What does Jesus say at the end?",
+        "q": "What did Peter see in his vision?",
         "options": [
-          "Goodbye",
-          "I'm coming soon!",
-          "The end",
-          "Wait here"
+          "A big sheet full of animals",
+          "A bright star",
+          "A burning bush",
+          "A river"
         ],
-        "answer": 1
+        "answer": 0
+      },
+      {
+        "q": "What did God show Peter?",
+        "options": [
+          "God loves people from every land",
+          "God loves only one land",
+          "Peter should stay home",
+          "Cornelius was wrong"
+        ],
+        "answer": 0
       }
     ]
   }
