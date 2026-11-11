@@ -292,6 +292,13 @@
     }
     els.stageBg.style.backgroundImage = "url('" + bg + "')";
     els.stageBg.classList.toggle('cover-art', !isScene);
+    // Preload the NEXT page's scene so turning the page doesn't show a
+    // blank stage while the 1920x1280 WebP downloads (v20261109-27).
+    // Next page (pageIdx+1) is a content page when it sits before the end
+    // page; its scene is scenes[pageIdx]. Uses the same version's `scenes`
+    // array as above, so KG/EL mapping is preserved.
+    var nextImg = (pageIdx + 1 > 0 && pageIdx + 1 < pageCount() - 1 && Array.isArray(scenes)) ? scenes[pageIdx] : null;
+    if (nextImg) { var pre = new Image(); pre.src = nextImg; }
     els.headerTitle.textContent = STORY.title;
     document.title = STORY.title + ' - Bible Stories for Kids';
     els.sceneText.innerHTML = '';
