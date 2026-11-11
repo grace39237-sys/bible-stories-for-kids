@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "note": "fonts installed from Google Fonts (ofl/ only) by add_font.mjs — pinned commit + sha256 of every file. Generated; do not edit.",
+  "fonts": [
+    {
+      "id": "fraunces",
+      "family": "Fraunces",
+      "source": "google/fonts",
+      "path": "ofl/fraunces",
+      "commit": "5bb28733cec313b63fbd415b574b5ae35c8aa8b8",
+      "license": "SIL OFL 1.1",
+      "copyright": "Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)",
+      "category": "SERIF",
+      "axes": [
+        {
+          "tag": "SOFT",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "tag": "WONK",
+          "min": 0,
+          "max": 1
+        },
+        {
+          "tag": "opsz",
+          "min": 9,
+          "max": 144
+        },
+        {
+          "tag": "wght",
+          "min": 100,
+          "max": 900
+        }
+      ],
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "files": [
+        {
+          "dest": "fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf",
+          "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+          "bytes": 360440,
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "dest": "fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+          "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+          "bytes": 414904,
+          "style": "italic",
+          "weight": "100 900"
+        }
+      ],
+      "licenseFile": {
+        "dest": "fonts/fraunces/OFL.txt",
+        "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+        "bytes": 4391
+      }
+    },
+    {
+      "id": "inter",
+      "family": "Inter",
+      "source": "google/fonts",
+      "path": "ofl/inter",
+      "commit": "5bb28733cec313b63fbd415b574b5ae35c8aa8b8",
+      "license": "SIL OFL 1.1",
+      "copyright": "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+      "category": "SANS_SERIF",
+      "axes": [
+        {
+          "tag": "opsz",
+          "min": 14,
+          "max": 32
+        },
+        {
+          "tag": "wght",
+          "min": 100,
+          "max": 900
+        }
+      ],
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "files": [
+        {
+          "dest": "fonts/inter/Inter[opsz,wght].ttf",
+          "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+          "bytes": 876576,
+          "style": "normal",
+          "weight": "100 900"
+        },
+        {
+          "dest": "fonts/inter/Inter-Italic[opsz,wght].ttf",
+          "sha256": "acd98e64795781b2058f07b18475e0ecee2a0fe2b42a49e2f9e37d0d6bf66ce6",
+          "bytes": 906596,
+          "style": "italic",
+          "weight": "100 900"
+        }
+      ],
+      "licenseFile": {
+        "dest": "fonts/inter/OFL.txt",
+        "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+        "bytes": 4377
+      }
+    }
+  ]
+}

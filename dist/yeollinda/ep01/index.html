@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Bible Plant 1: Why did Jesus curse the fig tree?</title>
+  <link rel="stylesheet" href="fonts/noto-sans-kr/noto-sans-kr-700.css">
+  <link rel="stylesheet" href="css/player.css">
+  <link rel="stylesheet" href="css/fxkit.css">
+  <link rel="stylesheet" href="css/typefx.css">
+  <link rel="stylesheet" href="css/reckit.css">
+  <link rel="stylesheet" href="css/look.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="stage" data-width="1920" data-height="1080">
+    <!-- Persistent world: one SVG, one fig tree, never leaves the screen.
+         The camera (#cam) dollies over it; light and fruit change per chapter.
+         Art is built into #world-g / #tree-g by js/scenes.js at define time. -->
+    <div id="world-layer">
+      <svg id="world-svg" viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true">
+        <defs>
+          <radialGradient id="prop-glow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#b8e986" stop-opacity="0.9"/>
+            <stop offset="1" stop-color="#b8e986" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="grad-split" x1="0" y1="0" x2="0.6" y2="1">
+            <stop offset="0" stop-color="#ff9a3c"/>
+            <stop offset="0.35" stop-color="#ff9a3c" stop-opacity="0.35"/>
+            <stop offset="0.55" stop-color="#46587e" stop-opacity="0.35"/>
+            <stop offset="1" stop-color="#46587e"/>
+          </linearGradient>
+        </defs>
+        <g id="cam">
+          <g id="world-g"></g>
+          <g id="tree-g"></g>
+          <!-- Ch3: two carved stones on the road, in world coords so they ride the camera.
+               The glow spills onto the road slabs (a flat ellipse), not a halo in the air. -->
+          <g id="prop-hungry" opacity="0">
+            <ellipse id="prop-hungry-halo" cx="989" cy="726" rx="205" ry="46" fill="url(#prop-glow)" opacity="0"/>
+            <ellipse cx="989" cy="706" rx="120" ry="16" fill="#3a2a1a" opacity="0.25"/>
+            <path d="M889,700 L895,672 Q905,652 950,650 Q985,646 1020,656 Q1068,662 1085,684 Q1092,700 1080,710 L1010,718 L920,716 Q889,712 889,700 Z" fill="#c9ad87" stroke="#8a6c48" stroke-width="3"/>
+            <path d="M905,676 Q950,660 1010,668" stroke="#d8c49a" stroke-width="4" fill="none" opacity="0.5"/>
+            <text x="989" y="694" text-anchor="middle" dominant-baseline="central" font-family="Fraunces, 'Pretendard', serif" font-weight="600" font-size="34" letter-spacing="2" fill="#3a2a1a">hungry</text>
+          </g>
+          <g id="prop-nextday" opacity="0">
+            <ellipse id="prop-nextday-halo" cx="880" cy="916" rx="245" ry="52" fill="url(#prop-glow)" opacity="0"/>
+            <ellipse cx="880" cy="896" rx="150" ry="18" fill="#3a2a1a" opacity="0.25"/>
+            <path d="M730,890 L736,860 Q748,840 800,838 Q860,834 920,842 Q990,848 1022,868 Q1034,884 1022,898 L960,910 L800,910 Q730,904 730,890 Z" fill="#c9ad87" stroke="#8a6c48" stroke-width="3"/>
+            <path d="M752,862 Q820,844 950,852" stroke="#d8c49a" stroke-width="4" fill="none" opacity="0.5"/>
+            <text x="880" y="884" text-anchor="middle" dominant-baseline="central" font-family="Fraunces, 'Pretendard', serif" font-weight="600" font-size="34" letter-spacing="2" fill="#3a2a1a">the next day</text>
+          </g>
+        </g>
+        <!-- Full-frame light overlays (screen space, outside the camera) -->
+        <rect id="ov-warm" x="0" y="0" width="1920" height="1080" fill="#ffb347" opacity="0"/>
+        <rect id="ov-cold" x="0" y="0" width="1920" height="1080" fill="#7a8fb5" opacity="0"/>
+        <rect id="ov-split" x="0" y="0" width="1920" height="1080" fill="url(#grad-split)" opacity="0"/>
+        <rect id="ov-fog" x="0" y="0" width="1920" height="1080" fill="#f6e3bd" opacity="0"/>
+      </svg>
+    </div>
+
+    <!-- Ch 1 — Hook / contradiction (op01–op06)
+         The reference is carved on a roadside stone in the world (#w-refstone, SVG);
+         the question is plain type in clear sky, no card. -->
+    <section class="scene" id="s01">
+      <p class="hero hero-q" id="h-q">Why curse a tree?</p>
+    </section>
+
+    <!-- Ch 2 — Why it matters (op07–op11)
+         The book title is laid on the stone road in the world (#w-book, SVG). -->
+    <section class="scene" id="s02">
+    </section>
+
+    <!-- Ch 3 — Two clues (op12–op17)
+         "Palm Sunday" is letters laid in the dust on the road (#w-palmsunday, SVG). -->
+    <section class="scene" id="s03">
+    </section>
+
+    <!-- Ch 4 — Two wrong answers (op18–op24) -->
+    <section class="scene" id="s04">
+      <p class="hero hero-hot" id="h-hot">hungry and angry</p>
+      <p class="hero hero-cold" id="h-stress">under stress</p>
+    </section>
+
+    <!-- Ch 5 — Key: pag, bikkurah, te'enah (op25–op33) -->
+    <section class="scene" id="s05">
+      <h2 class="hero hero-name" id="h-pag">pag</h2>
+      <p class="hero hero-def" id="h-pag-def">the early knob — small, green, oval</p>
+      <h2 class="hero hero-name" id="h-bik">bikkurah</h2>
+      <p class="hero hero-def" id="h-bik-def">the first ripe fig — by June</p>
+      <h2 class="hero hero-name" id="h-tee">te'enah</h2>
+      <p class="hero hero-def" id="h-tee-def">the big main crop — dark purple, August</p>
+      <p class="hero hero-order" id="h-order">pag → bikkurah → te'enah</p>
+      <h2 class="hero hero-answer" id="h-nottee">Not te'enah. Pag.</h2>
+    </section>
+
+    <!-- Ch 6 — Re-read (op34–op42) -->
+    <section class="scene" id="s06">
+      <p class="hero hero-quote" id="h-quote">“It was not the season<br>for figs.”</p>
+      <p class="hero hero-love" id="h-love">love</p>
+      <p class="hero hero-fog" id="h-fog">the fog lifts</p>
+    </section>
+
+    <!-- Ch 7 — Conclusion (op43–op47)
+         The closing line is plain stone-cut type in clear sky over the young tree, no card. -->
+    <section class="scene" id="s07">
+      <h2 class="hero hero-close" id="h-faith">Faith is not leaves.<br>Faith is fruit, in season.</h2>
+    </section>
+  </div>
+
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/SplitText.min.js"></script>
+  <script src="vendor/gsap/CustomEase.min.js"></script>
+  <script src="vendor/gsap/CustomBounce.min.js"></script>
+  <script src="vendor/gsap/CustomWiggle.min.js"></script>
+  <script src="vendor/gsap/DrawSVGPlugin.min.js"></script>
+  <script src="vendor/gsap/MorphSVGPlugin.min.js"></script>
+  <script src="vendor/gsap/MotionPathPlugin.min.js"></script>
+  <script src="vendor/gsap/TextPlugin.min.js"></script>
+  <script src="vendor/gsap/ScrambleTextPlugin.min.js"></script>
+  <script src="js/cues.js"></script>
+  <script src="js/sync.js"></script>          <!-- measured phrase times (scripts/sync.mjs): cue(id).when() uses them -->
+  <script src="js/player.js"></script>
+  <script src="js/fxkit.js"></script>          <!-- optional effects kit: FXKit.install(ctx) — references/fx-kit.md -->
+  <script src="js/typefx.js"></script>         <!-- expressive typography: TypeFX.install(ctx) — references/type-fx.md -->
+  <script src="js/art/core.js"></script>       <!-- illustration modules: add js/art/<group>.js below — references/art-library.md -->
+  <script src="js/art/world.js"></script>
+  <script src="js/art/figtree.js"></script>
+  <script src="js/media-src.js"></script>      <!-- footage: the clips this video shows (empty when none) — references/footage.md -->
+  <script src="js/media.js"></script>          <!-- footage on the master clock: MEDIA.install(ctx) -->
+  <script src="js/reckit.js"></script>         <!-- screen recordings without zooming: RecKit.install(ctx) -->
+  <script src="js/scenes.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+/* fonts.css — @font-face for fonts added with scripts/add_font.mjs (catalogue or Google Fonts OFL). Generated; don't add other fonts by hand. */
+
+/* fraunces — Google Fonts ofl/fraunces @ 5bb28733cec3 · SERIF */
+@font-face {
+  font-family: 'Fraunces';   /* SIL OFL 1.1 · Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces) · fonts/fraunces/OFL.txt */
+  src: url('../fonts/fraunces/Fraunces[SOFT,WONK,opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Fraunces';   /* SIL OFL 1.1 · Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces) · fonts/fraunces/OFL.txt */
+  src: url('../fonts/fraunces/Fraunces-Italic[SOFT,WONK,opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: block;
+}
+
+/* inter — Google Fonts ofl/inter @ 5bb28733cec3 · SANS_SERIF */
+@font-face {
+  font-family: 'Inter';   /* SIL OFL 1.1 · Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) · fonts/inter/OFL.txt */
+  src: url('../fonts/inter/Inter[opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Inter';   /* SIL OFL 1.1 · Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) · fonts/inter/OFL.txt */
+  src: url('../fonts/inter/Inter-Italic[opsz,wght].ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: block;
+}
