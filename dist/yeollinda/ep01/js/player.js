@@ -65,9 +65,11 @@
 
   // ---------- resume where you left off · captions on by default (this browser only) ----------
   // A reload goes straight back to the last position and plays from there, and keeps the C toggle.
+  // The position key carries the narration length, so a retimed video starts from the beginning
+  // instead of resuming into a stale position saved from an older cut.
   // Automated browsers (snapshots, recording) never read or write it, so they keep the old defaults.
   const AUTO = navigator.webdriver === true;
-  const POS_KEY = 'vp-pos:' + location.pathname, CAP_KEY = 'vp-captions:' + location.pathname;
+  const POS_KEY = 'vp-pos:' + location.pathname + ':' + audioDur, CAP_KEY = 'vp-captions:' + location.pathname;
   const store = {
     get(k) { if (AUTO) return null; try { return localStorage.getItem(k); } catch (_) { return null; } },
     set(k, v) { if (AUTO) return; try { localStorage.setItem(k, v); } catch (_) { /* storage blocked: just don't remember */ } },
