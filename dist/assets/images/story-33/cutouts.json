@@ -1,0 +1,235 @@
+{
+  "bg-1.webp": [
+    {
+      "action": "wave",
+      "src": "cut-1-woman-blue.webp",
+      "w": 0.15,
+      "x": 0.28,
+      "y": 0.61
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-woman-purple.webp",
+      "w": 0.14,
+      "x": 0.415,
+      "y": 0.6
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-woman-green.webp",
+      "w": 0.13,
+      "x": 0.53,
+      "y": 0.6
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "action": "startle",
+      "src": "cut-2-woman-blue.webp",
+      "w": 0.15,
+      "x": 0.21,
+      "y": 0.6
+    },
+    {
+      "action": "startle",
+      "src": "cut-2-woman-green.webp",
+      "w": 0.13,
+      "x": 0.35,
+      "y": 0.59
+    },
+    {
+      "action": "startle",
+      "src": "cut-2-woman-teal.webp",
+      "w": 0.13,
+      "x": 0.47,
+      "y": 0.59
+    },
+    {
+      "action": "pop",
+      "src": "cut-2-stone.webp",
+      "w": 0.21,
+      "x": 0.86,
+      "y": 0.71
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "action": "trumpet",
+      "src": "cut-3-angel.webp",
+      "w": 0.29,
+      "x": 0.25,
+      "y": 0.56
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-woman-blue.webp",
+      "w": 0.15,
+      "x": 0.62,
+      "y": 0.61
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-woman-green.webp",
+      "w": 0.15,
+      "x": 0.71,
+      "y": 0.63
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-woman-teal.webp",
+      "w": 0.17,
+      "x": 0.82,
+      "y": 0.64
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "action": "leap",
+      "src": "cut-4-woman-blue.webp",
+      "w": 0.3,
+      "x": 0.24,
+      "y": 0.61
+    },
+    {
+      "action": "leap",
+      "src": "cut-4-woman-green.webp",
+      "w": 0.29,
+      "x": 0.47,
+      "y": 0.59
+    },
+    {
+      "action": "leap",
+      "src": "cut-4-woman-olive.webp",
+      "w": 0.25,
+      "x": 0.67,
+      "y": 0.61
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "action": "startle",
+      "src": "cut-5-peter.webp",
+      "w": 0.17,
+      "x": 0.26,
+      "y": 0.53
+    },
+    {
+      "action": "startle",
+      "src": "cut-5-john.webp",
+      "w": 0.15,
+      "x": 0.4,
+      "y": 0.53
+    },
+    {
+      "action": "pop",
+      "src": "cut-5-cloths.webp",
+      "w": 0.22,
+      "x": 0.685,
+      "y": 0.65
+    },
+    {
+      "action": "pop",
+      "src": "cut-5-stone.webp",
+      "w": 0.25,
+      "x": 0.84,
+      "y": 0.75
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "action": "wave",
+      "src": "cut-6-jesus.webp",
+      "w": 0.35,
+      "x": 0.23,
+      "y": 0.51
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-disciple-green.webp",
+      "w": 0.21,
+      "x": 0.54,
+      "y": 0.62
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-disciple-yellow.webp",
+      "w": 0.21,
+      "x": 0.67,
+      "y": 0.54
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-disciple-teal.webp",
+      "w": 0.23,
+      "x": 0.84,
+      "y": 0.58
+    },
+    {
+      "action": "pop",
+      "src": "cut-6-food.webp",
+      "w": 0.35,
+      "x": 0.7,
+      "y": 0.78
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "action": "wave",
+      "src": "cut-7-jesus.webp",
+      "w": 0.36,
+      "x": 0.34,
+      "y": 0.47
+    },
+    {
+      "action": "wave",
+      "src": "cut-7-friend-blue.webp",
+      "w": 0.13,
+      "x": 0.53,
+      "y": 0.8
+    },
+    {
+      "action": "wave",
+      "src": "cut-7-friend-orange.webp",
+      "w": 0.11,
+      "x": 0.63,
+      "y": 0.79
+    },
+    {
+      "action": "wave",
+      "src": "cut-7-friend-purple.webp",
+      "w": 0.11,
+      "x": 0.71,
+      "y": 0.78
+    },
+    {
+      "action": "wave",
+      "src": "cut-7-friend-yellow.webp",
+      "w": 0.11,
+      "x": 0.79,
+      "y": 0.755
+    },
+    {
+      "action": "wave",
+      "src": "cut-7-friend-pink.webp",
+      "w": 0.11,
+      "x": 0.87,
+      "y": 0.74
+    }
+  ],
+  "bg-8.webp": [
+    {
+      "action": "wave",
+      "src": "cut-8-jesus.webp",
+      "w": 0.21,
+      "x": 0.52,
+      "y": 0.33
+    },
+    {
+      "action": "wave",
+      "src": "cut-8-friends.webp",
+      "w": 0.59,
+      "x": 0.51,
+      "y": 0.78
+    }
+  ]
+}

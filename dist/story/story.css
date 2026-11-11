@@ -65,3 +65,47 @@
   flex-wrap: wrap;
   margin-top: 12px;
 }
+
+/* Cutout overlays (stories 2-39) — interactive characters/animals/objects.
+   Each cutout is a positioned wrapper centred on its (x, y) via
+   translate(-50%,-50%); the img inside takes the tap animation so it
+   never fights the wrapper's centering transform. Positions are
+   fractions of the stage (responsive, Story 1 model). The container sits
+   above the bg but below the text panel (z-index 20) and the top
+   controls (z-index 30). */
+.stage-cutouts {
+  position: absolute;
+  inset: 0;
+  pointer-events: none; /* the container ignores taps; cutouts opt back in */
+  z-index: 5;
+}
+.cutout {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: none;
+  z-index: 5;
+}
+.cutout img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none; /* taps land on the wrapper */
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.cutout.dragging {
+  z-index: 20;
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
+  cursor: grabbing;
+}
+/* Tap animations reuse Story 1's keyframes (story1.css). */
+.cutout img.tap-wave { animation: tap-wave 0.6s ease; }
+.cutout img.tap-trumpet { animation: tap-trumpet 0.6s ease; }
+.cutout img.tap-leap { animation: tap-leap 0.6s ease; }
+.cutout img.tap-fly { animation: tap-fly 0.8s ease; }
+.cutout img.tap-hide { animation: tap-hide 0.6s ease; }
+.cutout img.tap-bounce { animation: bounce 0.4s ease; }
+.cutout img.tap-startle { animation: tap-startle 0.5s ease; }

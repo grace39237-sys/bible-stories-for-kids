@@ -1,0 +1,89 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-jesus.webp",
+      "x": 0.51,
+      "y": 0.525,
+      "w": 0.21,
+      "action": "wave"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-jesus.webp",
+      "x": 0.29,
+      "y": 0.54,
+      "w": 0.24,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-devil.webp",
+      "x": 0.675,
+      "y": 0.505,
+      "w": 0.28,
+      "action": "startle"
+    },
+    {
+      "src": "cut-2-stones.webp",
+      "x": 0.885,
+      "y": 0.635,
+      "w": 0.25,
+      "action": "pop"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-devil.webp",
+      "x": 0.34,
+      "y": 0.55,
+      "w": 0.23,
+      "action": "startle"
+    },
+    {
+      "src": "cut-3-jesus.webp",
+      "x": 0.69,
+      "y": 0.545,
+      "w": 0.17,
+      "action": "wave"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-devil.webp",
+      "x": 0.23,
+      "y": 0.6,
+      "w": 0.29,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-jesus.webp",
+      "x": 0.705,
+      "y": 0.485,
+      "w": 0.31,
+      "action": "wave"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-jesus.webp",
+      "x": 0.29,
+      "y": 0.58,
+      "w": 0.25,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-angel1.webp",
+      "x": 0.575,
+      "y": 0.65,
+      "w": 0.28,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-5-angel2.webp",
+      "x": 0.785,
+      "y": 0.6,
+      "w": 0.22,
+      "action": "wave"
+    }
+  ]
+}

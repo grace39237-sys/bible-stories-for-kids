@@ -94,6 +94,14 @@
     els.headerTitle = document.getElementById('header-title');
     els.fullscreenBtn = document.getElementById('fullscreen-btn');
     els.fullscreenExitBtn = document.getElementById('fullscreen-exit-btn');
+    // Cutout layer (created once): sits above the bg, below the text
+    // panel and top controls; renderCutouts() fills it per page.
+    els.cutouts = els.stage.querySelector('.stage-cutouts');
+    if (!els.cutouts) {
+      els.cutouts = document.createElement('div');
+      els.cutouts.className = 'stage-cutouts';
+      els.stage.insertBefore(els.cutouts, els.stage.querySelector('.stage-stars'));
+    }
   }
 
   function esc(s) {
@@ -219,6 +227,10 @@
     if (!isStoryPage(state.currentPage) || state.narrationPlaying) return;
     var audio = new Audio(paragraphClipUrl());
     state.narrationAudio = audio;
+    // Narration is a touch fast for young listeners — slow it to 0.85x.
+    // preservesPitch keeps the voice natural (default true, set explicitly).
+    audio.playbackRate = 0.85;
+    audio.preservesPitch = true;
     state.narrationPlaying = true;
     setHearBtnLabel();
     audio.addEventListener('timeupdate', updateSentenceFromAudio);
@@ -275,6 +287,192 @@
   }
 
   // ---------- page rendering ----------
+  // ---------- tap sounds (synthesised Web Audio, like Story 1) ----------
+  // Cutout tap actions play a short synthesised sound. Silenced when the
+  // master audio toggle is off (state.audioOn), same as Story 1.
+  var tapAudioCtx = null;
+  function getTapAudioCtx() {
+    if (!tapAudioCtx) tapAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (tapAudioCtx.state === 'suspended') tapAudioCtx.resume();
+    return tapAudioCtx;
+  }
+  function playSynth(type) {
+    if (!state.audioOn) return;
+    try {
+      var ctx = getTapAudioCtx();
+      var now = ctx.currentTime;
+      var osc, gain, i, f;
+      switch (type) {
+        case 'pop':
+          osc = ctx.createOscillator(); gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(600, now);
+          osc.frequency.exponentialRampToValueAtTime(900, now + 0.12);
+          gain.gain.setValueAtTime(0.3, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+          osc.connect(gain).connect(ctx.destination);
+          osc.start(now); osc.stop(now + 0.13);
+          break;
+        case 'chime':
+          [880, 1320].forEach(function (fr, idx) {
+            osc = ctx.createOscillator(); gain = ctx.createGain();
+            osc.type = 'sine'; osc.frequency.value = fr;
+            gain.gain.setValueAtTime(0.2, now + idx * 0.1);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.1 + 0.4);
+            osc.connect(gain).connect(ctx.destination);
+            osc.start(now + idx * 0.1); osc.stop(now + idx * 0.1 + 0.5);
+          });
+          break;
+        case 'trumpet':
+          [220, 330].forEach(function (fr, idx) {
+            osc = ctx.createOscillator(); gain = ctx.createGain();
+            osc.type = 'sawtooth';
+            osc.frequency.setValueAtTime(fr, now + idx * 0.15);
+            osc.frequency.exponentialRampToValueAtTime(fr * 1.2, now + idx * 0.15 + 0.25);
+            gain.gain.setValueAtTime(0.12, now + idx * 0.15);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.15 + 0.3);
+            osc.connect(gain).connect(ctx.destination);
+            osc.start(now + idx * 0.15); osc.stop(now + idx * 0.15 + 0.35);
+          });
+          break;
+        case 'splash': {
+          var bufferSize = ctx.sampleRate * 0.3;
+          var buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+          var data = buffer.getChannelData(0);
+          for (i = 0; i < bufferSize; i++) data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (ctx.sampleRate * 0.1));
+          var source = ctx.createBufferSource();
+          var filter = ctx.createBiquadFilter();
+          filter.type = 'bandpass'; filter.frequency.value = 800;
+          gain = ctx.createGain();
+          gain.gain.setValueAtTime(0.3, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+          source.buffer = buffer;
+          source.connect(filter).connect(gain).connect(ctx.destination);
+          source.start(now);
+          break;
+        }
+        case 'wake':
+          [660, 880, 1320].forEach(function (fr, idx) {
+            osc = ctx.createOscillator(); gain = ctx.createGain();
+            osc.type = 'sine'; osc.frequency.value = fr;
+            gain.gain.setValueAtTime(0.15, now + idx * 0.08);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.08 + 0.3);
+            osc.connect(gain).connect(ctx.destination);
+            osc.start(now + idx * 0.08); osc.stop(now + idx * 0.08 + 0.4);
+          });
+          break;
+      }
+    } catch (e) { /* tap sounds are best-effort */ }
+  }
+
+  // ---------- cutouts: interactive overlays (stories 2-39) ----------
+  // Data: STORY.cutouts (parallel to STORY.scenes, KG) and STORY.cutoutsEl
+  // (parallel to STORY.scenesEl, EL). Each entry is the cutout list for one
+  // page: [{src, x, y, w, action}] with x/y = centre and w = width as
+  // fractions of the stage. The wrapper is centred on (x, y) via
+  // translate(-50%,-50%); the img inside takes the tap animation.
+  // Tap: character-fitting animation + synthesised sound (Story 1's
+  // vocabulary). Drag: pointer drag moves the cutout (clamped in the
+  // stage); a plain tap still plays its action (a drag suppresses the tap
+  // via the justDragged flag).
+  var TAP_ACTIONS = {
+    wave:    { cls: 'tap-wave',    sound: 'chime',   ms: 600 },
+    trumpet: { cls: 'tap-trumpet', sound: 'trumpet', ms: 600 },
+    leap:    { cls: 'tap-leap',    sound: 'splash',  ms: 600 },
+    fly:     { cls: 'tap-fly',     sound: 'chime',   ms: 800 },
+    hide:    { cls: 'tap-hide',    sound: 'pop',     ms: 600 },
+    pop:     { cls: 'tap-bounce',  sound: 'pop',     ms: 400 },
+    wake:    { cls: 'tap-bounce',  sound: 'wake',    ms: 400 },
+    startle: { cls: 'tap-startle', sound: 'pop',     ms: 500 }
+  };
+  function cutoutsForPage(pageIdx) {
+    // Content pages only (title/end have no cutouts); the version's
+    // cutouts array is parallel to its scenes array.
+    if (pageIdx <= 0 || pageIdx >= pageCount() - 1) return [];
+    var arr = (state.version === 'old' && Array.isArray(STORY.cutoutsEl))
+      ? STORY.cutoutsEl : STORY.cutouts;
+    if (!Array.isArray(arr)) return [];
+    var list = arr[pageIdx - 1];
+    return Array.isArray(list) ? list : [];
+  }
+  function renderCutouts(pageIdx) {
+    if (!els.cutouts) return;
+    els.cutouts.innerHTML = '';
+    var list = cutoutsForPage(pageIdx);
+    list.forEach(function (c) {
+      var wrap = document.createElement('div');
+      wrap.className = 'cutout';
+      wrap.style.left = (c.x * 100).toFixed(2) + '%';
+      wrap.style.top = (c.y * 100).toFixed(2) + '%';
+      wrap.style.width = (c.w * 100).toFixed(2) + '%';
+      var img = document.createElement('img');
+      img.src = c.src;
+      img.alt = '';
+      img.draggable = false;
+      wrap.appendChild(img);
+      wrap.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (wrap.dataset.justDragged === '1') {
+          delete wrap.dataset.justDragged;
+          return;
+        }
+        handleCutoutTap(c, img);
+      });
+      makeCutoutDraggable(wrap);
+      els.cutouts.appendChild(wrap);
+    });
+  }
+  function handleCutoutTap(cutout, img) {
+    var a = TAP_ACTIONS[cutout.action] || TAP_ACTIONS.wave;
+    img.classList.add(a.cls);
+    playSynth(a.sound);
+    setTimeout(function () { img.classList.remove(a.cls); }, a.ms);
+  }
+  function makeCutoutDraggable(wrap) {
+    var drag = null;
+    wrap.addEventListener('pointerdown', function (e) {
+      var stageRect = els.stage.getBoundingClientRect();
+      var r = wrap.getBoundingClientRect();
+      drag = {
+        startX: e.clientX, startY: e.clientY,
+        // Centre of the cutout (the wrapper is translate(-50%,-50%),
+        // so left/top ARE the centre, as % of the stage).
+        startCx: r.left - stageRect.left + r.width / 2,
+        startCy: r.top - stageRect.top + r.height / 2,
+        halfW: r.width / 2, halfH: r.height / 2,
+        moved: false
+      };
+      wrap.setPointerCapture(e.pointerId);
+    });
+    wrap.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.startX;
+      var dy = e.clientY - drag.startY;
+      if (!drag.moved && Math.hypot(dx, dy) < 8) return;
+      if (!drag.moved) {
+        drag.moved = true;
+        wrap.classList.add('dragging');
+      }
+      var stageRect = els.stage.getBoundingClientRect();
+      var cx = drag.startCx + dx;
+      var cy = drag.startCy + dy;
+      // Keep the whole cutout inside the stage (clamp by its centre).
+      cx = Math.max(drag.halfW, Math.min(cx, stageRect.width - drag.halfW));
+      cy = Math.max(drag.halfH, Math.min(cy, stageRect.height - drag.halfH));
+      wrap.style.left = (cx / stageRect.width * 100).toFixed(2) + '%';
+      wrap.style.top = (cy / stageRect.height * 100).toFixed(2) + '%';
+    });
+    var endDrag = function () {
+      if (!drag) return;
+      var wasDrag = drag.moved;
+      drag = null;
+      wrap.classList.remove('dragging');
+      if (wasDrag) wrap.dataset.justDragged = '1';
+    };
+    wrap.addEventListener('pointerup', endDrag);
+    wrap.addEventListener('pointercancel', endDrag);
+  }
+
   function renderPage(pageIdx) {
     // Stage backdrop: a per-scene illustration when the story has one
     // for this page (STORY.scenes[pageIdx-1]); otherwise the cover art.
@@ -286,6 +484,13 @@
     // (KG and EL can have different paragraph counts — see scenesEl).
     var scenes = (state.version === 'old' && Array.isArray(STORY.scenesEl))
       ? STORY.scenesEl : STORY.scenes;
+    // Title page (pageIdx 0) and END page (last page): show the first scene
+    // image as the backdrop too, so the version-choice and "The End"
+    // screens match the story art instead of the old pale cover SVG.
+    // Both share scenes[0].
+    if ((pageIdx === 0 || pageIdx === pageCount() - 1) && Array.isArray(scenes) && scenes[0]) {
+      bg = scenes[0]; isScene = true;
+    }
     if (pageIdx > 0 && pageIdx < pageCount() - 1 && Array.isArray(scenes)) {
       var sceneImg = scenes[pageIdx - 1];
       if (sceneImg) { bg = sceneImg; isScene = true; }
@@ -299,6 +504,9 @@
     // array as above, so KG/EL mapping is preserved.
     var nextImg = (pageIdx + 1 > 0 && pageIdx + 1 < pageCount() - 1 && Array.isArray(scenes)) ? scenes[pageIdx] : null;
     if (nextImg) { var pre = new Image(); pre.src = nextImg; }
+    // Interactive cutouts for this page (stories with cutouts only;
+    // title/end pages and stories without cutouts get an empty layer).
+    renderCutouts(pageIdx);
     els.headerTitle.textContent = STORY.title;
     document.title = STORY.title + ' - Bible Stories for Kids';
     els.sceneText.innerHTML = '';

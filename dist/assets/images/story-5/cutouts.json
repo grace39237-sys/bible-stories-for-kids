@@ -1,0 +1,119 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-abraham.webp",
+      "x": 0.1,
+      "y": 0.55,
+      "w": 0.13,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-sarah.webp",
+      "x": 0.22,
+      "y": 0.55,
+      "w": 0.11,
+      "action": "wave"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-sarah.webp",
+      "x": 0.42,
+      "y": 0.58,
+      "w": 0.22,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-abraham.webp",
+      "x": 0.66,
+      "y": 0.58,
+      "w": 0.22,
+      "action": "wave"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-sarah.webp",
+      "x": 0.54,
+      "y": 0.55,
+      "w": 0.22,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-abraham.webp",
+      "x": 0.81,
+      "y": 0.55,
+      "w": 0.17,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-sheep.webp",
+      "x": 0.93,
+      "y": 0.55,
+      "w": 0.12,
+      "action": "leap"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-abraham.webp",
+      "x": 0.1,
+      "y": 0.68,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-donkey.webp",
+      "x": 0.33,
+      "y": 0.66,
+      "w": 0.14,
+      "action": "leap"
+    },
+    {
+      "src": "cut-4-isaac.webp",
+      "x": 0.52,
+      "y": 0.65,
+      "w": 0.1,
+      "action": "wave"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-abraham.webp",
+      "x": 0.28,
+      "y": 0.55,
+      "w": 0.16,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-isaac.webp",
+      "x": 0.68,
+      "y": 0.7,
+      "w": 0.12,
+      "action": "wave"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-abraham.webp",
+      "x": 0.18,
+      "y": 0.55,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-isaac.webp",
+      "x": 0.5,
+      "y": 0.68,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-ram.webp",
+      "x": 0.85,
+      "y": 0.65,
+      "w": 0.18,
+      "action": "trumpet"
+    }
+  ]
+}

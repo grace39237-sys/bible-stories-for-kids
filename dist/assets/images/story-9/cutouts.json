@@ -1,0 +1,205 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-moses.webp",
+      "x": 0.19,
+      "y": 0.53,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-aaron.webp",
+      "x": 0.44,
+      "y": 0.55,
+      "w": 0.19,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-pharaoh.webp",
+      "x": 0.78,
+      "y": 0.58,
+      "w": 0.3,
+      "action": "startle"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-man.webp",
+      "x": 0.19,
+      "y": 0.62,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-woman.webp",
+      "x": 0.31,
+      "y": 0.65,
+      "w": 0.1,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-fish.webp",
+      "x": 0.58,
+      "y": 0.62,
+      "w": 0.07,
+      "action": "leap"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-aaron.webp",
+      "x": 0.14,
+      "y": 0.56,
+      "w": 0.19,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-moses.webp",
+      "x": 0.35,
+      "y": 0.48,
+      "w": 0.21,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-wiseman.webp",
+      "x": 0.62,
+      "y": 0.32,
+      "w": 0.11,
+      "action": "startle"
+    },
+    {
+      "src": "cut-3-wiseman2.webp",
+      "x": 0.9,
+      "y": 0.4,
+      "w": 0.13,
+      "action": "startle"
+    },
+    {
+      "src": "cut-3-pharaoh.webp",
+      "x": 0.75,
+      "y": 0.55,
+      "w": 0.3,
+      "action": "startle"
+    },
+    {
+      "src": "cut-3-snake.webp",
+      "x": 0.48,
+      "y": 0.85,
+      "w": 0.28,
+      "action": "hide"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-woman.webp",
+      "x": 0.26,
+      "y": 0.5,
+      "w": 0.22,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-frog.webp",
+      "x": 0.08,
+      "y": 0.6,
+      "w": 0.07,
+      "action": "leap"
+    },
+    {
+      "src": "cut-4-frog2.webp",
+      "x": 0.46,
+      "y": 0.56,
+      "w": 0.08,
+      "action": "leap"
+    },
+    {
+      "src": "cut-4-frog.webp",
+      "x": 0.64,
+      "y": 0.8,
+      "w": 0.08,
+      "action": "leap"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-cow.webp",
+      "x": 0.24,
+      "y": 0.68,
+      "w": 0.22,
+      "action": "wake"
+    },
+    {
+      "src": "cut-5-locusts.webp",
+      "x": 0.55,
+      "y": 0.35,
+      "w": 0.24,
+      "action": "fly"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-father.webp",
+      "x": 0.58,
+      "y": 0.56,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-mother.webp",
+      "x": 0.72,
+      "y": 0.56,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-boy.webp",
+      "x": 0.63,
+      "y": 0.7,
+      "w": 0.12,
+      "action": "leap"
+    },
+    {
+      "src": "cut-6-girl.webp",
+      "x": 0.75,
+      "y": 0.7,
+      "w": 0.12,
+      "action": "leap"
+    },
+    {
+      "src": "cut-6-goat.webp",
+      "x": 0.89,
+      "y": 0.67,
+      "w": 0.15,
+      "action": "wake"
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "src": "cut-7-moses.webp",
+      "x": 0.13,
+      "y": 0.62,
+      "w": 0.16,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-7-woman.webp",
+      "x": 0.2,
+      "y": 0.68,
+      "w": 0.09,
+      "action": "wave"
+    },
+    {
+      "src": "cut-7-child.webp",
+      "x": 0.3,
+      "y": 0.8,
+      "w": 0.07,
+      "action": "leap"
+    },
+    {
+      "src": "cut-7-donkey.webp",
+      "x": 0.42,
+      "y": 0.78,
+      "w": 0.1,
+      "action": "wake"
+    }
+  ]
+}

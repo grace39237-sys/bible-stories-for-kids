@@ -1,0 +1,233 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-david.webp",
+      "x": 0.21,
+      "y": 0.51,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-lamb.webp",
+      "x": 0.42,
+      "y": 0.76,
+      "w": 0.13,
+      "action": "leap"
+    },
+    {
+      "src": "cut-1-sheep1.webp",
+      "x": 0.57,
+      "y": 0.58,
+      "w": 0.11,
+      "action": "leap"
+    },
+    {
+      "src": "cut-1-sheep2.webp",
+      "x": 0.68,
+      "y": 0.68,
+      "w": 0.13,
+      "action": "leap"
+    },
+    {
+      "src": "cut-1-sheep3.webp",
+      "x": 0.77,
+      "y": 0.57,
+      "w": 0.1,
+      "action": "leap"
+    },
+    {
+      "src": "cut-1-sheep4.webp",
+      "x": 0.86,
+      "y": 0.65,
+      "w": 0.13,
+      "action": "leap"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-samuel.webp",
+      "x": 0.3,
+      "y": 0.53,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-david.webp",
+      "x": 0.57,
+      "y": 0.72,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-jesse.webp",
+      "x": 0.67,
+      "y": 0.59,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-brother1.webp",
+      "x": 0.78,
+      "y": 0.58,
+      "w": 0.12,
+      "action": "startle"
+    },
+    {
+      "src": "cut-2-brother2.webp",
+      "x": 0.89,
+      "y": 0.6,
+      "w": 0.13,
+      "action": "startle"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-goliath.webp",
+      "x": 0.8,
+      "y": 0.51,
+      "w": 0.36,
+      "action": "startle"
+    },
+    {
+      "src": "cut-3-soldiers.webp",
+      "x": 0.14,
+      "y": 0.55,
+      "w": 0.2,
+      "action": "hide"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-david.webp",
+      "x": 0.29,
+      "y": 0.61,
+      "w": 0.17,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-brother1.webp",
+      "x": 0.59,
+      "y": 0.5,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-brother2.webp",
+      "x": 0.77,
+      "y": 0.5,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-basket.webp",
+      "x": 0.14,
+      "y": 0.87,
+      "w": 0.16,
+      "action": "pop"
+    },
+    {
+      "src": "cut-4-lion.webp",
+      "x": 0.16,
+      "y": 0.15,
+      "w": 0.05,
+      "action": "wake"
+    },
+    {
+      "src": "cut-4-bear.webp",
+      "x": 0.88,
+      "y": 0.22,
+      "w": 0.04,
+      "action": "wake"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-david.webp",
+      "x": 0.51,
+      "y": 0.6,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-saul.webp",
+      "x": 0.81,
+      "y": 0.33,
+      "w": 0.16,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-armor.webp",
+      "x": 0.17,
+      "y": 0.46,
+      "w": 0.34,
+      "action": "pop"
+    },
+    {
+      "src": "cut-5-stones.webp",
+      "x": 0.34,
+      "y": 0.76,
+      "w": 0.11,
+      "action": "pop"
+    },
+    {
+      "src": "cut-5-staff-sling.webp",
+      "x": 0.68,
+      "y": 0.77,
+      "w": 0.22,
+      "action": "pop"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-david.webp",
+      "x": 0.28,
+      "y": 0.73,
+      "w": 0.15,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-goliath.webp",
+      "x": 0.7,
+      "y": 0.5,
+      "w": 0.32,
+      "action": "startle"
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "src": "cut-7-david.webp",
+      "x": 0.19,
+      "y": 0.63,
+      "w": 0.31,
+      "action": "leap"
+    },
+    {
+      "src": "cut-7-goliath.webp",
+      "x": 0.7,
+      "y": 0.58,
+      "w": 0.48,
+      "action": "startle"
+    },
+    {
+      "src": "cut-7-soldiers.webp",
+      "x": 0.17,
+      "y": 0.2,
+      "w": 0.34,
+      "action": "wave"
+    },
+    {
+      "src": "cut-7-helmet.webp",
+      "x": 0.92,
+      "y": 0.72,
+      "w": 0.08,
+      "action": "pop"
+    },
+    {
+      "src": "cut-7-stone.webp",
+      "x": 0.28,
+      "y": 0.34,
+      "w": 0.04,
+      "action": "pop"
+    }
+  ]
+}

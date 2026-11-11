@@ -146,6 +146,35 @@ def main():
                 f"../assets/images/story-{num}/{fn}" for fn in el_files
             ]
             report[-1] += f" | scenesEl {len(el_files)}"
+        # Cutouts (interactive overlays): an optional cutouts.json in the
+        # same folder maps a background/scene filename to a list of
+        # cutouts [{src, x, y, w, action}]. Emitted as "cutouts" parallel
+        # to "scenes" and "cutoutsEl" parallel to "scenesEl" (when the
+        # story has scenesEl). Positions are fractions of the stage
+        # (responsive, Story 1 model). Only stories with cutouts get
+        # these fields.
+        cut_map = scene_dir / "cutouts.json"
+        if cut_map.exists():
+            cut_defs = json.loads(cut_map.read_text(encoding="utf-8"))
+            def cutouts_for(file_list):
+                out = []
+                for fp in file_list:
+                    fn = fp.rsplit("/", 1)[-1]
+                    items = cut_defs.get(fn, [])
+                    out.append([
+                        {
+                            "src": f"../assets/images/story-{num}/{c['src']}",
+                            "x": c["x"], "y": c["y"], "w": c["w"],
+                            "action": c["action"],
+                        } for c in items
+                    ])
+                return out
+            if scenes:
+                entry["cutouts"] = cutouts_for(scenes)
+                report[-1] += f" | cutouts {sum(len(c) for c in entry['cutouts'])}"
+            if "scenesEl" in entry:
+                entry["cutoutsEl"] = cutouts_for(entry["scenesEl"])
+                report[-1] += f" | cutoutsEl {sum(len(c) for c in entry['cutoutsEl'])}"
         data[num] = entry
     assert sorted(data) == list(range(2, 40)), f"missing stories: {sorted(data)}"
     header = (

@@ -59,11 +59,322 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-2/scene-1.webp",
-      "../assets/images/story-2/scene-2.webp",
-      "../assets/images/story-2/scene-3.webp",
-      "../assets/images/story-2/scene-4.webp",
-      "../assets/images/story-2/scene-5.webp"
+      "../assets/images/story-2/bg-1.webp",
+      "../assets/images/story-2/bg-2.webp",
+      "../assets/images/story-2/bg-3.webp",
+      "../assets/images/story-2/bg-4.webp",
+      "../assets/images/story-2/bg-5.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-2/bg-1.webp",
+      "../assets/images/story-2/bg-2.webp",
+      "../assets/images/story-2/bg-3.webp",
+      "../assets/images/story-2/bg-4.webp",
+      "../assets/images/story-2/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-2/cut-1-eve.webp",
+          "x": 0.31,
+          "y": 0.52,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-adam.webp",
+          "x": 0.41,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-lion.webp",
+          "x": 0.73,
+          "y": 0.68,
+          "w": 0.17,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-bird.webp",
+          "x": 0.19,
+          "y": 0.17,
+          "w": 0.06,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-fish.webp",
+          "x": 0.46,
+          "y": 0.86,
+          "w": 0.05,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-2-adam.webp",
+          "x": 0.19,
+          "y": 0.52,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-lion.webp",
+          "x": 0.44,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-deer.webp",
+          "x": 0.61,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-eve.webp",
+          "x": 0.83,
+          "y": 0.53,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-bird.webp",
+          "x": 0.285,
+          "y": 0.165,
+          "w": 0.12,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-3-eve.webp",
+          "x": 0.36,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-adam.webp",
+          "x": 0.75,
+          "y": 0.6,
+          "w": 0.19,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-serpent.webp",
+          "x": 0.77,
+          "y": 0.3,
+          "w": 0.36,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-apple.webp",
+          "x": 0.5,
+          "y": 0.16,
+          "w": 0.09,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-4-eve.webp",
+          "x": 0.19,
+          "y": 0.57,
+          "w": 0.22,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-4-adam.webp",
+          "x": 0.75,
+          "y": 0.61,
+          "w": 0.26,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-4-apple.webp",
+          "x": 0.31,
+          "y": 0.88,
+          "w": 0.055,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-5-angel.webp",
+          "x": 0.38,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-2/cut-5-eve.webp",
+          "x": 0.62,
+          "y": 0.75,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-5-adam.webp",
+          "x": 0.73,
+          "y": 0.72,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-2/cut-1-eve.webp",
+          "x": 0.31,
+          "y": 0.52,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-adam.webp",
+          "x": 0.41,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-lion.webp",
+          "x": 0.73,
+          "y": 0.68,
+          "w": 0.17,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-bird.webp",
+          "x": 0.19,
+          "y": 0.17,
+          "w": 0.06,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-2/cut-1-fish.webp",
+          "x": 0.46,
+          "y": 0.86,
+          "w": 0.05,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-2-adam.webp",
+          "x": 0.19,
+          "y": 0.52,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-lion.webp",
+          "x": 0.44,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-deer.webp",
+          "x": 0.61,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-eve.webp",
+          "x": 0.83,
+          "y": 0.53,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-2-bird.webp",
+          "x": 0.285,
+          "y": 0.165,
+          "w": 0.12,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-3-eve.webp",
+          "x": 0.36,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-adam.webp",
+          "x": 0.75,
+          "y": 0.6,
+          "w": 0.19,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-serpent.webp",
+          "x": 0.77,
+          "y": 0.3,
+          "w": 0.36,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-3-apple.webp",
+          "x": 0.5,
+          "y": 0.16,
+          "w": 0.09,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-4-eve.webp",
+          "x": 0.19,
+          "y": 0.57,
+          "w": 0.22,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-4-adam.webp",
+          "x": 0.75,
+          "y": 0.61,
+          "w": 0.26,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-2/cut-4-apple.webp",
+          "x": 0.31,
+          "y": 0.88,
+          "w": 0.055,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-2/cut-5-angel.webp",
+          "x": 0.38,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-2/cut-5-eve.webp",
+          "x": 0.62,
+          "y": 0.75,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-2/cut-5-adam.webp",
+          "x": 0.73,
+          "y": 0.72,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "3": {
@@ -120,19 +431,365 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-3/scene-1.webp",
-      "../assets/images/story-3/scene-2.webp",
-      "../assets/images/story-3/scene-3.webp",
-      "../assets/images/story-3/scene-4.webp",
-      "../assets/images/story-3/scene-5.webp",
-      "../assets/images/story-3/scene-6.webp"
+      "../assets/images/story-3/bg-1.webp",
+      "../assets/images/story-3/bg-2.webp",
+      "../assets/images/story-3/bg-3.webp",
+      "../assets/images/story-3/bg-4.webp",
+      "../assets/images/story-3/bg-5.webp",
+      "../assets/images/story-3/bg-6.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-3/scene-1.webp",
-      "../assets/images/story-3/scene-2.webp",
-      "../assets/images/story-3/scene-3.webp",
-      "../assets/images/story-3/scene-4.webp",
-      "../assets/images/story-3/scene-6.webp"
+      "../assets/images/story-3/bg-1.webp",
+      "../assets/images/story-3/bg-2.webp",
+      "../assets/images/story-3/bg-3.webp",
+      "../assets/images/story-3/bg-4.webp",
+      "../assets/images/story-3/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-3/cut-1-noah.webp",
+          "x": 0.79,
+          "y": 0.47,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-3/cut-2-noah.webp",
+          "x": 0.28,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son1.webp",
+          "x": 0.55,
+          "y": 0.42,
+          "w": 0.115,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son2.webp",
+          "x": 0.7,
+          "y": 0.42,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son3.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-3/cut-3-noah.webp",
+          "x": 0.71,
+          "y": 0.45,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-wife.webp",
+          "x": 0.79,
+          "y": 0.45,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-lions.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-elephants.webp",
+          "x": 0.55,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-sheep.webp",
+          "x": 0.33,
+          "y": 0.72,
+          "w": 0.14,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-birds.webp",
+          "x": 0.3,
+          "y": 0.13,
+          "w": 0.3,
+          "action": "fly"
+        }
+      ],
+      [],
+      [
+        {
+          "src": "../assets/images/story-3/cut-5-noah.webp",
+          "x": 0.58,
+          "y": 0.68,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-wife.webp",
+          "x": 0.68,
+          "y": 0.67,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-boy.webp",
+          "x": 0.77,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-girl.webp",
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-lion.webp",
+          "x": 0.25,
+          "y": 0.75,
+          "w": 0.18,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-lamb.webp",
+          "x": 0.42,
+          "y": 0.78,
+          "w": 0.11,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-sheep.webp",
+          "x": 0.88,
+          "y": 0.72,
+          "w": 0.14,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-3/cut-5-birds.webp",
+          "x": 0.35,
+          "y": 0.12,
+          "w": 0.3,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-3/cut-6-noah.webp",
+          "x": 0.55,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-wife.webp",
+          "x": 0.65,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-boy.webp",
+          "x": 0.74,
+          "y": 0.68,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-girl.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-lion.webp",
+          "x": 0.22,
+          "y": 0.8,
+          "w": 0.14,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-sheep.webp",
+          "x": 0.62,
+          "y": 0.85,
+          "w": 0.16,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-elephant.webp",
+          "x": 0.88,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-dove.webp",
+          "x": 0.88,
+          "y": 0.35,
+          "w": 0.09,
+          "action": "fly"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-3/cut-1-noah.webp",
+          "x": 0.79,
+          "y": 0.47,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-3/cut-2-noah.webp",
+          "x": 0.28,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son1.webp",
+          "x": 0.55,
+          "y": 0.42,
+          "w": 0.115,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son2.webp",
+          "x": 0.7,
+          "y": 0.42,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-2-son3.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-3/cut-3-noah.webp",
+          "x": 0.71,
+          "y": 0.45,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-wife.webp",
+          "x": 0.79,
+          "y": 0.45,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-lions.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-elephants.webp",
+          "x": 0.55,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-sheep.webp",
+          "x": 0.33,
+          "y": 0.72,
+          "w": 0.14,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-3/cut-3-birds.webp",
+          "x": 0.3,
+          "y": 0.13,
+          "w": 0.3,
+          "action": "fly"
+        }
+      ],
+      [],
+      [
+        {
+          "src": "../assets/images/story-3/cut-6-noah.webp",
+          "x": 0.55,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-wife.webp",
+          "x": 0.65,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-boy.webp",
+          "x": 0.74,
+          "y": 0.68,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-girl.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-lion.webp",
+          "x": 0.22,
+          "y": 0.8,
+          "w": 0.14,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-sheep.webp",
+          "x": 0.62,
+          "y": 0.85,
+          "w": 0.16,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-elephant.webp",
+          "x": 0.88,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-3/cut-6-dove.webp",
+          "x": 0.88,
+          "y": 0.35,
+          "w": 0.09,
+          "action": "fly"
+        }
+      ]
     ]
   },
   "4": {
@@ -192,13 +849,362 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-4/scene-1.webp",
-      "../assets/images/story-4/scene-2.webp",
-      "../assets/images/story-4/scene-3.webp",
-      "../assets/images/story-4/scene-4.webp",
-      "../assets/images/story-4/scene-5.webp",
-      "../assets/images/story-4/scene-6.webp",
-      "../assets/images/story-4/scene-7.webp"
+      "../assets/images/story-4/bg-1.webp",
+      "../assets/images/story-4/bg-2.webp",
+      "../assets/images/story-4/bg-3.webp",
+      "../assets/images/story-4/bg-4.webp",
+      "../assets/images/story-4/bg-5.webp",
+      "../assets/images/story-4/bg-6.webp",
+      "../assets/images/story-4/bg-7.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-4/bg-1.webp",
+      "../assets/images/story-4/bg-2.webp",
+      "../assets/images/story-4/bg-3.webp",
+      "../assets/images/story-4/bg-4.webp",
+      "../assets/images/story-4/bg-7.webp",
+      "../assets/images/story-4/bg-5.webp",
+      "../assets/images/story-4/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-4/cut-1-abraham.webp",
+          "x": 0.14,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-sarah.webp",
+          "x": 0.28,
+          "y": 0.62,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-sheep.webp",
+          "x": 0.08,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-cows.webp",
+          "x": 0.46,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-2-abraham.webp",
+          "x": 0.22,
+          "y": 0.48,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-sarah.webp",
+          "x": 0.58,
+          "y": 0.55,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-servant.webp",
+          "x": 0.72,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-sheep.webp",
+          "x": 0.48,
+          "y": 0.45,
+          "w": 0.14,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-3-abraham.webp",
+          "x": 0.72,
+          "y": 0.45,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-4-abraham.webp",
+          "x": 0.1,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-sarah.webp",
+          "x": 0.24,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-lot.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-cow.webp",
+          "x": 0.52,
+          "y": 0.52,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-donkey.webp",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-sheep.webp",
+          "x": 0.55,
+          "y": 0.65,
+          "w": 0.12,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-5-abraham.webp",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-5-sheep.webp",
+          "x": 0.82,
+          "y": 0.75,
+          "w": 0.2,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-6-abraham.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-7-abraham.webp",
+          "x": 0.15,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-sarah.webp",
+          "x": 0.45,
+          "y": 0.62,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-altar.webp",
+          "x": 0.28,
+          "y": 0.83,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-4/cut-1-abraham.webp",
+          "x": 0.14,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-sarah.webp",
+          "x": 0.28,
+          "y": 0.62,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-sheep.webp",
+          "x": 0.08,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-1-cows.webp",
+          "x": 0.46,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-2-abraham.webp",
+          "x": 0.22,
+          "y": 0.48,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-sarah.webp",
+          "x": 0.58,
+          "y": 0.55,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-servant.webp",
+          "x": 0.72,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-2-sheep.webp",
+          "x": 0.48,
+          "y": 0.45,
+          "w": 0.14,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-3-abraham.webp",
+          "x": 0.72,
+          "y": 0.45,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-4-abraham.webp",
+          "x": 0.1,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-sarah.webp",
+          "x": 0.24,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-lot.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-cow.webp",
+          "x": 0.52,
+          "y": 0.52,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-donkey.webp",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-4/cut-4-sheep.webp",
+          "x": 0.55,
+          "y": 0.65,
+          "w": 0.12,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-7-abraham.webp",
+          "x": 0.15,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-sarah.webp",
+          "x": 0.45,
+          "y": 0.62,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-altar.webp",
+          "x": 0.28,
+          "y": 0.83,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-5-abraham.webp",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-5-sheep.webp",
+          "x": 0.82,
+          "y": 0.75,
+          "w": 0.2,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-4/cut-7-abraham.webp",
+          "x": 0.15,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-sarah.webp",
+          "x": 0.45,
+          "y": 0.62,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-4/cut-7-altar.webp",
+          "x": 0.28,
+          "y": 0.83,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "5": {
@@ -254,18 +1260,217 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-5/scene-1.webp",
-      "../assets/images/story-5/scene-2.webp",
-      "../assets/images/story-5/scene-3.webp",
-      "../assets/images/story-5/scene-4.webp",
-      "../assets/images/story-5/scene-5.webp",
-      "../assets/images/story-5/scene-6.webp"
+      "../assets/images/story-5/bg-1.webp",
+      "../assets/images/story-5/bg-2.webp",
+      "../assets/images/story-5/bg-3.webp",
+      "../assets/images/story-5/bg-4.webp",
+      "../assets/images/story-5/bg-5.webp",
+      "../assets/images/story-5/bg-6.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-5/scene-1.webp",
-      "../assets/images/story-5/scene-4.webp",
-      "../assets/images/story-5/scene-5.webp",
-      "../assets/images/story-5/scene-6.webp"
+      "../assets/images/story-5/bg-1.webp",
+      "../assets/images/story-5/bg-4.webp",
+      "../assets/images/story-5/bg-5.webp",
+      "../assets/images/story-5/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-5/cut-1-abraham.webp",
+          "x": 0.1,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-1-sarah.webp",
+          "x": 0.22,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-2-sarah.webp",
+          "x": 0.42,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-2-abraham.webp",
+          "x": 0.66,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-3-sarah.webp",
+          "x": 0.54,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-3-abraham.webp",
+          "x": 0.81,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-3-sheep.webp",
+          "x": 0.93,
+          "y": 0.55,
+          "w": 0.12,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-4-abraham.webp",
+          "x": 0.1,
+          "y": 0.68,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-4-donkey.webp",
+          "x": 0.33,
+          "y": 0.66,
+          "w": 0.14,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-5/cut-4-isaac.webp",
+          "x": 0.52,
+          "y": 0.65,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-5-abraham.webp",
+          "x": 0.28,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-5-isaac.webp",
+          "x": 0.68,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-6-abraham.webp",
+          "x": 0.18,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-6-isaac.webp",
+          "x": 0.5,
+          "y": 0.68,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-6-ram.webp",
+          "x": 0.85,
+          "y": 0.65,
+          "w": 0.18,
+          "action": "trumpet"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-5/cut-1-abraham.webp",
+          "x": 0.1,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-1-sarah.webp",
+          "x": 0.22,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-4-abraham.webp",
+          "x": 0.1,
+          "y": 0.68,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-4-donkey.webp",
+          "x": 0.33,
+          "y": 0.66,
+          "w": 0.14,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-5/cut-4-isaac.webp",
+          "x": 0.52,
+          "y": 0.65,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-5-abraham.webp",
+          "x": 0.28,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-5-isaac.webp",
+          "x": 0.68,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-5/cut-6-abraham.webp",
+          "x": 0.18,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-6-isaac.webp",
+          "x": 0.5,
+          "y": 0.68,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-5/cut-6-ram.webp",
+          "x": 0.85,
+          "y": 0.65,
+          "w": 0.18,
+          "action": "trumpet"
+        }
+      ]
     ]
   },
   "6": {
@@ -320,17 +1525,277 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-6/scene-1.webp",
-      "../assets/images/story-6/scene-2.webp",
-      "../assets/images/story-6/scene-3.webp",
-      "../assets/images/story-6/scene-4.webp",
-      "../assets/images/story-6/scene-5.webp"
+      "../assets/images/story-6/bg-1.webp",
+      "../assets/images/story-6/bg-2.webp",
+      "../assets/images/story-6/bg-3.webp",
+      "../assets/images/story-6/bg-4.webp",
+      "../assets/images/story-6/bg-5.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-6/scene-1.webp",
-      "../assets/images/story-6/scene-3.webp",
-      "../assets/images/story-6/scene-4.webp",
-      "../assets/images/story-6/scene-5.webp"
+      "../assets/images/story-6/bg-1.webp",
+      "../assets/images/story-6/bg-3.webp",
+      "../assets/images/story-6/bg-4.webp",
+      "../assets/images/story-6/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-6/cut-1-jacob.webp",
+          "x": 0.13,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-6/cut-1-joseph.webp",
+          "x": 0.36,
+          "y": 0.58,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-6/cut-1-coat.webp",
+          "x": 0.28,
+          "y": 0.72,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-2-joseph.webp",
+          "x": 0.42,
+          "y": 0.5,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-6/cut-2-sheep1.webp",
+          "x": 0.1,
+          "y": 0.62,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-6/cut-2-sheep2.webp",
+          "x": 0.66,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-6/cut-2-brothers.webp",
+          "x": 0.55,
+          "y": 0.28,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-3-joseph.webp",
+          "x": 0.3,
+          "y": 0.78,
+          "w": 0.36,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-sun.webp",
+          "x": 0.55,
+          "y": 0.18,
+          "w": 0.11,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-moon.webp",
+          "x": 0.82,
+          "y": 0.2,
+          "w": 0.09,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-stars.webp",
+          "x": 0.6,
+          "y": 0.4,
+          "w": 0.22,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-brothers.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-4-brothers.webp",
+          "x": 0.28,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-joseph.webp",
+          "x": 0.55,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-coat.webp",
+          "x": 0.46,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-well.webp",
+          "x": 0.82,
+          "y": 0.68,
+          "w": 0.2,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-camels.webp",
+          "x": 0.5,
+          "y": 0.18,
+          "w": 0.3,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-5-jacob.webp",
+          "x": 0.12,
+          "y": 0.68,
+          "w": 0.17,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-6/cut-5-joseph.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-6/cut-1-jacob.webp",
+          "x": 0.13,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-6/cut-1-joseph.webp",
+          "x": 0.36,
+          "y": 0.58,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-6/cut-1-coat.webp",
+          "x": 0.28,
+          "y": 0.72,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-3-joseph.webp",
+          "x": 0.3,
+          "y": 0.78,
+          "w": 0.36,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-sun.webp",
+          "x": 0.55,
+          "y": 0.18,
+          "w": 0.11,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-moon.webp",
+          "x": 0.82,
+          "y": 0.2,
+          "w": 0.09,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-stars.webp",
+          "x": 0.6,
+          "y": 0.4,
+          "w": 0.22,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-3-brothers.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-4-brothers.webp",
+          "x": 0.28,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-joseph.webp",
+          "x": 0.55,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-coat.webp",
+          "x": 0.46,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-well.webp",
+          "x": 0.82,
+          "y": 0.68,
+          "w": 0.2,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-6/cut-4-camels.webp",
+          "x": 0.5,
+          "y": 0.18,
+          "w": 0.3,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-6/cut-5-jacob.webp",
+          "x": 0.12,
+          "y": 0.68,
+          "w": 0.17,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-6/cut-5-joseph.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "7": {
@@ -385,17 +1850,193 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-7/scene-1.webp",
-      "../assets/images/story-7/scene-2.webp",
-      "../assets/images/story-7/scene-4.webp",
-      "../assets/images/story-7/scene-5.webp"
+      "../assets/images/story-7/bg-1.webp",
+      "../assets/images/story-7/bg-2.webp",
+      "../assets/images/story-7/bg-4.webp",
+      "../assets/images/story-7/bg-5.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-7/scene-1.webp",
-      "../assets/images/story-7/scene-2.webp",
-      "../assets/images/story-7/scene-3.webp",
-      "../assets/images/story-7/scene-4.webp",
-      "../assets/images/story-7/scene-5.webp"
+      "../assets/images/story-7/bg-1.webp",
+      "../assets/images/story-7/bg-2.webp",
+      "../assets/images/story-7/bg-3.webp",
+      "../assets/images/story-7/bg-4.webp",
+      "../assets/images/story-7/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-7/cut-1-joseph.webp",
+          "x": 0.15,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-1-potiphar.webp",
+          "x": 0.47,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-1-wife.webp",
+          "x": 0.62,
+          "y": 0.58,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-2-joseph.webp",
+          "x": 0.22,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-2-cupbearer.webp",
+          "x": 0.72,
+          "y": 0.58,
+          "w": 0.26,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-4-joseph.webp",
+          "x": 0.3,
+          "y": 0.68,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-4-pharaoh.webp",
+          "x": 0.72,
+          "y": 0.62,
+          "w": 0.22,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-7/cut-4-dream.webp",
+          "x": 0.62,
+          "y": 0.24,
+          "w": 0.3,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-5-brothers.webp",
+          "x": 0.35,
+          "y": 0.68,
+          "w": 0.45,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-7/cut-5-joseph.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-7/cut-1-joseph.webp",
+          "x": 0.15,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-1-potiphar.webp",
+          "x": 0.47,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-1-wife.webp",
+          "x": 0.62,
+          "y": 0.58,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-2-joseph.webp",
+          "x": 0.22,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-2-cupbearer.webp",
+          "x": 0.72,
+          "y": 0.58,
+          "w": 0.26,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-3-joseph.webp",
+          "x": 0.17,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-7/cut-3-cupbearer.webp",
+          "x": 0.62,
+          "y": 0.55,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-4-joseph.webp",
+          "x": 0.3,
+          "y": 0.68,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-7/cut-4-pharaoh.webp",
+          "x": 0.72,
+          "y": 0.62,
+          "w": 0.22,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-7/cut-4-dream.webp",
+          "x": 0.62,
+          "y": 0.24,
+          "w": 0.3,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-7/cut-5-brothers.webp",
+          "x": 0.35,
+          "y": 0.68,
+          "w": 0.45,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-7/cut-5-joseph.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "8": {
@@ -453,12 +2094,300 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-8/scene-1.webp",
-      "../assets/images/story-8/scene-2.webp",
-      "../assets/images/story-8/scene-3.webp",
-      "../assets/images/story-8/scene-4.webp",
-      "../assets/images/story-8/scene-5.webp",
-      "../assets/images/story-8/scene-6.webp"
+      "../assets/images/story-8/bg-1.webp",
+      "../assets/images/story-8/bg-2.webp",
+      "../assets/images/story-8/bg-3.webp",
+      "../assets/images/story-8/bg-4.webp",
+      "../assets/images/story-8/bg-5.webp",
+      "../assets/images/story-8/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-8/bg-1.webp",
+      "../assets/images/story-8/bg-2.webp",
+      "../assets/images/story-8/bg-3.webp",
+      "../assets/images/story-8/bg-4.webp",
+      "../assets/images/story-8/bg-5.webp",
+      "../assets/images/story-8/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-8/cut-1-workers.webp",
+          "x": 0.18,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-1-pharaoh.webp",
+          "x": 0.86,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-2-workers.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.32,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-2-children.webp",
+          "x": 0.22,
+          "y": 0.82,
+          "w": 0.2,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-2-pharaoh.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.32,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-3-jochebed.webp",
+          "x": 0.17,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-miriam.webp",
+          "x": 0.31,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-basket.webp",
+          "x": 0.48,
+          "y": 0.78,
+          "w": 0.13,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-daughter.webp",
+          "x": 0.78,
+          "y": 0.62,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-4-moses.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-8/cut-4-sheep.webp",
+          "x": 0.68,
+          "y": 0.72,
+          "w": 0.3,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-5-moses.webp",
+          "x": 0.22,
+          "y": 0.58,
+          "w": 0.21,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-5-bush.webp",
+          "x": 0.8,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-8/cut-5-sheep.webp",
+          "x": 0.32,
+          "y": 0.3,
+          "w": 0.14,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-6-moses.webp",
+          "x": 0.55,
+          "y": 0.62,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-pharaoh.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-sheep1.webp",
+          "x": 0.22,
+          "y": 0.88,
+          "w": 0.24,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-sheep2.webp",
+          "x": 0.88,
+          "y": 0.88,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-8/cut-1-workers.webp",
+          "x": 0.18,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-1-pharaoh.webp",
+          "x": 0.86,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-2-workers.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.32,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-2-children.webp",
+          "x": 0.22,
+          "y": 0.82,
+          "w": 0.2,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-2-pharaoh.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.32,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-3-jochebed.webp",
+          "x": 0.17,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-miriam.webp",
+          "x": 0.31,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-basket.webp",
+          "x": 0.48,
+          "y": 0.78,
+          "w": 0.13,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-8/cut-3-daughter.webp",
+          "x": 0.78,
+          "y": 0.62,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-4-moses.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-8/cut-4-sheep.webp",
+          "x": 0.68,
+          "y": 0.72,
+          "w": 0.3,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-5-moses.webp",
+          "x": 0.22,
+          "y": 0.58,
+          "w": 0.21,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-8/cut-5-bush.webp",
+          "x": 0.8,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-8/cut-5-sheep.webp",
+          "x": 0.32,
+          "y": 0.3,
+          "w": 0.14,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-8/cut-6-moses.webp",
+          "x": 0.55,
+          "y": 0.62,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-pharaoh.webp",
+          "x": 0.88,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-sheep1.webp",
+          "x": 0.22,
+          "y": 0.88,
+          "w": 0.24,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-8/cut-6-sheep2.webp",
+          "x": 0.88,
+          "y": 0.88,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ]
     ]
   },
   "9": {
@@ -518,13 +2447,432 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-9/scene-1.webp",
-      "../assets/images/story-9/scene-2.webp",
-      "../assets/images/story-9/scene-3.webp",
-      "../assets/images/story-9/scene-4.webp",
-      "../assets/images/story-9/scene-5.webp",
-      "../assets/images/story-9/scene-6.webp",
-      "../assets/images/story-9/scene-7.webp"
+      "../assets/images/story-9/bg-1.webp",
+      "../assets/images/story-9/bg-2.webp",
+      "../assets/images/story-9/bg-3.webp",
+      "../assets/images/story-9/bg-4.webp",
+      "../assets/images/story-9/bg-5.webp",
+      "../assets/images/story-9/bg-6.webp",
+      "../assets/images/story-9/bg-7.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-9/bg-1.webp",
+      "../assets/images/story-9/bg-2.webp",
+      "../assets/images/story-9/bg-3.webp",
+      "../assets/images/story-9/bg-4.webp",
+      "../assets/images/story-9/bg-5.webp",
+      "../assets/images/story-9/bg-6.webp",
+      "../assets/images/story-9/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-9/cut-1-moses.webp",
+          "x": 0.19,
+          "y": 0.53,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-1-aaron.webp",
+          "x": 0.44,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-1-pharaoh.webp",
+          "x": 0.78,
+          "y": 0.58,
+          "w": 0.3,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-2-man.webp",
+          "x": 0.19,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-2-woman.webp",
+          "x": 0.31,
+          "y": 0.65,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-2-fish.webp",
+          "x": 0.58,
+          "y": 0.62,
+          "w": 0.07,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-3-aaron.webp",
+          "x": 0.14,
+          "y": 0.56,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-moses.webp",
+          "x": 0.35,
+          "y": 0.48,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-wiseman.webp",
+          "x": 0.62,
+          "y": 0.32,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-wiseman2.webp",
+          "x": 0.9,
+          "y": 0.4,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-pharaoh.webp",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-snake.webp",
+          "x": 0.48,
+          "y": 0.85,
+          "w": 0.28,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-4-woman.webp",
+          "x": 0.26,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog.webp",
+          "x": 0.08,
+          "y": 0.6,
+          "w": 0.07,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog2.webp",
+          "x": 0.46,
+          "y": 0.56,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog.webp",
+          "x": 0.64,
+          "y": 0.8,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-5-cow.webp",
+          "x": 0.24,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-9/cut-5-locusts.webp",
+          "x": 0.55,
+          "y": 0.35,
+          "w": 0.24,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-6-father.webp",
+          "x": 0.58,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-mother.webp",
+          "x": 0.72,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-boy.webp",
+          "x": 0.63,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-girl.webp",
+          "x": 0.75,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-goat.webp",
+          "x": 0.89,
+          "y": 0.67,
+          "w": 0.15,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-7-moses.webp",
+          "x": 0.13,
+          "y": 0.62,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-woman.webp",
+          "x": 0.2,
+          "y": 0.68,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-child.webp",
+          "x": 0.3,
+          "y": 0.8,
+          "w": 0.07,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-donkey.webp",
+          "x": 0.42,
+          "y": 0.78,
+          "w": 0.1,
+          "action": "wake"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-9/cut-1-moses.webp",
+          "x": 0.19,
+          "y": 0.53,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-1-aaron.webp",
+          "x": 0.44,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-1-pharaoh.webp",
+          "x": 0.78,
+          "y": 0.58,
+          "w": 0.3,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-2-man.webp",
+          "x": 0.19,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-2-woman.webp",
+          "x": 0.31,
+          "y": 0.65,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-2-fish.webp",
+          "x": 0.58,
+          "y": 0.62,
+          "w": 0.07,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-3-aaron.webp",
+          "x": 0.14,
+          "y": 0.56,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-moses.webp",
+          "x": 0.35,
+          "y": 0.48,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-wiseman.webp",
+          "x": 0.62,
+          "y": 0.32,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-wiseman2.webp",
+          "x": 0.9,
+          "y": 0.4,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-pharaoh.webp",
+          "x": 0.75,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-9/cut-3-snake.webp",
+          "x": 0.48,
+          "y": 0.85,
+          "w": 0.28,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-4-woman.webp",
+          "x": 0.26,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog.webp",
+          "x": 0.08,
+          "y": 0.6,
+          "w": 0.07,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog2.webp",
+          "x": 0.46,
+          "y": 0.56,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-4-frog.webp",
+          "x": 0.64,
+          "y": 0.8,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-5-cow.webp",
+          "x": 0.24,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-9/cut-5-locusts.webp",
+          "x": 0.55,
+          "y": 0.35,
+          "w": 0.24,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-6-father.webp",
+          "x": 0.58,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-mother.webp",
+          "x": 0.72,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-boy.webp",
+          "x": 0.63,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-girl.webp",
+          "x": 0.75,
+          "y": 0.7,
+          "w": 0.12,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-6-goat.webp",
+          "x": 0.89,
+          "y": 0.67,
+          "w": 0.15,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-9/cut-7-moses.webp",
+          "x": 0.13,
+          "y": 0.62,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-woman.webp",
+          "x": 0.2,
+          "y": 0.68,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-child.webp",
+          "x": 0.3,
+          "y": 0.8,
+          "w": 0.07,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-9/cut-7-donkey.webp",
+          "x": 0.42,
+          "y": 0.78,
+          "w": 0.1,
+          "action": "wake"
+        }
+      ]
     ]
   },
   "10": {
@@ -582,20 +2930,293 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-10/scene-1.webp",
-      "../assets/images/story-10/scene-2.webp",
-      "../assets/images/story-10/scene-3.webp",
-      "../assets/images/story-10/scene-4.webp",
-      "../assets/images/story-10/scene-5.webp",
-      "../assets/images/story-10/scene-6.webp",
-      "../assets/images/story-10/scene-7.webp"
+      "../assets/images/story-10/bg-1.webp",
+      "../assets/images/story-10/bg-2.webp",
+      "../assets/images/story-10/bg-3.webp",
+      "../assets/images/story-10/bg-4.webp",
+      "../assets/images/story-10/bg-5.webp",
+      "../assets/images/story-10/bg-6.webp",
+      "../assets/images/story-10/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-10/scene-1.webp",
-      "../assets/images/story-10/scene-2.webp",
-      "../assets/images/story-10/scene-3.webp",
-      "../assets/images/story-10/scene-4.webp",
-      "../assets/images/story-10/scene-5.webp"
+      "../assets/images/story-10/bg-1.webp",
+      "../assets/images/story-10/bg-2.webp",
+      "../assets/images/story-10/bg-3.webp",
+      "../assets/images/story-10/bg-4.webp",
+      "../assets/images/story-10/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-10/cut-1-moses.webp",
+          "x": 0.13,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-1-aaron.webp",
+          "x": 0.24,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-1-woman.webp",
+          "x": 0.06,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-2-moses.webp",
+          "x": 0.43,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-10/cut-2-fish.webp",
+          "x": 0.3,
+          "y": 0.35,
+          "w": 0.06,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-2-family.webp",
+          "x": 0.5,
+          "y": 0.7,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-3-moses.webp",
+          "x": 0.79,
+          "y": 0.62,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-3-boy.webp",
+          "x": 0.87,
+          "y": 0.66,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-3-girl.webp",
+          "x": 0.7,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-4-miriam.webp",
+          "x": 0.24,
+          "y": 0.58,
+          "w": 0.15,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-10/cut-4-girl1.webp",
+          "x": 0.12,
+          "y": 0.58,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-4-girl2.webp",
+          "x": 0.38,
+          "y": 0.58,
+          "w": 0.09,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-5-moses.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-5-mother.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-5-boy.webp",
+          "x": 0.33,
+          "y": 0.62,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-6-moses.webp",
+          "x": 0.68,
+          "y": 0.45,
+          "w": 0.17,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-10/cut-6-donkey.webp",
+          "x": 0.9,
+          "y": 0.58,
+          "w": 0.1,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-10/cut-6-sheep.webp",
+          "x": 0.9,
+          "y": 0.7,
+          "w": 0.09,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-10/cut-6-child.webp",
+          "x": 0.8,
+          "y": 0.62,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-7-moses.webp",
+          "x": 0.19,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-10/cut-1-moses.webp",
+          "x": 0.13,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-1-aaron.webp",
+          "x": 0.24,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-1-woman.webp",
+          "x": 0.06,
+          "y": 0.55,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-2-moses.webp",
+          "x": 0.43,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-10/cut-2-fish.webp",
+          "x": 0.3,
+          "y": 0.35,
+          "w": 0.06,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-2-family.webp",
+          "x": 0.5,
+          "y": 0.7,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-3-moses.webp",
+          "x": 0.79,
+          "y": 0.62,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-3-boy.webp",
+          "x": 0.87,
+          "y": 0.66,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-3-girl.webp",
+          "x": 0.7,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-4-miriam.webp",
+          "x": 0.24,
+          "y": 0.58,
+          "w": 0.15,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-10/cut-4-girl1.webp",
+          "x": 0.12,
+          "y": 0.58,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-10/cut-4-girl2.webp",
+          "x": 0.38,
+          "y": 0.58,
+          "w": 0.09,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-10/cut-5-moses.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-5-mother.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-10/cut-5-boy.webp",
+          "x": 0.33,
+          "y": 0.62,
+          "w": 0.08,
+          "action": "leap"
+        }
+      ]
     ]
   },
   "11": {
@@ -653,12 +3274,314 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-11/scene-1.webp",
-      "../assets/images/story-11/scene-2.webp",
-      "../assets/images/story-11/scene-3.webp",
-      "../assets/images/story-11/scene-4.webp",
-      "../assets/images/story-11/scene-5.webp",
-      "../assets/images/story-11/scene-6.webp"
+      "../assets/images/story-11/bg-1.webp",
+      "../assets/images/story-11/bg-2.webp",
+      "../assets/images/story-11/bg-3.webp",
+      "../assets/images/story-11/bg-4.webp",
+      "../assets/images/story-11/bg-5.webp",
+      "../assets/images/story-11/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-11/bg-1.webp",
+      "../assets/images/story-11/bg-2.webp",
+      "../assets/images/story-11/bg-3.webp",
+      "../assets/images/story-11/bg-4.webp",
+      "../assets/images/story-11/bg-5.webp",
+      "../assets/images/story-11/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-11/cut-1-moses.webp",
+          "x": 0.13,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-joshua.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-caleb.webp",
+          "x": 0.36,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-spy.webp",
+          "x": 0.48,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-2-joshua.webp",
+          "x": 0.38,
+          "y": 0.48,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-2-donkey.webp",
+          "x": 0.47,
+          "y": 0.58,
+          "w": 0.12,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-11/cut-2-family.webp",
+          "x": 0.58,
+          "y": 0.58,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-3-spy1.webp",
+          "x": 0.68,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-11/cut-3-spy2.webp",
+          "x": 0.76,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-11/cut-3-rahab.webp",
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-4-priest.webp",
+          "x": 0.1,
+          "y": 0.78,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-4-ark.webp",
+          "x": 0.21,
+          "y": 0.75,
+          "w": 0.28,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-4-priest.webp",
+          "x": 0.32,
+          "y": 0.8,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-5-joshua.webp",
+          "x": 0.28,
+          "y": 0.72,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-5-trumpeter.webp",
+          "x": 0.4,
+          "y": 0.72,
+          "w": 0.12,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-5-ark.webp",
+          "x": 0.68,
+          "y": 0.74,
+          "w": 0.2,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-6-joshua.webp",
+          "x": 0.18,
+          "y": 0.65,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-6-trumpeter.webp",
+          "x": 0.42,
+          "y": 0.72,
+          "w": 0.12,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-6-crowd.webp",
+          "x": 0.88,
+          "y": 0.78,
+          "w": 0.18,
+          "action": "leap"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-11/cut-1-moses.webp",
+          "x": 0.13,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-joshua.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-caleb.webp",
+          "x": 0.36,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-1-spy.webp",
+          "x": 0.48,
+          "y": 0.55,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-2-joshua.webp",
+          "x": 0.38,
+          "y": 0.48,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-2-donkey.webp",
+          "x": 0.47,
+          "y": 0.58,
+          "w": 0.12,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-11/cut-2-family.webp",
+          "x": 0.58,
+          "y": 0.58,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-3-spy1.webp",
+          "x": 0.68,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-11/cut-3-spy2.webp",
+          "x": 0.76,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-11/cut-3-rahab.webp",
+          "x": 0.84,
+          "y": 0.72,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-4-priest.webp",
+          "x": 0.1,
+          "y": 0.78,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-4-ark.webp",
+          "x": 0.21,
+          "y": 0.75,
+          "w": 0.28,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-4-priest.webp",
+          "x": 0.32,
+          "y": 0.8,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-5-joshua.webp",
+          "x": 0.28,
+          "y": 0.72,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-5-trumpeter.webp",
+          "x": 0.4,
+          "y": 0.72,
+          "w": 0.12,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-5-ark.webp",
+          "x": 0.68,
+          "y": 0.74,
+          "w": 0.2,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-11/cut-6-joshua.webp",
+          "x": 0.18,
+          "y": 0.65,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-11/cut-6-trumpeter.webp",
+          "x": 0.42,
+          "y": 0.72,
+          "w": 0.12,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-11/cut-6-crowd.webp",
+          "x": 0.88,
+          "y": 0.78,
+          "w": 0.18,
+          "action": "leap"
+        }
+      ]
     ]
   },
   "12": {
@@ -714,11 +3637,238 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-12/scene-1.webp",
-      "../assets/images/story-12/scene-2.webp",
-      "../assets/images/story-12/scene-3.webp",
-      "../assets/images/story-12/scene-4.webp",
-      "../assets/images/story-12/scene-5.webp"
+      "../assets/images/story-12/bg-1.webp",
+      "../assets/images/story-12/bg-2.webp",
+      "../assets/images/story-12/bg-3.webp",
+      "../assets/images/story-12/bg-4.webp",
+      "../assets/images/story-12/bg-5.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-12/bg-1.webp",
+      "../assets/images/story-12/bg-2.webp",
+      "../assets/images/story-12/bg-3.webp",
+      "../assets/images/story-12/bg-4.webp",
+      "../assets/images/story-12/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-12/cut-1-angel.webp",
+          "x": 0.25,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-1-mother.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-12/cut-1-cradle.webp",
+          "x": 0.56,
+          "y": 0.8,
+          "w": 0.3,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-2-samson.webp",
+          "x": 0.42,
+          "y": 0.48,
+          "w": 0.38,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-2-lion.webp",
+          "x": 0.63,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-12/cut-2-honey.webp",
+          "x": 0.88,
+          "y": 0.78,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-3-samson.webp",
+          "x": 0.44,
+          "y": 0.42,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-12/cut-3-delilah.webp",
+          "x": 0.62,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-12/cut-3-soldier.webp",
+          "x": 0.1,
+          "y": 0.43,
+          "w": 0.11,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-4-delilah.webp",
+          "x": 0.2,
+          "y": 0.55,
+          "w": 0.24,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-12/cut-4-samson.webp",
+          "x": 0.67,
+          "y": 0.42,
+          "w": 0.55,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-5-samson.webp",
+          "x": 0.46,
+          "y": 0.62,
+          "w": 0.32,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-5-soldiers.webp",
+          "x": 0.85,
+          "y": 0.37,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-12/cut-5-crowd.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-12/cut-1-angel.webp",
+          "x": 0.25,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-1-mother.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-12/cut-1-cradle.webp",
+          "x": 0.56,
+          "y": 0.8,
+          "w": 0.3,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-2-samson.webp",
+          "x": 0.42,
+          "y": 0.48,
+          "w": 0.38,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-2-lion.webp",
+          "x": 0.63,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-12/cut-2-honey.webp",
+          "x": 0.88,
+          "y": 0.78,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-3-samson.webp",
+          "x": 0.44,
+          "y": 0.42,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-12/cut-3-delilah.webp",
+          "x": 0.62,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-12/cut-3-soldier.webp",
+          "x": 0.1,
+          "y": 0.43,
+          "w": 0.11,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-4-delilah.webp",
+          "x": 0.2,
+          "y": 0.55,
+          "w": 0.24,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-12/cut-4-samson.webp",
+          "x": 0.67,
+          "y": 0.42,
+          "w": 0.55,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-12/cut-5-samson.webp",
+          "x": 0.46,
+          "y": 0.62,
+          "w": 0.32,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-12/cut-5-soldiers.webp",
+          "x": 0.85,
+          "y": 0.37,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-12/cut-5-crowd.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "13": {
@@ -774,11 +3924,238 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-13/scene-1.webp",
-      "../assets/images/story-13/scene-2.webp",
-      "../assets/images/story-13/scene-3.webp",
-      "../assets/images/story-13/scene-4.webp",
-      "../assets/images/story-13/scene-5.webp"
+      "../assets/images/story-13/bg-1.webp",
+      "../assets/images/story-13/bg-2.webp",
+      "../assets/images/story-13/bg-3.webp",
+      "../assets/images/story-13/bg-4.webp",
+      "../assets/images/story-13/bg-5.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-13/bg-1.webp",
+      "../assets/images/story-13/bg-2.webp",
+      "../assets/images/story-13/bg-3.webp",
+      "../assets/images/story-13/bg-3.webp",
+      "../assets/images/story-13/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-13/cut-1-ruth.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-1-naomi.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-2-ruth.webp",
+          "x": 0.37,
+          "y": 0.55,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-2-naomi.webp",
+          "x": 0.62,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-3-ruth.webp",
+          "x": 0.35,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-boaz.webp",
+          "x": 0.68,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-worker-left.webp",
+          "x": 0.17,
+          "y": 0.36,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-workers-right.webp",
+          "x": 0.88,
+          "y": 0.37,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-4-ruth.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-4-naomi.webp",
+          "x": 0.71,
+          "y": 0.53,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-5-ruth.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-5-boaz.webp",
+          "x": 0.48,
+          "y": 0.52,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-5-naomi-baby.webp",
+          "x": 0.71,
+          "y": 0.51,
+          "w": 0.23,
+          "action": "wake"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-13/cut-1-ruth.webp",
+          "x": 0.35,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-1-naomi.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-2-ruth.webp",
+          "x": 0.37,
+          "y": 0.55,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-2-naomi.webp",
+          "x": 0.62,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-3-ruth.webp",
+          "x": 0.35,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-boaz.webp",
+          "x": 0.68,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-worker-left.webp",
+          "x": 0.17,
+          "y": 0.36,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-workers-right.webp",
+          "x": 0.88,
+          "y": 0.37,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-3-ruth.webp",
+          "x": 0.35,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-boaz.webp",
+          "x": 0.68,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-worker-left.webp",
+          "x": 0.17,
+          "y": 0.36,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-3-workers-right.webp",
+          "x": 0.88,
+          "y": 0.37,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-13/cut-5-ruth.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-5-boaz.webp",
+          "x": 0.48,
+          "y": 0.52,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-13/cut-5-naomi-baby.webp",
+          "x": 0.71,
+          "y": 0.51,
+          "w": 0.23,
+          "action": "wake"
+        }
+      ]
     ]
   },
   "14": {
@@ -837,13 +4214,292 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-14/scene-1.webp",
-      "../assets/images/story-14/scene-2.webp",
-      "../assets/images/story-14/scene-3.webp",
-      "../assets/images/story-14/scene-4.webp",
-      "../assets/images/story-14/scene-5.webp",
-      "../assets/images/story-14/scene-6.webp",
-      "../assets/images/story-14/scene-7.webp"
+      "../assets/images/story-14/bg-1.webp",
+      "../assets/images/story-14/bg-2.webp",
+      "../assets/images/story-14/bg-3.webp",
+      "../assets/images/story-14/bg-4.webp",
+      "../assets/images/story-14/bg-5.webp",
+      "../assets/images/story-14/bg-6.webp",
+      "../assets/images/story-14/bg-7.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-14/bg-1.webp",
+      "../assets/images/story-14/bg-2.webp",
+      "../assets/images/story-14/bg-3.webp",
+      "../assets/images/story-14/bg-4.webp",
+      "../assets/images/story-14/bg-5.webp",
+      "../assets/images/story-14/bg-6.webp",
+      "../assets/images/story-14/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-14/cut-1-hannah.webp",
+          "x": 0.31,
+          "y": 0.55,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-1-cradle.webp",
+          "x": 0.68,
+          "y": 0.73,
+          "w": 0.32,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-2-hannah.webp",
+          "x": 0.22,
+          "y": 0.56,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-2-samuel.webp",
+          "x": 0.46,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-2-eli.webp",
+          "x": 0.73,
+          "y": 0.38,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-3-samuel.webp",
+          "x": 0.25,
+          "y": 0.45,
+          "w": 0.28,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-14/cut-3-eli.webp",
+          "x": 0.78,
+          "y": 0.5,
+          "w": 0.38,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-14/cut-3-lamp.webp",
+          "x": 0.49,
+          "y": 0.5,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-4-samuel.webp",
+          "x": 0.29,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-14/cut-4-eli.webp",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 0.42,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-5-eli.webp",
+          "x": 0.3,
+          "y": 0.45,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-5-samuel.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-6-samuel.webp",
+          "x": 0.7,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-6-candle.webp",
+          "x": 0.13,
+          "y": 0.64,
+          "w": 0.1,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-7-samuel.webp",
+          "x": 0.49,
+          "y": 0.32,
+          "w": 0.13,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-14/cut-7-crowd-left.webp",
+          "x": 0.2,
+          "y": 0.72,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-7-crowd-right.webp",
+          "x": 0.78,
+          "y": 0.72,
+          "w": 0.35,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-14/cut-1-hannah.webp",
+          "x": 0.31,
+          "y": 0.55,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-1-cradle.webp",
+          "x": 0.68,
+          "y": 0.73,
+          "w": 0.32,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-2-hannah.webp",
+          "x": 0.22,
+          "y": 0.56,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-2-samuel.webp",
+          "x": 0.46,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-2-eli.webp",
+          "x": 0.73,
+          "y": 0.38,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-3-samuel.webp",
+          "x": 0.25,
+          "y": 0.45,
+          "w": 0.28,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-14/cut-3-eli.webp",
+          "x": 0.78,
+          "y": 0.5,
+          "w": 0.38,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-14/cut-3-lamp.webp",
+          "x": 0.49,
+          "y": 0.5,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-4-samuel.webp",
+          "x": 0.29,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-14/cut-4-eli.webp",
+          "x": 0.7,
+          "y": 0.55,
+          "w": 0.42,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-5-eli.webp",
+          "x": 0.3,
+          "y": 0.45,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-5-samuel.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-6-samuel.webp",
+          "x": 0.7,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-6-candle.webp",
+          "x": 0.13,
+          "y": 0.64,
+          "w": 0.1,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-14/cut-7-samuel.webp",
+          "x": 0.49,
+          "y": 0.32,
+          "w": 0.13,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-14/cut-7-crowd-left.webp",
+          "x": 0.2,
+          "y": 0.72,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-14/cut-7-crowd-right.webp",
+          "x": 0.78,
+          "y": 0.72,
+          "w": 0.35,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "15": {
@@ -902,21 +4558,450 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-15/scene-1.webp",
-      "../assets/images/story-15/scene-3.webp",
-      "../assets/images/story-15/scene-4.webp",
-      "../assets/images/story-15/scene-5.webp",
-      "../assets/images/story-15/scene-6.webp",
-      "../assets/images/story-15/scene-7.webp"
+      "../assets/images/story-15/bg-1.webp",
+      "../assets/images/story-15/bg-3.webp",
+      "../assets/images/story-15/bg-4.webp",
+      "../assets/images/story-15/bg-5.webp",
+      "../assets/images/story-15/bg-6.webp",
+      "../assets/images/story-15/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-15/scene-1.webp",
-      "../assets/images/story-15/scene-2.webp",
-      "../assets/images/story-15/scene-3.webp",
-      "../assets/images/story-15/scene-4.webp",
-      "../assets/images/story-15/scene-5.webp",
-      "../assets/images/story-15/scene-6.webp",
-      "../assets/images/story-15/scene-7.webp"
+      "../assets/images/story-15/bg-1.webp",
+      "../assets/images/story-15/bg-2.webp",
+      "../assets/images/story-15/bg-3.webp",
+      "../assets/images/story-15/bg-4.webp",
+      "../assets/images/story-15/bg-5.webp",
+      "../assets/images/story-15/bg-6.webp",
+      "../assets/images/story-15/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-15/cut-1-david.webp",
+          "x": 0.21,
+          "y": 0.51,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-lamb.webp",
+          "x": 0.42,
+          "y": 0.76,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep1.webp",
+          "x": 0.57,
+          "y": 0.58,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep2.webp",
+          "x": 0.68,
+          "y": 0.68,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep3.webp",
+          "x": 0.77,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep4.webp",
+          "x": 0.86,
+          "y": 0.65,
+          "w": 0.13,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-3-goliath.webp",
+          "x": 0.8,
+          "y": 0.51,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-3-soldiers.webp",
+          "x": 0.14,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-4-david.webp",
+          "x": 0.29,
+          "y": 0.61,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-brother1.webp",
+          "x": 0.59,
+          "y": 0.5,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-brother2.webp",
+          "x": 0.77,
+          "y": 0.5,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-basket.webp",
+          "x": 0.14,
+          "y": 0.87,
+          "w": 0.16,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-lion.webp",
+          "x": 0.16,
+          "y": 0.15,
+          "w": 0.05,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-bear.webp",
+          "x": 0.88,
+          "y": 0.22,
+          "w": 0.04,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-5-david.webp",
+          "x": 0.51,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-saul.webp",
+          "x": 0.81,
+          "y": 0.33,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-armor.webp",
+          "x": 0.17,
+          "y": 0.46,
+          "w": 0.34,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-stones.webp",
+          "x": 0.34,
+          "y": 0.76,
+          "w": 0.11,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-staff-sling.webp",
+          "x": 0.68,
+          "y": 0.77,
+          "w": 0.22,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-6-david.webp",
+          "x": 0.28,
+          "y": 0.73,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-6-goliath.webp",
+          "x": 0.7,
+          "y": 0.5,
+          "w": 0.32,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-7-david.webp",
+          "x": 0.19,
+          "y": 0.63,
+          "w": 0.31,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-goliath.webp",
+          "x": 0.7,
+          "y": 0.58,
+          "w": 0.48,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-soldiers.webp",
+          "x": 0.17,
+          "y": 0.2,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-helmet.webp",
+          "x": 0.92,
+          "y": 0.72,
+          "w": 0.08,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-stone.webp",
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.04,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-15/cut-1-david.webp",
+          "x": 0.21,
+          "y": 0.51,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-lamb.webp",
+          "x": 0.42,
+          "y": 0.76,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep1.webp",
+          "x": 0.57,
+          "y": 0.58,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep2.webp",
+          "x": 0.68,
+          "y": 0.68,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep3.webp",
+          "x": 0.77,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-1-sheep4.webp",
+          "x": 0.86,
+          "y": 0.65,
+          "w": 0.13,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-2-samuel.webp",
+          "x": 0.3,
+          "y": 0.53,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-2-david.webp",
+          "x": 0.57,
+          "y": 0.72,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-2-jesse.webp",
+          "x": 0.67,
+          "y": 0.59,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-2-brother1.webp",
+          "x": 0.78,
+          "y": 0.58,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-2-brother2.webp",
+          "x": 0.89,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-3-goliath.webp",
+          "x": 0.8,
+          "y": 0.51,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-3-soldiers.webp",
+          "x": 0.14,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-4-david.webp",
+          "x": 0.29,
+          "y": 0.61,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-brother1.webp",
+          "x": 0.59,
+          "y": 0.5,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-brother2.webp",
+          "x": 0.77,
+          "y": 0.5,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-basket.webp",
+          "x": 0.14,
+          "y": 0.87,
+          "w": 0.16,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-lion.webp",
+          "x": 0.16,
+          "y": 0.15,
+          "w": 0.05,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-15/cut-4-bear.webp",
+          "x": 0.88,
+          "y": 0.22,
+          "w": 0.04,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-5-david.webp",
+          "x": 0.51,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-saul.webp",
+          "x": 0.81,
+          "y": 0.33,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-armor.webp",
+          "x": 0.17,
+          "y": 0.46,
+          "w": 0.34,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-stones.webp",
+          "x": 0.34,
+          "y": 0.76,
+          "w": 0.11,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-5-staff-sling.webp",
+          "x": 0.68,
+          "y": 0.77,
+          "w": 0.22,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-6-david.webp",
+          "x": 0.28,
+          "y": 0.73,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-6-goliath.webp",
+          "x": 0.7,
+          "y": 0.5,
+          "w": 0.32,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-15/cut-7-david.webp",
+          "x": 0.19,
+          "y": 0.63,
+          "w": 0.31,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-goliath.webp",
+          "x": 0.7,
+          "y": 0.58,
+          "w": 0.48,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-soldiers.webp",
+          "x": 0.17,
+          "y": 0.2,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-helmet.webp",
+          "x": 0.92,
+          "y": 0.72,
+          "w": 0.08,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-15/cut-7-stone.webp",
+          "x": 0.28,
+          "y": 0.34,
+          "w": 0.04,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "16": {
@@ -975,21 +5060,401 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-16/scene-1.webp",
-      "../assets/images/story-16/scene-3.webp",
-      "../assets/images/story-16/scene-4.webp",
-      "../assets/images/story-16/scene-5.webp",
-      "../assets/images/story-16/scene-6.webp",
-      "../assets/images/story-16/scene-7.webp"
+      "../assets/images/story-16/bg-1.webp",
+      "../assets/images/story-16/bg-3.webp",
+      "../assets/images/story-16/bg-4.webp",
+      "../assets/images/story-16/bg-5.webp",
+      "../assets/images/story-16/bg-6.webp",
+      "../assets/images/story-16/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-16/scene-1.webp",
-      "../assets/images/story-16/scene-2.webp",
-      "../assets/images/story-16/scene-3.webp",
-      "../assets/images/story-16/scene-4.webp",
-      "../assets/images/story-16/scene-5.webp",
-      "../assets/images/story-16/scene-6.webp",
-      "../assets/images/story-16/scene-7.webp"
+      "../assets/images/story-16/bg-1.webp",
+      "../assets/images/story-16/bg-2.webp",
+      "../assets/images/story-16/bg-3.webp",
+      "../assets/images/story-16/bg-4.webp",
+      "../assets/images/story-16/bg-5.webp",
+      "../assets/images/story-16/bg-6.webp",
+      "../assets/images/story-16/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-16/cut-1-ahab.webp",
+          "x": 0.17,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-jezebel.webp",
+          "x": 0.4,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-baal.webp",
+          "x": 0.87,
+          "y": 0.33,
+          "w": 0.12,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-worshippers.webp",
+          "x": 0.7,
+          "y": 0.8,
+          "w": 0.42,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-3-elijah.webp",
+          "x": 0.27,
+          "y": 0.49,
+          "w": 0.36,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-16/cut-3-crowd.webp",
+          "x": 0.72,
+          "y": 0.7,
+          "w": 0.52,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-4-elijah.webp",
+          "x": 0.19,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-altar1.webp",
+          "x": 0.4,
+          "y": 0.64,
+          "w": 0.28,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-altar2.webp",
+          "x": 0.6,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-priests.webp",
+          "x": 0.82,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-crowd.webp",
+          "x": 0.95,
+          "y": 0.43,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-5-priests-left.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.41,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-priests-centre.webp",
+          "x": 0.57,
+          "y": 0.46,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-priests-right.webp",
+          "x": 0.74,
+          "y": 0.67,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-altar-bull.webp",
+          "x": 0.47,
+          "y": 0.64,
+          "w": 0.36,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-crowd.webp",
+          "x": 0.87,
+          "y": 0.52,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-6-crowd.webp",
+          "x": 0.2,
+          "y": 0.46,
+          "w": 0.45,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-elijah.webp",
+          "x": 0.22,
+          "y": 0.62,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-man1.webp",
+          "x": 0.73,
+          "y": 0.41,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-altar-bull.webp",
+          "x": 0.65,
+          "y": 0.66,
+          "w": 0.42,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-man2.webp",
+          "x": 0.88,
+          "y": 0.56,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-7-elijah.webp",
+          "x": 0.84,
+          "y": 0.59,
+          "w": 0.24,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-16/cut-7-altar-fire.webp",
+          "x": 0.42,
+          "y": 0.42,
+          "w": 0.31,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-7-crowd.webp",
+          "x": 0.4,
+          "y": 0.79,
+          "w": 0.78,
+          "action": "hide"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-16/cut-1-ahab.webp",
+          "x": 0.17,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-jezebel.webp",
+          "x": 0.4,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-baal.webp",
+          "x": 0.87,
+          "y": 0.33,
+          "w": 0.12,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-1-worshippers.webp",
+          "x": 0.7,
+          "y": 0.8,
+          "w": 0.42,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-2-elijah.webp",
+          "x": 0.33,
+          "y": 0.51,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-2-ahab.webp",
+          "x": 0.69,
+          "y": 0.55,
+          "w": 0.26,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-3-elijah.webp",
+          "x": 0.27,
+          "y": 0.49,
+          "w": 0.36,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-16/cut-3-crowd.webp",
+          "x": 0.72,
+          "y": 0.7,
+          "w": 0.52,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-4-elijah.webp",
+          "x": 0.19,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-altar1.webp",
+          "x": 0.4,
+          "y": 0.64,
+          "w": 0.28,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-altar2.webp",
+          "x": 0.6,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-priests.webp",
+          "x": 0.82,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-4-crowd.webp",
+          "x": 0.95,
+          "y": 0.43,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-5-priests-left.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.41,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-priests-centre.webp",
+          "x": 0.57,
+          "y": 0.46,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-priests-right.webp",
+          "x": 0.74,
+          "y": 0.67,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-altar-bull.webp",
+          "x": 0.47,
+          "y": 0.64,
+          "w": 0.36,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-5-crowd.webp",
+          "x": 0.87,
+          "y": 0.52,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-6-crowd.webp",
+          "x": 0.2,
+          "y": 0.46,
+          "w": 0.45,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-elijah.webp",
+          "x": 0.22,
+          "y": 0.62,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-man1.webp",
+          "x": 0.73,
+          "y": 0.41,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-altar-bull.webp",
+          "x": 0.65,
+          "y": 0.66,
+          "w": 0.42,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-6-man2.webp",
+          "x": 0.88,
+          "y": 0.56,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-16/cut-7-elijah.webp",
+          "x": 0.84,
+          "y": 0.59,
+          "w": 0.24,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-16/cut-7-altar-fire.webp",
+          "x": 0.42,
+          "y": 0.42,
+          "w": 0.31,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-16/cut-7-crowd.webp",
+          "x": 0.4,
+          "y": 0.79,
+          "w": 0.78,
+          "action": "hide"
+        }
+      ]
     ]
   },
   "17": {
@@ -1048,21 +5513,443 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-17/scene-1.webp",
-      "../assets/images/story-17/scene-2.webp",
-      "../assets/images/story-17/scene-4.webp",
-      "../assets/images/story-17/scene-5.webp",
-      "../assets/images/story-17/scene-6.webp",
-      "../assets/images/story-17/scene-7.webp"
+      "../assets/images/story-17/bg-1.webp",
+      "../assets/images/story-17/bg-2.webp",
+      "../assets/images/story-17/bg-4.webp",
+      "../assets/images/story-17/bg-5.webp",
+      "../assets/images/story-17/bg-6.webp",
+      "../assets/images/story-17/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-17/scene-1.webp",
-      "../assets/images/story-17/scene-2.webp",
-      "../assets/images/story-17/scene-3.webp",
-      "../assets/images/story-17/scene-4.webp",
-      "../assets/images/story-17/scene-5.webp",
-      "../assets/images/story-17/scene-6.webp",
-      "../assets/images/story-17/scene-7.webp"
+      "../assets/images/story-17/bg-1.webp",
+      "../assets/images/story-17/bg-2.webp",
+      "../assets/images/story-17/bg-3.webp",
+      "../assets/images/story-17/bg-4.webp",
+      "../assets/images/story-17/bg-5.webp",
+      "../assets/images/story-17/bg-6.webp",
+      "../assets/images/story-17/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-17/cut-1-daniel.webp",
+          "x": 0.28,
+          "y": 0.54,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-1-plant.webp",
+          "x": 0.84,
+          "y": 0.62,
+          "w": 0.08,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-2-daniel.webp",
+          "x": 0.34,
+          "y": 0.56,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-king.webp",
+          "x": 0.71,
+          "y": 0.51,
+          "w": 0.245,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-official1.webp",
+          "x": 0.065,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-official2.webp",
+          "x": 0.165,
+          "y": 0.51,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-4-daniel.webp",
+          "x": 0.47,
+          "y": 0.57,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-4-official1.webp",
+          "x": 0.095,
+          "y": 0.46,
+          "w": 0.14,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-17/cut-4-official2.webp",
+          "x": 0.18,
+          "y": 0.475,
+          "w": 0.12,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-5-daniel.webp",
+          "x": 0.29,
+          "y": 0.35,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-king.webp",
+          "x": 0.82,
+          "y": 0.44,
+          "w": 0.18,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-soldier1.webp",
+          "x": 0.15,
+          "y": 0.77,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-soldier2.webp",
+          "x": 0.43,
+          "y": 0.77,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-stone.webp",
+          "x": 0.29,
+          "y": 0.79,
+          "w": 0.22,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-lion1.webp",
+          "x": 0.53,
+          "y": 0.765,
+          "w": 0.08,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-lion2.webp",
+          "x": 0.6,
+          "y": 0.765,
+          "w": 0.08,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-6-king.webp",
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-daniel.webp",
+          "x": 0.515,
+          "y": 0.66,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion1.webp",
+          "x": 0.32,
+          "y": 0.76,
+          "w": 0.21,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion2.webp",
+          "x": 0.695,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion3.webp",
+          "x": 0.715,
+          "y": 0.84,
+          "w": 0.19,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-stone.webp",
+          "x": 0.13,
+          "y": 0.22,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-7-king.webp",
+          "x": 0.39,
+          "y": 0.33,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-daniel.webp",
+          "x": 0.625,
+          "y": 0.35,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-lion1.webp",
+          "x": 0.39,
+          "y": 0.83,
+          "w": 0.18,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-lion2.webp",
+          "x": 0.65,
+          "y": 0.83,
+          "w": 0.18,
+          "action": "wake"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-17/cut-1-daniel.webp",
+          "x": 0.28,
+          "y": 0.54,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-1-plant.webp",
+          "x": 0.84,
+          "y": 0.62,
+          "w": 0.08,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-2-daniel.webp",
+          "x": 0.34,
+          "y": 0.56,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-king.webp",
+          "x": 0.71,
+          "y": 0.51,
+          "w": 0.245,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-official1.webp",
+          "x": 0.065,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-17/cut-2-official2.webp",
+          "x": 0.165,
+          "y": 0.51,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-3-official1.webp",
+          "x": 0.18,
+          "y": 0.54,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-3-official2.webp",
+          "x": 0.41,
+          "y": 0.52,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-3-scroll.webp",
+          "x": 0.46,
+          "y": 0.58,
+          "w": 0.44,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-17/cut-3-king.webp",
+          "x": 0.72,
+          "y": 0.5,
+          "w": 0.28,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-4-daniel.webp",
+          "x": 0.47,
+          "y": 0.57,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-4-official1.webp",
+          "x": 0.095,
+          "y": 0.46,
+          "w": 0.14,
+          "action": "hide"
+        },
+        {
+          "src": "../assets/images/story-17/cut-4-official2.webp",
+          "x": 0.18,
+          "y": 0.475,
+          "w": 0.12,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-5-daniel.webp",
+          "x": 0.29,
+          "y": 0.35,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-king.webp",
+          "x": 0.82,
+          "y": 0.44,
+          "w": 0.18,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-soldier1.webp",
+          "x": 0.15,
+          "y": 0.77,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-soldier2.webp",
+          "x": 0.43,
+          "y": 0.77,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-stone.webp",
+          "x": 0.29,
+          "y": 0.79,
+          "w": 0.22,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-lion1.webp",
+          "x": 0.53,
+          "y": 0.765,
+          "w": 0.08,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-5-lion2.webp",
+          "x": 0.6,
+          "y": 0.765,
+          "w": 0.08,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-6-king.webp",
+          "x": 0.5,
+          "y": 0.2,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-daniel.webp",
+          "x": 0.515,
+          "y": 0.66,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion1.webp",
+          "x": 0.32,
+          "y": 0.76,
+          "w": 0.21,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion2.webp",
+          "x": 0.695,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-lion3.webp",
+          "x": 0.715,
+          "y": 0.84,
+          "w": 0.19,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-6-stone.webp",
+          "x": 0.13,
+          "y": 0.22,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-17/cut-7-king.webp",
+          "x": 0.39,
+          "y": 0.33,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-daniel.webp",
+          "x": 0.625,
+          "y": 0.35,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-lion1.webp",
+          "x": 0.39,
+          "y": 0.83,
+          "w": 0.18,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-17/cut-7-lion2.webp",
+          "x": 0.65,
+          "y": 0.83,
+          "w": 0.18,
+          "action": "wake"
+        }
+      ]
     ]
   },
   "18": {
@@ -1120,12 +6007,286 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-18/scene-1.webp",
-      "../assets/images/story-18/scene-2.webp",
-      "../assets/images/story-18/scene-3.webp",
-      "../assets/images/story-18/scene-4.webp",
-      "../assets/images/story-18/scene-5.webp",
-      "../assets/images/story-18/scene-6.webp"
+      "../assets/images/story-18/bg-1.webp",
+      "../assets/images/story-18/bg-2.webp",
+      "../assets/images/story-18/bg-3.webp",
+      "../assets/images/story-18/bg-4.webp",
+      "../assets/images/story-18/bg-5.webp",
+      "../assets/images/story-18/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-18/bg-1.webp",
+      "../assets/images/story-18/bg-2.webp",
+      "../assets/images/story-18/bg-3.webp",
+      "../assets/images/story-18/bg-4.webp",
+      "../assets/images/story-18/bg-5.webp",
+      "../assets/images/story-18/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-18/cut-1-esther.webp",
+          "x": 0.3,
+          "y": 0.57,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-1-mordecai.webp",
+          "x": 0.72,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-2-mordecai.webp",
+          "x": 0.19,
+          "y": 0.58,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-2-haman.webp",
+          "x": 0.78,
+          "y": 0.53,
+          "w": 0.31,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-2-bowing-men.webp",
+          "x": 0.47,
+          "y": 0.75,
+          "w": 0.48,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-3-mordecai.webp",
+          "x": 0.25,
+          "y": 0.66,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-3-messenger.webp",
+          "x": 0.58,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-3-esther.webp",
+          "x": 0.81,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-4-people.webp",
+          "x": 0.22,
+          "y": 0.65,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-4-esther.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-5-king.webp",
+          "x": 0.34,
+          "y": 0.52,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-5-esther.webp",
+          "x": 0.77,
+          "y": 0.66,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-6-people.webp",
+          "x": 0.59,
+          "y": 0.38,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-king.webp",
+          "x": 0.4,
+          "y": 0.44,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-esther.webp",
+          "x": 0.17,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-haman.webp",
+          "x": 0.76,
+          "y": 0.62,
+          "w": 0.23,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-guards.webp",
+          "x": 0.88,
+          "y": 0.73,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-18/cut-1-esther.webp",
+          "x": 0.3,
+          "y": 0.57,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-1-mordecai.webp",
+          "x": 0.72,
+          "y": 0.52,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-2-mordecai.webp",
+          "x": 0.19,
+          "y": 0.58,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-2-haman.webp",
+          "x": 0.78,
+          "y": 0.53,
+          "w": 0.31,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-2-bowing-men.webp",
+          "x": 0.47,
+          "y": 0.75,
+          "w": 0.48,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-3-mordecai.webp",
+          "x": 0.25,
+          "y": 0.66,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-3-messenger.webp",
+          "x": 0.58,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-3-esther.webp",
+          "x": 0.81,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-4-people.webp",
+          "x": 0.22,
+          "y": 0.65,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-4-esther.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-5-king.webp",
+          "x": 0.34,
+          "y": 0.52,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-5-esther.webp",
+          "x": 0.77,
+          "y": 0.66,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-18/cut-6-people.webp",
+          "x": 0.59,
+          "y": 0.38,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-king.webp",
+          "x": 0.4,
+          "y": 0.44,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-esther.webp",
+          "x": 0.17,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-haman.webp",
+          "x": 0.76,
+          "y": 0.62,
+          "w": 0.23,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-18/cut-6-guards.webp",
+          "x": 0.88,
+          "y": 0.73,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "19": {
@@ -1183,12 +6344,524 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-19/scene-1.webp",
-      "../assets/images/story-19/scene-2.webp",
-      "../assets/images/story-19/scene-3.webp",
-      "../assets/images/story-19/scene-4.webp",
-      "../assets/images/story-19/scene-5.webp",
-      "../assets/images/story-19/scene-6.webp"
+      "../assets/images/story-19/bg-1.webp",
+      "../assets/images/story-19/bg-2.webp",
+      "../assets/images/story-19/bg-3.webp",
+      "../assets/images/story-19/bg-4.webp",
+      "../assets/images/story-19/bg-5.webp",
+      "../assets/images/story-19/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-19/bg-1.webp",
+      "../assets/images/story-19/bg-2.webp",
+      "../assets/images/story-19/bg-3.webp",
+      "../assets/images/story-19/bg-4.webp",
+      "../assets/images/story-19/bg-5.webp",
+      "../assets/images/story-19/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-19/cut-1-nehemiah.webp",
+          "x": 0.79,
+          "y": 0.55,
+          "w": 0.296,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler1.webp",
+          "x": 0.155,
+          "y": 0.6,
+          "w": 0.276,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler2.webp",
+          "x": 0.33,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler3.webp",
+          "x": 0.45,
+          "y": 0.56,
+          "w": 0.278,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-2-nehemiah.webp",
+          "x": 0.49,
+          "y": 0.62,
+          "w": 0.371,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-2-pot.webp",
+          "x": 0.23,
+          "y": 0.6,
+          "w": 0.144,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-3-nehemiah.webp",
+          "x": 0.19,
+          "y": 0.58,
+          "w": 0.216,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-king.webp",
+          "x": 0.47,
+          "y": 0.5,
+          "w": 0.323,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-queen.webp",
+          "x": 0.69,
+          "y": 0.6,
+          "w": 0.253,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-guard.webp",
+          "x": 0.87,
+          "y": 0.43,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-scrolls.webp",
+          "x": 0.85,
+          "y": 0.86,
+          "w": 0.213,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-4-nehemiah.webp",
+          "x": 0.38,
+          "y": 0.4,
+          "w": 0.207,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-4-donkey.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.405,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-19/cut-4-moon.webp",
+          "x": 0.79,
+          "y": 0.1,
+          "w": 0.076,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-5-nehemiah.webp",
+          "x": 0.35,
+          "y": 0.6,
+          "w": 0.294,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-bricklayer.webp",
+          "x": 0.54,
+          "y": 0.28,
+          "w": 0.111,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-mortarman.webp",
+          "x": 0.67,
+          "y": 0.27,
+          "w": 0.098,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-woman.webp",
+          "x": 0.075,
+          "y": 0.61,
+          "w": 0.129,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-stoneman.webp",
+          "x": 0.2,
+          "y": 0.63,
+          "w": 0.218,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-girlbucket.webp",
+          "x": 0.54,
+          "y": 0.63,
+          "w": 0.131,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-girlstone.webp",
+          "x": 0.64,
+          "y": 0.63,
+          "w": 0.207,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-guard1.webp",
+          "x": 0.81,
+          "y": 0.62,
+          "w": 0.142,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-guard2.webp",
+          "x": 0.91,
+          "y": 0.64,
+          "w": 0.145,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-enemies.webp",
+          "x": 0.84,
+          "y": 0.17,
+          "w": 0.147,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-6-ezra.webp",
+          "x": 0.35,
+          "y": 0.43,
+          "w": 0.267,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-woman.webp",
+          "x": 0.06,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-man.webp",
+          "x": 0.16,
+          "y": 0.77,
+          "w": 0.149,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlyellow.webp",
+          "x": 0.53,
+          "y": 0.71,
+          "w": 0.166,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boyblue.webp",
+          "x": 0.63,
+          "y": 0.72,
+          "w": 0.123,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-womanpurple.webp",
+          "x": 0.76,
+          "y": 0.7,
+          "w": 0.166,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boybrown.webp",
+          "x": 0.87,
+          "y": 0.67,
+          "w": 0.138,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlpurple.webp",
+          "x": 0.68,
+          "y": 0.86,
+          "w": 0.095,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boyfront.webp",
+          "x": 0.81,
+          "y": 0.84,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlpink.webp",
+          "x": 0.94,
+          "y": 0.8,
+          "w": 0.151,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-19/cut-1-nehemiah.webp",
+          "x": 0.79,
+          "y": 0.55,
+          "w": 0.296,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler1.webp",
+          "x": 0.155,
+          "y": 0.6,
+          "w": 0.276,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler2.webp",
+          "x": 0.33,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-1-traveler3.webp",
+          "x": 0.45,
+          "y": 0.56,
+          "w": 0.278,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-2-nehemiah.webp",
+          "x": 0.49,
+          "y": 0.62,
+          "w": 0.371,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-2-pot.webp",
+          "x": 0.23,
+          "y": 0.6,
+          "w": 0.144,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-3-nehemiah.webp",
+          "x": 0.19,
+          "y": 0.58,
+          "w": 0.216,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-king.webp",
+          "x": 0.47,
+          "y": 0.5,
+          "w": 0.323,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-queen.webp",
+          "x": 0.69,
+          "y": 0.6,
+          "w": 0.253,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-guard.webp",
+          "x": 0.87,
+          "y": 0.43,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-3-scrolls.webp",
+          "x": 0.85,
+          "y": 0.86,
+          "w": 0.213,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-4-nehemiah.webp",
+          "x": 0.38,
+          "y": 0.4,
+          "w": 0.207,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-4-donkey.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.405,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-19/cut-4-moon.webp",
+          "x": 0.79,
+          "y": 0.1,
+          "w": 0.076,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-5-nehemiah.webp",
+          "x": 0.35,
+          "y": 0.6,
+          "w": 0.294,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-bricklayer.webp",
+          "x": 0.54,
+          "y": 0.28,
+          "w": 0.111,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-mortarman.webp",
+          "x": 0.67,
+          "y": 0.27,
+          "w": 0.098,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-woman.webp",
+          "x": 0.075,
+          "y": 0.61,
+          "w": 0.129,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-stoneman.webp",
+          "x": 0.2,
+          "y": 0.63,
+          "w": 0.218,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-girlbucket.webp",
+          "x": 0.54,
+          "y": 0.63,
+          "w": 0.131,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-girlstone.webp",
+          "x": 0.64,
+          "y": 0.63,
+          "w": 0.207,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-guard1.webp",
+          "x": 0.81,
+          "y": 0.62,
+          "w": 0.142,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-guard2.webp",
+          "x": 0.91,
+          "y": 0.64,
+          "w": 0.145,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-19/cut-5-enemies.webp",
+          "x": 0.84,
+          "y": 0.17,
+          "w": 0.147,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-19/cut-6-ezra.webp",
+          "x": 0.35,
+          "y": 0.43,
+          "w": 0.267,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-woman.webp",
+          "x": 0.06,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-man.webp",
+          "x": 0.16,
+          "y": 0.77,
+          "w": 0.149,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlyellow.webp",
+          "x": 0.53,
+          "y": 0.71,
+          "w": 0.166,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boyblue.webp",
+          "x": 0.63,
+          "y": 0.72,
+          "w": 0.123,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-womanpurple.webp",
+          "x": 0.76,
+          "y": 0.7,
+          "w": 0.166,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boybrown.webp",
+          "x": 0.87,
+          "y": 0.67,
+          "w": 0.138,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlpurple.webp",
+          "x": 0.68,
+          "y": 0.86,
+          "w": 0.095,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-boyfront.webp",
+          "x": 0.81,
+          "y": 0.84,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-19/cut-6-girlpink.webp",
+          "x": 0.94,
+          "y": 0.8,
+          "w": 0.151,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "20": {
@@ -1246,12 +6919,384 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-20/scene-1.webp",
-      "../assets/images/story-20/scene-2.webp",
-      "../assets/images/story-20/scene-3.webp",
-      "../assets/images/story-20/scene-4.webp",
-      "../assets/images/story-20/scene-5.webp",
-      "../assets/images/story-20/scene-6.webp"
+      "../assets/images/story-20/bg-1.webp",
+      "../assets/images/story-20/bg-2.webp",
+      "../assets/images/story-20/bg-3.webp",
+      "../assets/images/story-20/bg-4.webp",
+      "../assets/images/story-20/bg-5.webp",
+      "../assets/images/story-20/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-20/bg-1.webp",
+      "../assets/images/story-20/bg-2.webp",
+      "../assets/images/story-20/bg-3.webp",
+      "../assets/images/story-20/bg-4.webp",
+      "../assets/images/story-20/bg-5.webp",
+      "../assets/images/story-20/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-20/cut-1-mary.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.296,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-1-angel.webp",
+          "x": 0.65,
+          "y": 0.56,
+          "w": 0.41,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-2-joseph.webp",
+          "x": 0.53,
+          "y": 0.77,
+          "w": 0.687,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-2-angel.webp",
+          "x": 0.66,
+          "y": 0.3,
+          "w": 0.554,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-3-joseph.webp",
+          "x": 0.28,
+          "y": 0.53,
+          "w": 0.255,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-3-mary.webp",
+          "x": 0.55,
+          "y": 0.42,
+          "w": 0.281,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-3-donkey.webp",
+          "x": 0.6,
+          "y": 0.63,
+          "w": 0.393,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-4-mary.webp",
+          "x": 0.24,
+          "y": 0.61,
+          "w": 0.314,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-manger.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.359,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-joseph.webp",
+          "x": 0.61,
+          "y": 0.53,
+          "w": 0.314,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-donkey.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.231,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-sheep.webp",
+          "x": 0.92,
+          "y": 0.59,
+          "w": 0.186,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-star.webp",
+          "x": 0.617,
+          "y": 0.1,
+          "w": 0.11,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-5-angel.webp",
+          "x": 0.7,
+          "y": 0.31,
+          "w": 0.276,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-shepherd.webp",
+          "x": 0.26,
+          "y": 0.67,
+          "w": 0.233,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-sheep.webp",
+          "x": 0.61,
+          "y": 0.76,
+          "w": 0.21,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-star.webp",
+          "x": 0.61,
+          "y": 0.13,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-6-mary.webp",
+          "x": 0.28,
+          "y": 0.68,
+          "w": 0.362,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-manger.webp",
+          "x": 0.48,
+          "y": 0.79,
+          "w": 0.222,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-joseph.webp",
+          "x": 0.63,
+          "y": 0.64,
+          "w": 0.289,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-shepherd.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.323,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-angelsleft.webp",
+          "x": 0.22,
+          "y": 0.1,
+          "w": 0.195,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-angelsright.webp",
+          "x": 0.78,
+          "y": 0.1,
+          "w": 0.317,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-star.webp",
+          "x": 0.51,
+          "y": 0.08,
+          "w": 0.11,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-20/cut-1-mary.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.296,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-1-angel.webp",
+          "x": 0.65,
+          "y": 0.56,
+          "w": 0.41,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-2-joseph.webp",
+          "x": 0.53,
+          "y": 0.77,
+          "w": 0.687,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-2-angel.webp",
+          "x": 0.66,
+          "y": 0.3,
+          "w": 0.554,
+          "action": "trumpet"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-3-joseph.webp",
+          "x": 0.28,
+          "y": 0.53,
+          "w": 0.255,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-3-mary.webp",
+          "x": 0.55,
+          "y": 0.42,
+          "w": 0.281,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-3-donkey.webp",
+          "x": 0.6,
+          "y": 0.63,
+          "w": 0.393,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-4-mary.webp",
+          "x": 0.24,
+          "y": 0.61,
+          "w": 0.314,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-manger.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.359,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-joseph.webp",
+          "x": 0.61,
+          "y": 0.53,
+          "w": 0.314,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-donkey.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.231,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-sheep.webp",
+          "x": 0.92,
+          "y": 0.59,
+          "w": 0.186,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-4-star.webp",
+          "x": 0.617,
+          "y": 0.1,
+          "w": 0.11,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-5-angel.webp",
+          "x": 0.7,
+          "y": 0.31,
+          "w": 0.276,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-shepherd.webp",
+          "x": 0.26,
+          "y": 0.67,
+          "w": 0.233,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-sheep.webp",
+          "x": 0.61,
+          "y": 0.76,
+          "w": 0.21,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-20/cut-5-star.webp",
+          "x": 0.61,
+          "y": 0.13,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-20/cut-6-mary.webp",
+          "x": 0.28,
+          "y": 0.68,
+          "w": 0.362,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-manger.webp",
+          "x": 0.48,
+          "y": 0.79,
+          "w": 0.222,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-joseph.webp",
+          "x": 0.63,
+          "y": 0.64,
+          "w": 0.289,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-shepherd.webp",
+          "x": 0.81,
+          "y": 0.68,
+          "w": 0.323,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-angelsleft.webp",
+          "x": 0.22,
+          "y": 0.1,
+          "w": 0.195,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-angelsright.webp",
+          "x": 0.78,
+          "y": 0.1,
+          "w": 0.317,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-20/cut-6-star.webp",
+          "x": 0.51,
+          "y": 0.08,
+          "w": 0.11,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "21": {
@@ -1306,17 +7351,228 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-21/scene-1.webp",
-      "../assets/images/story-21/scene-3.webp",
-      "../assets/images/story-21/scene-4.webp",
-      "../assets/images/story-21/scene-5.webp"
+      "../assets/images/story-21/bg-1.webp",
+      "../assets/images/story-21/bg-3.webp",
+      "../assets/images/story-21/bg-4.webp",
+      "../assets/images/story-21/bg-5.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-21/scene-1.webp",
-      "../assets/images/story-21/scene-2.webp",
-      "../assets/images/story-21/scene-3.webp",
-      "../assets/images/story-21/scene-4.webp",
-      "../assets/images/story-21/scene-5.webp"
+      "../assets/images/story-21/bg-1.webp",
+      "../assets/images/story-21/bg-2.webp",
+      "../assets/images/story-21/bg-3.webp",
+      "../assets/images/story-21/bg-4.webp",
+      "../assets/images/story-21/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-21/cut-1-john.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-1-person.webp",
+          "x": 0.52,
+          "y": 0.7,
+          "w": 0.165,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-1-crowd.webp",
+          "x": 0.79,
+          "y": 0.4,
+          "w": 0.29,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-3-john.webp",
+          "x": 0.63,
+          "y": 0.43,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-3-jesus.webp",
+          "x": 0.53,
+          "y": 0.64,
+          "w": 0.48,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-4-jesus.webp",
+          "x": 0.58,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-4-john.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-4-dove.webp",
+          "x": 0.685,
+          "y": 0.455,
+          "w": 0.13,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-5-jesus.webp",
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.215,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-john.webp",
+          "x": 0.83,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-dove.webp",
+          "x": 0.52,
+          "y": 0.2,
+          "w": 0.19,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-crowd.webp",
+          "x": 0.165,
+          "y": 0.58,
+          "w": 0.33,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-21/cut-1-john.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-1-person.webp",
+          "x": 0.52,
+          "y": 0.7,
+          "w": 0.165,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-1-crowd.webp",
+          "x": 0.79,
+          "y": 0.4,
+          "w": 0.29,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-2-john.webp",
+          "x": 0.32,
+          "y": 0.58,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-2-jesus.webp",
+          "x": 0.62,
+          "y": 0.555,
+          "w": 0.196,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-2-crowd.webp",
+          "x": 0.84,
+          "y": 0.53,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-3-john.webp",
+          "x": 0.63,
+          "y": 0.43,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-3-jesus.webp",
+          "x": 0.53,
+          "y": 0.64,
+          "w": 0.48,
+          "action": "wake"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-4-jesus.webp",
+          "x": 0.58,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-4-john.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-4-dove.webp",
+          "x": 0.685,
+          "y": 0.455,
+          "w": 0.13,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-21/cut-5-jesus.webp",
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.215,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-john.webp",
+          "x": 0.83,
+          "y": 0.56,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-dove.webp",
+          "x": 0.52,
+          "y": 0.2,
+          "w": 0.19,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-21/cut-5-crowd.webp",
+          "x": 0.165,
+          "y": 0.58,
+          "w": 0.33,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "22": {
@@ -1372,11 +7628,196 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-22/scene-1.webp",
-      "../assets/images/story-22/scene-2.webp",
-      "../assets/images/story-22/scene-3.webp",
-      "../assets/images/story-22/scene-4.webp",
-      "../assets/images/story-22/scene-5.webp"
+      "../assets/images/story-22/bg-1.webp",
+      "../assets/images/story-22/bg-2.webp",
+      "../assets/images/story-22/bg-3.webp",
+      "../assets/images/story-22/bg-4.webp",
+      "../assets/images/story-22/bg-5.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-22/bg-1.webp",
+      "../assets/images/story-22/bg-2.webp",
+      "../assets/images/story-22/bg-3.webp",
+      "../assets/images/story-22/bg-4.webp",
+      "../assets/images/story-22/bg-5.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-22/cut-1-jesus.webp",
+          "x": 0.51,
+          "y": 0.525,
+          "w": 0.21,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-2-jesus.webp",
+          "x": 0.29,
+          "y": 0.54,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-22/cut-2-devil.webp",
+          "x": 0.675,
+          "y": 0.505,
+          "w": 0.28,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-2-stones.webp",
+          "x": 0.885,
+          "y": 0.635,
+          "w": 0.25,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-3-devil.webp",
+          "x": 0.34,
+          "y": 0.55,
+          "w": 0.23,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-3-jesus.webp",
+          "x": 0.69,
+          "y": 0.545,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-4-devil.webp",
+          "x": 0.23,
+          "y": 0.6,
+          "w": 0.29,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-4-jesus.webp",
+          "x": 0.705,
+          "y": 0.485,
+          "w": 0.31,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-5-jesus.webp",
+          "x": 0.29,
+          "y": 0.58,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-22/cut-5-angel1.webp",
+          "x": 0.575,
+          "y": 0.65,
+          "w": 0.28,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-22/cut-5-angel2.webp",
+          "x": 0.785,
+          "y": 0.6,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-22/cut-1-jesus.webp",
+          "x": 0.51,
+          "y": 0.525,
+          "w": 0.21,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-2-jesus.webp",
+          "x": 0.29,
+          "y": 0.54,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-22/cut-2-devil.webp",
+          "x": 0.675,
+          "y": 0.505,
+          "w": 0.28,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-2-stones.webp",
+          "x": 0.885,
+          "y": 0.635,
+          "w": 0.25,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-3-devil.webp",
+          "x": 0.34,
+          "y": 0.55,
+          "w": 0.23,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-3-jesus.webp",
+          "x": 0.69,
+          "y": 0.545,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-4-devil.webp",
+          "x": 0.23,
+          "y": 0.6,
+          "w": 0.29,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-22/cut-4-jesus.webp",
+          "x": 0.705,
+          "y": 0.485,
+          "w": 0.31,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-22/cut-5-jesus.webp",
+          "x": 0.29,
+          "y": 0.58,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-22/cut-5-angel1.webp",
+          "x": 0.575,
+          "y": 0.65,
+          "w": 0.28,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-22/cut-5-angel2.webp",
+          "x": 0.785,
+          "y": 0.6,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "23": {
@@ -1438,14 +7879,592 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-23/scene-1.webp",
-      "../assets/images/story-23/scene-2.webp",
-      "../assets/images/story-23/scene-3.webp",
-      "../assets/images/story-23/scene-4.webp",
-      "../assets/images/story-23/scene-5.webp",
-      "../assets/images/story-23/scene-6.webp",
-      "../assets/images/story-23/scene-7.webp",
-      "../assets/images/story-23/scene-8.webp"
+      "../assets/images/story-23/bg-1.webp",
+      "../assets/images/story-23/bg-2.webp",
+      "../assets/images/story-23/bg-3.webp",
+      "../assets/images/story-23/bg-4.webp",
+      "../assets/images/story-23/bg-5.webp",
+      "../assets/images/story-23/bg-6.webp",
+      "../assets/images/story-23/bg-7.webp",
+      "../assets/images/story-23/bg-8.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-23/bg-1.webp",
+      "../assets/images/story-23/bg-2.webp",
+      "../assets/images/story-23/bg-3.webp",
+      "../assets/images/story-23/bg-4.webp",
+      "../assets/images/story-23/bg-5.webp",
+      "../assets/images/story-23/bg-6.webp",
+      "../assets/images/story-23/bg-7.webp",
+      "../assets/images/story-23/bg-8.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-23/cut-1-jesus.webp",
+          "x": 0.6,
+          "y": 0.45,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-woman-grey.webp",
+          "x": 0.07,
+          "y": 0.72,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-man-beige.webp",
+          "x": 0.19,
+          "y": 0.75,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-woman-blue.webp",
+          "x": 0.36,
+          "y": 0.79,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-boy.webp",
+          "x": 0.68,
+          "y": 0.79,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-man-blue.webp",
+          "x": 0.84,
+          "y": 0.74,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-2-jesus.webp",
+          "x": 0.31,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-woman-sad.webp",
+          "x": 0.55,
+          "y": 0.56,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-friend.webp",
+          "x": 0.66,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-boy-bread.webp",
+          "x": 0.73,
+          "y": 0.69,
+          "w": 0.13,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-girl-blue.webp",
+          "x": 0.85,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-3-jesus.webp",
+          "x": 0.37,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-3-boy-lantern.webp",
+          "x": 0.73,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-4-jesus.webp",
+          "x": 0.52,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-man.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-girl-purple.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-child-green.webp",
+          "x": 0.79,
+          "y": 0.45,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-girl-beige.webp",
+          "x": 0.86,
+          "y": 0.46,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-5-jesus.webp",
+          "x": 0.46,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-woman-green.webp",
+          "x": 0.14,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-man-beige.webp",
+          "x": 0.31,
+          "y": 0.5,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-girl-purple.webp",
+          "x": 0.67,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-boy-blue.webp",
+          "x": 0.77,
+          "y": 0.54,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-basket.webp",
+          "x": 0.83,
+          "y": 0.82,
+          "w": 0.18,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-6-jesus.webp",
+          "x": 0.67,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-girl-yellow.webp",
+          "x": 0.19,
+          "y": 0.67,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-boy-green.webp",
+          "x": 0.33,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-girl-purple.webp",
+          "x": 0.43,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-boy-blue.webp",
+          "x": 0.52,
+          "y": 0.53,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-bird-1.webp",
+          "x": 0.4,
+          "y": 0.19,
+          "w": 0.07,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-bird-2.webp",
+          "x": 0.75,
+          "y": 0.13,
+          "w": 0.06,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-7-jesus.webp",
+          "x": 0.51,
+          "y": 0.58,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-7-house-stone.webp",
+          "x": 0.2,
+          "y": 0.48,
+          "w": 0.28,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-7-house-wood.webp",
+          "x": 0.81,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-8-jesus.webp",
+          "x": 0.51,
+          "y": 0.52,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-wiseman.webp",
+          "x": 0.86,
+          "y": 0.59,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-house-mini.webp",
+          "x": 0.69,
+          "y": 0.66,
+          "w": 0.17,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-crowd.webp",
+          "x": 0.2,
+          "y": 0.51,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-23/cut-1-jesus.webp",
+          "x": 0.6,
+          "y": 0.45,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-woman-grey.webp",
+          "x": 0.07,
+          "y": 0.72,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-man-beige.webp",
+          "x": 0.19,
+          "y": 0.75,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-woman-blue.webp",
+          "x": 0.36,
+          "y": 0.79,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-boy.webp",
+          "x": 0.68,
+          "y": 0.79,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-1-man-blue.webp",
+          "x": 0.84,
+          "y": 0.74,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-2-jesus.webp",
+          "x": 0.31,
+          "y": 0.48,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-woman-sad.webp",
+          "x": 0.55,
+          "y": 0.56,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-friend.webp",
+          "x": 0.66,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-boy-bread.webp",
+          "x": 0.73,
+          "y": 0.69,
+          "w": 0.13,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-2-girl-blue.webp",
+          "x": 0.85,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-3-jesus.webp",
+          "x": 0.37,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-3-boy-lantern.webp",
+          "x": 0.73,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-4-jesus.webp",
+          "x": 0.52,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-man.webp",
+          "x": 0.28,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-girl-purple.webp",
+          "x": 0.68,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-child-green.webp",
+          "x": 0.79,
+          "y": 0.45,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-4-girl-beige.webp",
+          "x": 0.86,
+          "y": 0.46,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-5-jesus.webp",
+          "x": 0.46,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-woman-green.webp",
+          "x": 0.14,
+          "y": 0.55,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-man-beige.webp",
+          "x": 0.31,
+          "y": 0.5,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-girl-purple.webp",
+          "x": 0.67,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-boy-blue.webp",
+          "x": 0.77,
+          "y": 0.54,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-5-basket.webp",
+          "x": 0.83,
+          "y": 0.82,
+          "w": 0.18,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-6-jesus.webp",
+          "x": 0.67,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-girl-yellow.webp",
+          "x": 0.19,
+          "y": 0.67,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-boy-green.webp",
+          "x": 0.33,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-girl-purple.webp",
+          "x": 0.43,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-boy-blue.webp",
+          "x": 0.52,
+          "y": 0.53,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-bird-1.webp",
+          "x": 0.4,
+          "y": 0.19,
+          "w": 0.07,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-23/cut-6-bird-2.webp",
+          "x": 0.75,
+          "y": 0.13,
+          "w": 0.06,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-7-jesus.webp",
+          "x": 0.51,
+          "y": 0.58,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-7-house-stone.webp",
+          "x": 0.2,
+          "y": 0.48,
+          "w": 0.28,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-7-house-wood.webp",
+          "x": 0.81,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-23/cut-8-jesus.webp",
+          "x": 0.51,
+          "y": 0.52,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-wiseman.webp",
+          "x": 0.86,
+          "y": 0.59,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-house-mini.webp",
+          "x": 0.69,
+          "y": 0.66,
+          "w": 0.17,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-23/cut-8-crowd.webp",
+          "x": 0.2,
+          "y": 0.51,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "24": {
@@ -1503,12 +8522,454 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-24/scene-1.webp",
-      "../assets/images/story-24/scene-2.webp",
-      "../assets/images/story-24/scene-3.webp",
-      "../assets/images/story-24/scene-4.webp",
-      "../assets/images/story-24/scene-5.webp",
-      "../assets/images/story-24/scene-6.webp"
+      "../assets/images/story-24/bg-1.webp",
+      "../assets/images/story-24/bg-2.webp",
+      "../assets/images/story-24/bg-3.webp",
+      "../assets/images/story-24/bg-4.webp",
+      "../assets/images/story-24/bg-5.webp",
+      "../assets/images/story-24/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-24/bg-1.webp",
+      "../assets/images/story-24/bg-2.webp",
+      "../assets/images/story-24/bg-3.webp",
+      "../assets/images/story-24/bg-4.webp",
+      "../assets/images/story-24/bg-5.webp",
+      "../assets/images/story-24/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-24/cut-1-jesus.webp",
+          "x": 0.52,
+          "y": 0.59,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-oldman.webp",
+          "x": 0.09,
+          "y": 0.77,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-woman-yellow.webp",
+          "x": 0.31,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-woman-doorway.webp",
+          "x": 0.83,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-man-brown.webp",
+          "x": 0.87,
+          "y": 0.79,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-2-friend-grey.webp",
+          "x": 0.19,
+          "y": 0.7,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-yellow.webp",
+          "x": 0.41,
+          "y": 0.66,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-brown.webp",
+          "x": 0.61,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-green.webp",
+          "x": 0.8,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-crowd-door.webp",
+          "x": 0.49,
+          "y": 0.44,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-man-mat.webp",
+          "x": 0.55,
+          "y": 0.8,
+          "w": 0.55,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-3-man-mat.webp",
+          "x": 0.52,
+          "y": 0.83,
+          "w": 0.5,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-grey.webp",
+          "x": 0.29,
+          "y": 0.34,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-yellow.webp",
+          "x": 0.44,
+          "y": 0.32,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-brown.webp",
+          "x": 0.61,
+          "y": 0.32,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-green.webp",
+          "x": 0.73,
+          "y": 0.34,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-tiles.webp",
+          "x": 0.07,
+          "y": 0.45,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-4-jesus.webp",
+          "x": 0.67,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-man-mat.webp",
+          "x": 0.33,
+          "y": 0.84,
+          "w": 0.48,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-pharisees.webp",
+          "x": 0.88,
+          "y": 0.53,
+          "w": 0.18,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-woman-green.webp",
+          "x": 0.13,
+          "y": 0.6,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-5-jesus.webp",
+          "x": 0.36,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-man-mat.webp",
+          "x": 0.62,
+          "y": 0.72,
+          "w": 0.48,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-pharisees.webp",
+          "x": 0.88,
+          "y": 0.43,
+          "w": 0.16,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-woman-left.webp",
+          "x": 0.06,
+          "y": 0.6,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-6-man-healed.webp",
+          "x": 0.73,
+          "y": 0.59,
+          "w": 0.26,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-jesus.webp",
+          "x": 0.56,
+          "y": 0.57,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-friends.webp",
+          "x": 0.3,
+          "y": 0.64,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-crowd.webp",
+          "x": 0.08,
+          "y": 0.59,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-24/cut-1-jesus.webp",
+          "x": 0.52,
+          "y": 0.59,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-oldman.webp",
+          "x": 0.09,
+          "y": 0.77,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-woman-yellow.webp",
+          "x": 0.31,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-woman-doorway.webp",
+          "x": 0.83,
+          "y": 0.57,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-1-man-brown.webp",
+          "x": 0.87,
+          "y": 0.79,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-2-friend-grey.webp",
+          "x": 0.19,
+          "y": 0.7,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-yellow.webp",
+          "x": 0.41,
+          "y": 0.66,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-brown.webp",
+          "x": 0.61,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-friend-green.webp",
+          "x": 0.8,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-crowd-door.webp",
+          "x": 0.49,
+          "y": 0.44,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-2-man-mat.webp",
+          "x": 0.55,
+          "y": 0.8,
+          "w": 0.55,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-3-man-mat.webp",
+          "x": 0.52,
+          "y": 0.83,
+          "w": 0.5,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-grey.webp",
+          "x": 0.29,
+          "y": 0.34,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-yellow.webp",
+          "x": 0.44,
+          "y": 0.32,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-brown.webp",
+          "x": 0.61,
+          "y": 0.32,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-friend-green.webp",
+          "x": 0.73,
+          "y": 0.34,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-3-tiles.webp",
+          "x": 0.07,
+          "y": 0.45,
+          "w": 0.14,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-4-jesus.webp",
+          "x": 0.67,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-man-mat.webp",
+          "x": 0.33,
+          "y": 0.84,
+          "w": 0.48,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-pharisees.webp",
+          "x": 0.88,
+          "y": 0.53,
+          "w": 0.18,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-24/cut-4-woman-green.webp",
+          "x": 0.13,
+          "y": 0.6,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-5-jesus.webp",
+          "x": 0.36,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-man-mat.webp",
+          "x": 0.62,
+          "y": 0.72,
+          "w": 0.48,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-pharisees.webp",
+          "x": 0.88,
+          "y": 0.43,
+          "w": 0.16,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-24/cut-5-woman-left.webp",
+          "x": 0.06,
+          "y": 0.6,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-24/cut-6-man-healed.webp",
+          "x": 0.73,
+          "y": 0.59,
+          "w": 0.26,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-jesus.webp",
+          "x": 0.56,
+          "y": 0.57,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-friends.webp",
+          "x": 0.3,
+          "y": 0.64,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-24/cut-6-crowd.webp",
+          "x": 0.08,
+          "y": 0.59,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "25": {
@@ -1566,12 +9027,384 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-25/scene-1.webp",
-      "../assets/images/story-25/scene-2.webp",
-      "../assets/images/story-25/scene-3.webp",
-      "../assets/images/story-25/scene-4.webp",
-      "../assets/images/story-25/scene-5.webp",
-      "../assets/images/story-25/scene-6.webp"
+      "../assets/images/story-25/bg-1.webp",
+      "../assets/images/story-25/bg-2.webp",
+      "../assets/images/story-25/bg-3.webp",
+      "../assets/images/story-25/bg-4.webp",
+      "../assets/images/story-25/bg-5.webp",
+      "../assets/images/story-25/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-25/bg-1.webp",
+      "../assets/images/story-25/bg-2.webp",
+      "../assets/images/story-25/bg-3.webp",
+      "../assets/images/story-25/bg-4.webp",
+      "../assets/images/story-25/bg-5.webp",
+      "../assets/images/story-25/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-25/cut-1-jesus.webp",
+          "x": 0.37,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-disciple1.webp",
+          "x": 0.53,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-disciple2.webp",
+          "x": 0.635,
+          "y": 0.58,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-man.webp",
+          "x": 0.815,
+          "y": 0.29,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-boat.webp",
+          "x": 0.15,
+          "y": 0.76,
+          "w": 0.27,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-2-jesus.webp",
+          "x": 0.685,
+          "y": 0.5,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-2-man.webp",
+          "x": 0.35,
+          "y": 0.64,
+          "w": 0.27,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-3-jesus.webp",
+          "x": 0.685,
+          "y": 0.5,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-man.webp",
+          "x": 0.355,
+          "y": 0.63,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig1.webp",
+          "x": 0.09,
+          "y": 0.475,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig2.webp",
+          "x": 0.24,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig3.webp",
+          "x": 0.505,
+          "y": 0.5,
+          "w": 0.075,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-4-pig1.webp",
+          "x": 0.175,
+          "y": 0.385,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-4-pig2.webp",
+          "x": 0.36,
+          "y": 0.62,
+          "w": 0.095,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-4-pig3.webp",
+          "x": 0.8,
+          "y": 0.895,
+          "w": 0.1,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-5-jesus.webp",
+          "x": 0.78,
+          "y": 0.53,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-man.webp",
+          "x": 0.415,
+          "y": 0.7,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-woman.webp",
+          "x": 0.085,
+          "y": 0.52,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-villager1.webp",
+          "x": 0.185,
+          "y": 0.49,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-villager2.webp",
+          "x": 0.285,
+          "y": 0.49,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-6-man.webp",
+          "x": 0.585,
+          "y": 0.66,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-villager.webp",
+          "x": 0.405,
+          "y": 0.69,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-woman.webp",
+          "x": 0.755,
+          "y": 0.67,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-boat.webp",
+          "x": 0.185,
+          "y": 0.5,
+          "w": 0.19,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-25/cut-1-jesus.webp",
+          "x": 0.37,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-disciple1.webp",
+          "x": 0.53,
+          "y": 0.62,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-disciple2.webp",
+          "x": 0.635,
+          "y": 0.58,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-man.webp",
+          "x": 0.815,
+          "y": 0.29,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-1-boat.webp",
+          "x": 0.15,
+          "y": 0.76,
+          "w": 0.27,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-2-jesus.webp",
+          "x": 0.685,
+          "y": 0.5,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-2-man.webp",
+          "x": 0.35,
+          "y": 0.64,
+          "w": 0.27,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-3-jesus.webp",
+          "x": 0.685,
+          "y": 0.5,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-man.webp",
+          "x": 0.355,
+          "y": 0.63,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig1.webp",
+          "x": 0.09,
+          "y": 0.475,
+          "w": 0.08,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig2.webp",
+          "x": 0.24,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-3-pig3.webp",
+          "x": 0.505,
+          "y": 0.5,
+          "w": 0.075,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-4-pig1.webp",
+          "x": 0.175,
+          "y": 0.385,
+          "w": 0.09,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-4-pig2.webp",
+          "x": 0.36,
+          "y": 0.62,
+          "w": 0.095,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-25/cut-4-pig3.webp",
+          "x": 0.8,
+          "y": 0.895,
+          "w": 0.1,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-5-jesus.webp",
+          "x": 0.78,
+          "y": 0.53,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-man.webp",
+          "x": 0.415,
+          "y": 0.7,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-woman.webp",
+          "x": 0.085,
+          "y": 0.52,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-villager1.webp",
+          "x": 0.185,
+          "y": 0.49,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-25/cut-5-villager2.webp",
+          "x": 0.285,
+          "y": 0.49,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-25/cut-6-man.webp",
+          "x": 0.585,
+          "y": 0.66,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-villager.webp",
+          "x": 0.405,
+          "y": 0.69,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-woman.webp",
+          "x": 0.755,
+          "y": 0.67,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-25/cut-6-boat.webp",
+          "x": 0.185,
+          "y": 0.5,
+          "w": 0.19,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "26": {
@@ -1629,20 +9462,419 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-26/scene-1.webp",
-      "../assets/images/story-26/scene-2.webp",
-      "../assets/images/story-26/scene-3.webp",
-      "../assets/images/story-26/scene-4.webp",
-      "../assets/images/story-26/scene-5.webp",
-      "../assets/images/story-26/scene-6.webp",
-      "../assets/images/story-26/scene-7.webp"
+      "../assets/images/story-26/bg-1.webp",
+      "../assets/images/story-26/bg-2.webp",
+      "../assets/images/story-26/bg-3.webp",
+      "../assets/images/story-26/bg-4.webp",
+      "../assets/images/story-26/bg-5.webp",
+      "../assets/images/story-26/bg-6.webp",
+      "../assets/images/story-26/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-26/scene-1.webp",
-      "../assets/images/story-26/scene-3.webp",
-      "../assets/images/story-26/scene-4.webp",
-      "../assets/images/story-26/scene-5.webp",
-      "../assets/images/story-26/scene-7.webp"
+      "../assets/images/story-26/bg-1.webp",
+      "../assets/images/story-26/bg-3.webp",
+      "../assets/images/story-26/bg-4.webp",
+      "../assets/images/story-26/bg-5.webp",
+      "../assets/images/story-26/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-26/cut-1-jesus.webp",
+          "x": 0.42,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-1-crowd.webp",
+          "x": 0.76,
+          "y": 0.5,
+          "w": 0.44,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-1-boat.webp",
+          "x": 0.2,
+          "y": 0.69,
+          "w": 0.28,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-2-jesus.webp",
+          "x": 0.685,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-2-jairus.webp",
+          "x": 0.265,
+          "y": 0.61,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-2-crowd.webp",
+          "x": 0.49,
+          "y": 0.375,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-3-jesus.webp",
+          "x": 0.735,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-jairus.webp",
+          "x": 0.475,
+          "y": 0.68,
+          "w": 0.27,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-messenger1.webp",
+          "x": 0.115,
+          "y": 0.53,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-messenger2.webp",
+          "x": 0.275,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-crowd1.webp",
+          "x": 0.575,
+          "y": 0.35,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-crowd2.webp",
+          "x": 0.9,
+          "y": 0.43,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-4-jesus.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner1.webp",
+          "x": 0.11,
+          "y": 0.63,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner2.webp",
+          "x": 0.255,
+          "y": 0.61,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner3.webp",
+          "x": 0.355,
+          "y": 0.61,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner4.webp",
+          "x": 0.465,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner5.webp",
+          "x": 0.575,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-5-jesus.webp",
+          "x": 0.19,
+          "y": 0.49,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-mother.webp",
+          "x": 0.685,
+          "y": 0.51,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-girl-bed.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.7,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-jairus.webp",
+          "x": 0.875,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-6-girl-bed.webp",
+          "x": 0.31,
+          "y": 0.72,
+          "w": 0.6,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-26/cut-6-jesus.webp",
+          "x": 0.44,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-6-jairus.webp",
+          "x": 0.705,
+          "y": 0.61,
+          "w": 0.17,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-6-mother.webp",
+          "x": 0.865,
+          "y": 0.66,
+          "w": 0.19,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-7-girl.webp",
+          "x": 0.26,
+          "y": 0.62,
+          "w": 0.19,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-jairus.webp",
+          "x": 0.515,
+          "y": 0.52,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-mother.webp",
+          "x": 0.735,
+          "y": 0.55,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-neighbours.webp",
+          "x": 0.88,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-26/cut-1-jesus.webp",
+          "x": 0.42,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-1-crowd.webp",
+          "x": 0.76,
+          "y": 0.5,
+          "w": 0.44,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-1-boat.webp",
+          "x": 0.2,
+          "y": 0.69,
+          "w": 0.28,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-3-jesus.webp",
+          "x": 0.735,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-jairus.webp",
+          "x": 0.475,
+          "y": 0.68,
+          "w": 0.27,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-messenger1.webp",
+          "x": 0.115,
+          "y": 0.53,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-messenger2.webp",
+          "x": 0.275,
+          "y": 0.5,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-crowd1.webp",
+          "x": 0.575,
+          "y": 0.35,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-3-crowd2.webp",
+          "x": 0.9,
+          "y": 0.43,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-4-jesus.webp",
+          "x": 0.83,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner1.webp",
+          "x": 0.11,
+          "y": 0.63,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner2.webp",
+          "x": 0.255,
+          "y": 0.61,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner3.webp",
+          "x": 0.355,
+          "y": 0.61,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner4.webp",
+          "x": 0.465,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-26/cut-4-mourner5.webp",
+          "x": 0.575,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-5-jesus.webp",
+          "x": 0.19,
+          "y": 0.49,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-mother.webp",
+          "x": 0.685,
+          "y": 0.51,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-girl-bed.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.7,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-26/cut-5-jairus.webp",
+          "x": 0.875,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-26/cut-7-girl.webp",
+          "x": 0.26,
+          "y": 0.62,
+          "w": 0.19,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-jairus.webp",
+          "x": 0.515,
+          "y": 0.52,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-mother.webp",
+          "x": 0.735,
+          "y": 0.55,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-26/cut-7-neighbours.webp",
+          "x": 0.88,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "27": {
@@ -1701,22 +9933,390 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-27/scene-1.webp",
-      "../assets/images/story-27/scene-2.webp",
-      "../assets/images/story-27/scene-3.webp",
-      "../assets/images/story-27/scene-4.webp",
-      "../assets/images/story-27/scene-5.webp",
-      "../assets/images/story-27/scene-6.webp",
-      "../assets/images/story-27/scene-7.webp"
+      "../assets/images/story-27/bg-1.webp",
+      "../assets/images/story-27/bg-2.webp",
+      "../assets/images/story-27/bg-3.webp",
+      "../assets/images/story-27/bg-4.webp",
+      "../assets/images/story-27/bg-5.webp",
+      "../assets/images/story-27/bg-6.webp",
+      "../assets/images/story-27/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-27/scene-1.webp",
-      "../assets/images/story-27/scene-2.webp",
-      "../assets/images/story-27/scene-3.webp",
-      "../assets/images/story-27/scene-4.webp",
-      "../assets/images/story-27/scene-5.webp",
-      "../assets/images/story-27/scene-7.webp",
-      "../assets/images/story-27/scene-6.webp"
+      "../assets/images/story-27/bg-1.webp",
+      "../assets/images/story-27/bg-2.webp",
+      "../assets/images/story-27/bg-3.webp",
+      "../assets/images/story-27/bg-4.webp",
+      "../assets/images/story-27/bg-5.webp",
+      "../assets/images/story-27/bg-7.webp",
+      "../assets/images/story-27/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-27/cut-1-jesus.webp",
+          "x": 0.3,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple1.webp",
+          "x": 0.045,
+          "y": 0.54,
+          "w": 0.075,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple2.webp",
+          "x": 0.105,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple3.webp",
+          "x": 0.155,
+          "y": 0.54,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple4.webp",
+          "x": 0.2,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-2-jesus.webp",
+          "x": 0.39,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-2-philip.webp",
+          "x": 0.68,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-3-boy.webp",
+          "x": 0.3,
+          "y": 0.67,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-3-andrew.webp",
+          "x": 0.44,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-3-jesus.webp",
+          "x": 0.73,
+          "y": 0.48,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-4-jesus.webp",
+          "x": 0.42,
+          "y": 0.59,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple1.webp",
+          "x": 0.68,
+          "y": 0.64,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple2.webp",
+          "x": 0.79,
+          "y": 0.64,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple3.webp",
+          "x": 0.9,
+          "y": 0.66,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-5-andrew.webp",
+          "x": 0.27,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-philip.webp",
+          "x": 0.83,
+          "y": 0.59,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-family.webp",
+          "x": 0.56,
+          "y": 0.68,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-children.webp",
+          "x": 0.07,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-6-andrew.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-grey.webp",
+          "x": 0.44,
+          "y": 0.51,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-blue.webp",
+          "x": 0.62,
+          "y": 0.46,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-green.webp",
+          "x": 0.77,
+          "y": 0.43,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-baskets.webp",
+          "x": 0.72,
+          "y": 0.72,
+          "w": 0.55,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-7-jesus.webp",
+          "x": 0.71,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-27/cut-1-jesus.webp",
+          "x": 0.3,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple1.webp",
+          "x": 0.045,
+          "y": 0.54,
+          "w": 0.075,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple2.webp",
+          "x": 0.105,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple3.webp",
+          "x": 0.155,
+          "y": 0.54,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-1-disciple4.webp",
+          "x": 0.2,
+          "y": 0.53,
+          "w": 0.075,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-2-jesus.webp",
+          "x": 0.39,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-2-philip.webp",
+          "x": 0.68,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-3-boy.webp",
+          "x": 0.3,
+          "y": 0.67,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-3-andrew.webp",
+          "x": 0.44,
+          "y": 0.5,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-3-jesus.webp",
+          "x": 0.73,
+          "y": 0.48,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-4-jesus.webp",
+          "x": 0.42,
+          "y": 0.59,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple1.webp",
+          "x": 0.68,
+          "y": 0.64,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple2.webp",
+          "x": 0.79,
+          "y": 0.64,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-4-disciple3.webp",
+          "x": 0.9,
+          "y": 0.66,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-5-andrew.webp",
+          "x": 0.27,
+          "y": 0.58,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-philip.webp",
+          "x": 0.83,
+          "y": 0.59,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-family.webp",
+          "x": 0.56,
+          "y": 0.68,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-5-children.webp",
+          "x": 0.07,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-7-jesus.webp",
+          "x": 0.71,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-27/cut-6-andrew.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-grey.webp",
+          "x": 0.44,
+          "y": 0.51,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-blue.webp",
+          "x": 0.62,
+          "y": 0.46,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-disciple-green.webp",
+          "x": 0.77,
+          "y": 0.43,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-27/cut-6-baskets.webp",
+          "x": 0.72,
+          "y": 0.72,
+          "w": 0.55,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "28": {
@@ -1776,13 +10376,446 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-28/scene-1.webp",
-      "../assets/images/story-28/scene-2.webp",
-      "../assets/images/story-28/scene-3.webp",
-      "../assets/images/story-28/scene-4.webp",
-      "../assets/images/story-28/scene-5.webp",
-      "../assets/images/story-28/scene-6.webp",
-      "../assets/images/story-28/scene-7.webp"
+      "../assets/images/story-28/bg-1.webp",
+      "../assets/images/story-28/bg-2.webp",
+      "../assets/images/story-28/bg-3.webp",
+      "../assets/images/story-28/bg-4.webp",
+      "../assets/images/story-28/bg-5.webp",
+      "../assets/images/story-28/bg-6.webp",
+      "../assets/images/story-28/bg-7.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-28/bg-1.webp",
+      "../assets/images/story-28/bg-2.webp",
+      "../assets/images/story-28/bg-3.webp",
+      "../assets/images/story-28/bg-4.webp",
+      "../assets/images/story-28/bg-5.webp",
+      "../assets/images/story-28/bg-6.webp",
+      "../assets/images/story-28/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-28/cut-1-jesus.webp",
+          "x": 0.23,
+          "y": 0.57,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-woman.webp",
+          "x": 0.46,
+          "y": 0.42,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-man.webp",
+          "x": 0.6,
+          "y": 0.44,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-manturban.webp",
+          "x": 0.72,
+          "y": 0.6,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader1.webp",
+          "x": 0.78,
+          "y": 0.36,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader2.webp",
+          "x": 0.85,
+          "y": 0.36,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader3.webp",
+          "x": 0.94,
+          "y": 0.37,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-table.webp",
+          "x": 0.45,
+          "y": 0.7,
+          "w": 0.45,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-2-father.webp",
+          "x": 0.21,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-2-son.webp",
+          "x": 0.56,
+          "y": 0.65,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-2-brother.webp",
+          "x": 0.85,
+          "y": 0.46,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-3-son.webp",
+          "x": 0.3,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-trough.webp",
+          "x": 0.55,
+          "y": 0.78,
+          "w": 0.35,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig1.webp",
+          "x": 0.55,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig2.webp",
+          "x": 0.7,
+          "y": 0.56,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig3.webp",
+          "x": 0.81,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig4.webp",
+          "x": 0.66,
+          "y": 0.76,
+          "w": 0.15,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig5.webp",
+          "x": 0.86,
+          "y": 0.75,
+          "w": 0.13,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-4-son.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-4-pigs.webp",
+          "x": 0.81,
+          "y": 0.53,
+          "w": 0.2,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-5-father.webp",
+          "x": 0.71,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-5-son.webp",
+          "x": 0.22,
+          "y": 0.61,
+          "w": 0.08,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-6-embrace.webp",
+          "x": 0.4,
+          "y": 0.62,
+          "w": 0.45,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant1.webp",
+          "x": 0.72,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant2.webp",
+          "x": 0.84,
+          "y": 0.61,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant3.webp",
+          "x": 0.94,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-7-father.webp",
+          "x": 0.28,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-7-brother.webp",
+          "x": 0.73,
+          "y": 0.58,
+          "w": 0.25,
+          "action": "startle"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-28/cut-1-jesus.webp",
+          "x": 0.23,
+          "y": 0.57,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-woman.webp",
+          "x": 0.46,
+          "y": 0.42,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-man.webp",
+          "x": 0.6,
+          "y": 0.44,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-manturban.webp",
+          "x": 0.72,
+          "y": 0.6,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader1.webp",
+          "x": 0.78,
+          "y": 0.36,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader2.webp",
+          "x": 0.85,
+          "y": 0.36,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-leader3.webp",
+          "x": 0.94,
+          "y": 0.37,
+          "w": 0.08,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-28/cut-1-table.webp",
+          "x": 0.45,
+          "y": 0.7,
+          "w": 0.45,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-2-father.webp",
+          "x": 0.21,
+          "y": 0.55,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-2-son.webp",
+          "x": 0.56,
+          "y": 0.65,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-2-brother.webp",
+          "x": 0.85,
+          "y": 0.46,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-3-son.webp",
+          "x": 0.3,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-trough.webp",
+          "x": 0.55,
+          "y": 0.78,
+          "w": 0.35,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig1.webp",
+          "x": 0.55,
+          "y": 0.55,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig2.webp",
+          "x": 0.7,
+          "y": 0.56,
+          "w": 0.11,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig3.webp",
+          "x": 0.81,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig4.webp",
+          "x": 0.66,
+          "y": 0.76,
+          "w": 0.15,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-28/cut-3-pig5.webp",
+          "x": 0.86,
+          "y": 0.75,
+          "w": 0.13,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-4-son.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-4-pigs.webp",
+          "x": 0.81,
+          "y": 0.53,
+          "w": 0.2,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-5-father.webp",
+          "x": 0.71,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-5-son.webp",
+          "x": 0.22,
+          "y": 0.61,
+          "w": 0.08,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-6-embrace.webp",
+          "x": 0.4,
+          "y": 0.62,
+          "w": 0.45,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant1.webp",
+          "x": 0.72,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant2.webp",
+          "x": 0.84,
+          "y": 0.61,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-6-servant3.webp",
+          "x": 0.94,
+          "y": 0.59,
+          "w": 0.12,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-28/cut-7-father.webp",
+          "x": 0.28,
+          "y": 0.6,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-28/cut-7-brother.webp",
+          "x": 0.73,
+          "y": 0.58,
+          "w": 0.25,
+          "action": "startle"
+        }
+      ]
     ]
   },
   "29": {
@@ -1840,12 +10873,356 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-29/scene-1.webp",
-      "../assets/images/story-29/scene-2.webp",
-      "../assets/images/story-29/scene-3.webp",
-      "../assets/images/story-29/scene-4.webp",
-      "../assets/images/story-29/scene-5.webp",
-      "../assets/images/story-29/scene-6.webp"
+      "../assets/images/story-29/bg-1.webp",
+      "../assets/images/story-29/bg-2.webp",
+      "../assets/images/story-29/bg-3.webp",
+      "../assets/images/story-29/bg-4.webp",
+      "../assets/images/story-29/bg-5.webp",
+      "../assets/images/story-29/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-29/bg-1.webp",
+      "../assets/images/story-29/bg-2.webp",
+      "../assets/images/story-29/bg-3.webp",
+      "../assets/images/story-29/bg-4.webp",
+      "../assets/images/story-29/bg-5.webp",
+      "../assets/images/story-29/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-29/cut-1-jesus.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-1-disciple-brown.webp",
+          "x": 0.6,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-1-disciple-blue.webp",
+          "x": 0.71,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-2-disciple-brown.webp",
+          "x": 0.2,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-disciple-green.webp",
+          "x": 0.41,
+          "y": 0.52,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-donkey.webp",
+          "x": 0.51,
+          "y": 0.62,
+          "w": 0.34,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-jesus.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-3-jesus-donkey.webp",
+          "x": 0.52,
+          "y": 0.55,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-crowd-left.webp",
+          "x": 0.16,
+          "y": 0.53,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-crowd-right.webp",
+          "x": 0.87,
+          "y": 0.52,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-coats.webp",
+          "x": 0.55,
+          "y": 0.86,
+          "w": 0.4,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-4-jesus-donkey.webp",
+          "x": 0.53,
+          "y": 0.57,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-4-crowd-left.webp",
+          "x": 0.17,
+          "y": 0.6,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-4-crowd-right.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.34,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-5-jesus-donkey.webp",
+          "x": 0.51,
+          "y": 0.57,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-children-left.webp",
+          "x": 0.15,
+          "y": 0.58,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-grey.webp",
+          "x": 0.75,
+          "y": 0.53,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-blue.webp",
+          "x": 0.83,
+          "y": 0.55,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-brown.webp",
+          "x": 0.93,
+          "y": 0.57,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-6-jesus-donkey.webp",
+          "x": 0.53,
+          "y": 0.63,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-6-crowd-left.webp",
+          "x": 0.17,
+          "y": 0.68,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-6-crowd-right.webp",
+          "x": 0.83,
+          "y": 0.66,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-29/cut-1-jesus.webp",
+          "x": 0.3,
+          "y": 0.55,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-1-disciple-brown.webp",
+          "x": 0.6,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-1-disciple-blue.webp",
+          "x": 0.71,
+          "y": 0.55,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-2-disciple-brown.webp",
+          "x": 0.2,
+          "y": 0.55,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-disciple-green.webp",
+          "x": 0.41,
+          "y": 0.52,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-donkey.webp",
+          "x": 0.51,
+          "y": 0.62,
+          "w": 0.34,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-29/cut-2-jesus.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-3-jesus-donkey.webp",
+          "x": 0.52,
+          "y": 0.55,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-crowd-left.webp",
+          "x": 0.16,
+          "y": 0.53,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-crowd-right.webp",
+          "x": 0.87,
+          "y": 0.52,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-3-coats.webp",
+          "x": 0.55,
+          "y": 0.86,
+          "w": 0.4,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-4-jesus-donkey.webp",
+          "x": 0.53,
+          "y": 0.57,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-4-crowd-left.webp",
+          "x": 0.17,
+          "y": 0.6,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-4-crowd-right.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.34,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-5-jesus-donkey.webp",
+          "x": 0.51,
+          "y": 0.57,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-children-left.webp",
+          "x": 0.15,
+          "y": 0.58,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-grey.webp",
+          "x": 0.75,
+          "y": 0.53,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-blue.webp",
+          "x": 0.83,
+          "y": 0.55,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-29/cut-5-leader-brown.webp",
+          "x": 0.93,
+          "y": 0.57,
+          "w": 0.13,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-29/cut-6-jesus-donkey.webp",
+          "x": 0.53,
+          "y": 0.63,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-6-crowd-left.webp",
+          "x": 0.17,
+          "y": 0.68,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-29/cut-6-crowd-right.webp",
+          "x": 0.83,
+          "y": 0.66,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "30": {
@@ -1904,21 +11281,415 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-30/scene-1.webp",
-      "../assets/images/story-30/scene-2.webp",
-      "../assets/images/story-30/scene-3.webp",
-      "../assets/images/story-30/scene-4.webp",
-      "../assets/images/story-30/scene-5.webp",
-      "../assets/images/story-30/scene-6.webp",
-      "../assets/images/story-30/scene-7.webp"
+      "../assets/images/story-30/bg-1.webp",
+      "../assets/images/story-30/bg-2.webp",
+      "../assets/images/story-30/bg-3.webp",
+      "../assets/images/story-30/bg-4.webp",
+      "../assets/images/story-30/bg-5.webp",
+      "../assets/images/story-30/bg-6.webp",
+      "../assets/images/story-30/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-30/scene-1.webp",
-      "../assets/images/story-30/scene-2.webp",
-      "../assets/images/story-30/scene-3.webp",
-      "../assets/images/story-30/scene-5.webp",
-      "../assets/images/story-30/scene-6.webp",
-      "../assets/images/story-30/scene-7.webp"
+      "../assets/images/story-30/bg-1.webp",
+      "../assets/images/story-30/bg-2.webp",
+      "../assets/images/story-30/bg-3.webp",
+      "../assets/images/story-30/bg-5.webp",
+      "../assets/images/story-30/bg-6.webp",
+      "../assets/images/story-30/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-30/cut-1-crowd-left.webp",
+          "x": 0.11,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-crowd-right.webp",
+          "x": 0.7,
+          "y": 0.58,
+          "w": 0.55,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-leaders.webp",
+          "x": 0.89,
+          "y": 0.4,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-jesus.webp",
+          "x": 0.35,
+          "y": 0.57,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-2-judas.webp",
+          "x": 0.27,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-chief.webp",
+          "x": 0.56,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-leader-green.webp",
+          "x": 0.72,
+          "y": 0.47,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-leader-blue.webp",
+          "x": 0.85,
+          "y": 0.48,
+          "w": 0.15,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-3-disciples-left.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-disciples-right.webp",
+          "x": 0.8,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-table.webp",
+          "x": 0.5,
+          "y": 0.76,
+          "w": 0.78,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-jesus.webp",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-4-disciples-left.webp",
+          "x": 0.2,
+          "y": 0.56,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-4-disciples-right.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-4-table.webp",
+          "x": 0.5,
+          "y": 0.74,
+          "w": 0.8,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-4-jesus.webp",
+          "x": 0.5,
+          "y": 0.48,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-5-disciples-left.webp",
+          "x": 0.2,
+          "y": 0.56,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-disciples-right.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-table.webp",
+          "x": 0.5,
+          "y": 0.75,
+          "w": 0.78,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-jesus.webp",
+          "x": 0.5,
+          "y": 0.47,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-6-table.webp",
+          "x": 0.4,
+          "y": 0.84,
+          "w": 0.72,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-left1.webp",
+          "x": 0.1,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-left2.webp",
+          "x": 0.24,
+          "y": 0.56,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-jesus.webp",
+          "x": 0.42,
+          "y": 0.53,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-right.webp",
+          "x": 0.59,
+          "y": 0.56,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-judas.webp",
+          "x": 0.86,
+          "y": 0.56,
+          "w": 0.15,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-7-sleepers.webp",
+          "x": 0.27,
+          "y": 0.69,
+          "w": 0.48,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-30/cut-7-jesus.webp",
+          "x": 0.61,
+          "y": 0.64,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-30/cut-1-crowd-left.webp",
+          "x": 0.11,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-crowd-right.webp",
+          "x": 0.7,
+          "y": 0.58,
+          "w": 0.55,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-leaders.webp",
+          "x": 0.89,
+          "y": 0.4,
+          "w": 0.22,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-1-jesus.webp",
+          "x": 0.35,
+          "y": 0.57,
+          "w": 0.22,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-2-judas.webp",
+          "x": 0.27,
+          "y": 0.54,
+          "w": 0.19,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-chief.webp",
+          "x": 0.56,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-leader-green.webp",
+          "x": 0.72,
+          "y": 0.47,
+          "w": 0.14,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-2-leader-blue.webp",
+          "x": 0.85,
+          "y": 0.48,
+          "w": 0.15,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-3-disciples-left.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-disciples-right.webp",
+          "x": 0.8,
+          "y": 0.6,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-table.webp",
+          "x": 0.5,
+          "y": 0.76,
+          "w": 0.78,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-3-jesus.webp",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-5-disciples-left.webp",
+          "x": 0.2,
+          "y": 0.56,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-disciples-right.webp",
+          "x": 0.8,
+          "y": 0.58,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-table.webp",
+          "x": 0.5,
+          "y": 0.75,
+          "w": 0.78,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-5-jesus.webp",
+          "x": 0.5,
+          "y": 0.47,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-6-table.webp",
+          "x": 0.4,
+          "y": 0.84,
+          "w": 0.72,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-left1.webp",
+          "x": 0.1,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-left2.webp",
+          "x": 0.24,
+          "y": 0.56,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-jesus.webp",
+          "x": 0.42,
+          "y": 0.53,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-disciple-right.webp",
+          "x": 0.59,
+          "y": 0.56,
+          "w": 0.24,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-30/cut-6-judas.webp",
+          "x": 0.86,
+          "y": 0.56,
+          "w": 0.15,
+          "action": "hide"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-30/cut-7-sleepers.webp",
+          "x": 0.27,
+          "y": 0.69,
+          "w": 0.48,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-30/cut-7-jesus.webp",
+          "x": 0.61,
+          "y": 0.64,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "31": {
@@ -1978,13 +11749,390 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-31/scene-1.webp",
-      "../assets/images/story-31/scene-2.webp",
-      "../assets/images/story-31/scene-3.webp",
-      "../assets/images/story-31/scene-4.webp",
-      "../assets/images/story-31/scene-5.webp",
-      "../assets/images/story-31/scene-6.webp",
-      "../assets/images/story-31/scene-7.webp"
+      "../assets/images/story-31/bg-1.webp",
+      "../assets/images/story-31/bg-2.webp",
+      "../assets/images/story-31/bg-3.webp",
+      "../assets/images/story-31/bg-4.webp",
+      "../assets/images/story-31/bg-5.webp",
+      "../assets/images/story-31/bg-6.webp",
+      "../assets/images/story-31/bg-7.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-31/bg-1.webp",
+      "../assets/images/story-31/bg-2.webp",
+      "../assets/images/story-31/bg-3.webp",
+      "../assets/images/story-31/bg-4.webp",
+      "../assets/images/story-31/bg-5.webp",
+      "../assets/images/story-31/bg-6.webp",
+      "../assets/images/story-31/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-31/cut-1-table.webp",
+          "x": 0.45,
+          "y": 0.82,
+          "w": 0.9,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-green.webp",
+          "x": 0.11,
+          "y": 0.6,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-jesus.webp",
+          "x": 0.32,
+          "y": 0.58,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-peter.webp",
+          "x": 0.59,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-blue.webp",
+          "x": 0.77,
+          "y": 0.6,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-brown.webp",
+          "x": 0.91,
+          "y": 0.62,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-2-rooster.webp",
+          "x": 0.45,
+          "y": 0.85,
+          "w": 0.17,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-lantern.webp",
+          "x": 0.92,
+          "y": 0.58,
+          "w": 0.1,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-jesus.webp",
+          "x": 0.31,
+          "y": 0.5,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-peter.webp",
+          "x": 0.71,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-3-sleepers-left.webp",
+          "x": 0.21,
+          "y": 0.7,
+          "w": 0.34,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-31/cut-3-sleeper-right.webp",
+          "x": 0.81,
+          "y": 0.63,
+          "w": 0.22,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-31/cut-3-jesus.webp",
+          "x": 0.59,
+          "y": 0.62,
+          "w": 0.25,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-4-guards-left.webp",
+          "x": 0.18,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-4-guards-right.webp",
+          "x": 0.82,
+          "y": 0.52,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-4-judas-jesus.webp",
+          "x": 0.47,
+          "y": 0.62,
+          "w": 0.42,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-5-fire.webp",
+          "x": 0.2,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-watchers.webp",
+          "x": 0.11,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-girl.webp",
+          "x": 0.4,
+          "y": 0.6,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-peter.webp",
+          "x": 0.76,
+          "y": 0.56,
+          "w": 0.32,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-6-rooster.webp",
+          "x": 0.79,
+          "y": 0.42,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-31/cut-6-peter.webp",
+          "x": 0.36,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-7-guards.webp",
+          "x": 0.46,
+          "y": 0.67,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-7-jesus.webp",
+          "x": 0.29,
+          "y": 0.67,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-31/cut-1-table.webp",
+          "x": 0.45,
+          "y": 0.82,
+          "w": 0.9,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-green.webp",
+          "x": 0.11,
+          "y": 0.6,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-jesus.webp",
+          "x": 0.32,
+          "y": 0.58,
+          "w": 0.28,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-peter.webp",
+          "x": 0.59,
+          "y": 0.52,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-blue.webp",
+          "x": 0.77,
+          "y": 0.6,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-1-disciple-brown.webp",
+          "x": 0.91,
+          "y": 0.62,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-2-rooster.webp",
+          "x": 0.45,
+          "y": 0.85,
+          "w": 0.17,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-lantern.webp",
+          "x": 0.92,
+          "y": 0.58,
+          "w": 0.1,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-jesus.webp",
+          "x": 0.31,
+          "y": 0.5,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-2-peter.webp",
+          "x": 0.71,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-3-sleepers-left.webp",
+          "x": 0.21,
+          "y": 0.7,
+          "w": 0.34,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-31/cut-3-sleeper-right.webp",
+          "x": 0.81,
+          "y": 0.63,
+          "w": 0.22,
+          "action": "wake"
+        },
+        {
+          "src": "../assets/images/story-31/cut-3-jesus.webp",
+          "x": 0.59,
+          "y": 0.62,
+          "w": 0.25,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-4-guards-left.webp",
+          "x": 0.18,
+          "y": 0.5,
+          "w": 0.3,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-4-guards-right.webp",
+          "x": 0.82,
+          "y": 0.52,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-4-judas-jesus.webp",
+          "x": 0.47,
+          "y": 0.62,
+          "w": 0.42,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-5-fire.webp",
+          "x": 0.2,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-watchers.webp",
+          "x": 0.11,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-girl.webp",
+          "x": 0.4,
+          "y": 0.6,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-31/cut-5-peter.webp",
+          "x": 0.76,
+          "y": 0.56,
+          "w": 0.32,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-6-rooster.webp",
+          "x": 0.79,
+          "y": 0.42,
+          "w": 0.16,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-31/cut-6-peter.webp",
+          "x": 0.36,
+          "y": 0.58,
+          "w": 0.24,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-31/cut-7-guards.webp",
+          "x": 0.46,
+          "y": 0.67,
+          "w": 0.2,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-31/cut-7-jesus.webp",
+          "x": 0.29,
+          "y": 0.67,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "32": {
@@ -2043,21 +12191,373 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-32/scene-1.webp",
-      "../assets/images/story-32/scene-2.webp",
-      "../assets/images/story-32/scene-3.webp",
-      "../assets/images/story-32/scene-4.webp",
-      "../assets/images/story-32/scene-5.webp",
-      "../assets/images/story-32/scene-6.webp",
-      "../assets/images/story-32/scene-7.webp"
+      "../assets/images/story-32/bg-1.webp",
+      "../assets/images/story-32/bg-2.webp",
+      "../assets/images/story-32/bg-3.webp",
+      "../assets/images/story-32/bg-4.webp",
+      "../assets/images/story-32/bg-5.webp",
+      "../assets/images/story-32/bg-6.webp",
+      "../assets/images/story-32/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-32/scene-1.webp",
-      "../assets/images/story-32/scene-3.webp",
-      "../assets/images/story-32/scene-4.webp",
-      "../assets/images/story-32/scene-5.webp",
-      "../assets/images/story-32/scene-5.webp",
-      "../assets/images/story-32/scene-6.webp"
+      "../assets/images/story-32/bg-1.webp",
+      "../assets/images/story-32/bg-3.webp",
+      "../assets/images/story-32/bg-4.webp",
+      "../assets/images/story-32/bg-5.webp",
+      "../assets/images/story-32/bg-5.webp",
+      "../assets/images/story-32/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-32/cut-1-leader-brown.webp",
+          "x": 0.06,
+          "y": 0.51,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-leader-green.webp",
+          "x": 0.17,
+          "y": 0.5,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-chief.webp",
+          "x": 0.345,
+          "y": 0.56,
+          "w": 0.31,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-jesus.webp",
+          "x": 0.55,
+          "y": 0.52,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-pilate.webp",
+          "x": 0.8,
+          "y": 0.56,
+          "w": 0.25,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-2-jesus.webp",
+          "x": 0.56,
+          "y": 0.32,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-2-pilate.webp",
+          "x": 0.68,
+          "y": 0.31,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-2-crowd-left.webp",
+          "x": 0.18,
+          "y": 0.75,
+          "w": 0.35,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-2-crowd-right.webp",
+          "x": 0.84,
+          "y": 0.79,
+          "w": 0.28,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-3-friends.webp",
+          "x": 0.61,
+          "y": 0.84,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-4-burial.webp",
+          "x": 0.32,
+          "y": 0.65,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-rolling.webp",
+          "x": 0.62,
+          "y": 0.73,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-green.webp",
+          "x": 0.8,
+          "y": 0.68,
+          "w": 0.065,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-blue.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-cream.webp",
+          "x": 0.9,
+          "y": 0.69,
+          "w": 0.065,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-5-woman-green.webp",
+          "x": 0.28,
+          "y": 0.65,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-blue.webp",
+          "x": 0.41,
+          "y": 0.64,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-tan.webp",
+          "x": 0.52,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-6-woman-green.webp",
+          "x": 0.16,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-woman-blue.webp",
+          "x": 0.3,
+          "y": 0.59,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-woman-teal.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-stone.webp",
+          "x": 0.87,
+          "y": 0.71,
+          "w": 0.15,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-7-woman-blue.webp",
+          "x": 0.29,
+          "y": 0.62,
+          "w": 0.24,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-32/cut-7-woman-green1.webp",
+          "x": 0.47,
+          "y": 0.6,
+          "w": 0.22,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-32/cut-7-woman-green2.webp",
+          "x": 0.66,
+          "y": 0.59,
+          "w": 0.22,
+          "action": "leap"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-32/cut-1-leader-brown.webp",
+          "x": 0.06,
+          "y": 0.51,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-leader-green.webp",
+          "x": 0.17,
+          "y": 0.5,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-chief.webp",
+          "x": 0.345,
+          "y": 0.56,
+          "w": 0.31,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-jesus.webp",
+          "x": 0.55,
+          "y": 0.52,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-1-pilate.webp",
+          "x": 0.8,
+          "y": 0.56,
+          "w": 0.25,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-3-friends.webp",
+          "x": 0.61,
+          "y": 0.84,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-4-burial.webp",
+          "x": 0.32,
+          "y": 0.65,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-rolling.webp",
+          "x": 0.62,
+          "y": 0.73,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-green.webp",
+          "x": 0.8,
+          "y": 0.68,
+          "w": 0.065,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-blue.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-4-woman-cream.webp",
+          "x": 0.9,
+          "y": 0.69,
+          "w": 0.065,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-5-woman-green.webp",
+          "x": 0.28,
+          "y": 0.65,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-blue.webp",
+          "x": 0.41,
+          "y": 0.64,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-tan.webp",
+          "x": 0.52,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-5-woman-green.webp",
+          "x": 0.28,
+          "y": 0.65,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-blue.webp",
+          "x": 0.41,
+          "y": 0.64,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-32/cut-5-woman-tan.webp",
+          "x": 0.52,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-32/cut-6-woman-green.webp",
+          "x": 0.16,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-woman-blue.webp",
+          "x": 0.3,
+          "y": 0.59,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-woman-teal.webp",
+          "x": 0.42,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-32/cut-6-stone.webp",
+          "x": 0.87,
+          "y": 0.71,
+          "w": 0.15,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "33": {
@@ -2117,22 +12617,446 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-33/scene-1.webp",
-      "../assets/images/story-33/scene-2.webp",
-      "../assets/images/story-33/scene-3.webp",
-      "../assets/images/story-33/scene-4.webp",
-      "../assets/images/story-33/scene-5.webp",
-      "../assets/images/story-33/scene-6.webp",
-      "../assets/images/story-33/scene-7.webp",
-      "../assets/images/story-33/scene-8.webp"
+      "../assets/images/story-33/bg-1.webp",
+      "../assets/images/story-33/bg-2.webp",
+      "../assets/images/story-33/bg-3.webp",
+      "../assets/images/story-33/bg-4.webp",
+      "../assets/images/story-33/bg-5.webp",
+      "../assets/images/story-33/bg-6.webp",
+      "../assets/images/story-33/bg-7.webp",
+      "../assets/images/story-33/bg-8.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-33/scene-1.webp",
-      "../assets/images/story-33/scene-2.webp",
-      "../assets/images/story-33/scene-3.webp",
-      "../assets/images/story-33/scene-4.webp",
-      "../assets/images/story-33/scene-6.webp",
-      "../assets/images/story-33/scene-7.webp"
+      "../assets/images/story-33/bg-1.webp",
+      "../assets/images/story-33/bg-2.webp",
+      "../assets/images/story-33/bg-3.webp",
+      "../assets/images/story-33/bg-4.webp",
+      "../assets/images/story-33/bg-6.webp",
+      "../assets/images/story-33/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-33/cut-1-woman-blue.webp",
+          "x": 0.28,
+          "y": 0.61,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-1-woman-purple.webp",
+          "x": 0.415,
+          "y": 0.6,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-1-woman-green.webp",
+          "x": 0.53,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-2-woman-blue.webp",
+          "x": 0.21,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-woman-green.webp",
+          "x": 0.35,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-woman-teal.webp",
+          "x": 0.47,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-stone.webp",
+          "x": 0.86,
+          "y": 0.71,
+          "w": 0.21,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-3-angel.webp",
+          "x": 0.25,
+          "y": 0.56,
+          "w": 0.29,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-blue.webp",
+          "x": 0.62,
+          "y": 0.61,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-green.webp",
+          "x": 0.71,
+          "y": 0.63,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-teal.webp",
+          "x": 0.82,
+          "y": 0.64,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-4-woman-blue.webp",
+          "x": 0.24,
+          "y": 0.61,
+          "w": 0.3,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-33/cut-4-woman-green.webp",
+          "x": 0.47,
+          "y": 0.59,
+          "w": 0.29,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-33/cut-4-woman-olive.webp",
+          "x": 0.67,
+          "y": 0.61,
+          "w": 0.25,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-5-peter.webp",
+          "x": 0.26,
+          "y": 0.53,
+          "w": 0.17,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-5-john.webp",
+          "x": 0.4,
+          "y": 0.53,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-5-cloths.webp",
+          "x": 0.685,
+          "y": 0.65,
+          "w": 0.22,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-33/cut-5-stone.webp",
+          "x": 0.84,
+          "y": 0.75,
+          "w": 0.25,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-6-jesus.webp",
+          "x": 0.23,
+          "y": 0.51,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-green.webp",
+          "x": 0.54,
+          "y": 0.62,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-yellow.webp",
+          "x": 0.67,
+          "y": 0.54,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-teal.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-food.webp",
+          "x": 0.7,
+          "y": 0.78,
+          "w": 0.35,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-7-jesus.webp",
+          "x": 0.34,
+          "y": 0.47,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-blue.webp",
+          "x": 0.53,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-orange.webp",
+          "x": 0.63,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-purple.webp",
+          "x": 0.71,
+          "y": 0.78,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-yellow.webp",
+          "x": 0.79,
+          "y": 0.755,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-pink.webp",
+          "x": 0.87,
+          "y": 0.74,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-8-jesus.webp",
+          "x": 0.52,
+          "y": 0.33,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-8-friends.webp",
+          "x": 0.51,
+          "y": 0.78,
+          "w": 0.59,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-33/cut-1-woman-blue.webp",
+          "x": 0.28,
+          "y": 0.61,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-1-woman-purple.webp",
+          "x": 0.415,
+          "y": 0.6,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-1-woman-green.webp",
+          "x": 0.53,
+          "y": 0.6,
+          "w": 0.13,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-2-woman-blue.webp",
+          "x": 0.21,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-woman-green.webp",
+          "x": 0.35,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-woman-teal.webp",
+          "x": 0.47,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-33/cut-2-stone.webp",
+          "x": 0.86,
+          "y": 0.71,
+          "w": 0.21,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-3-angel.webp",
+          "x": 0.25,
+          "y": 0.56,
+          "w": 0.29,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-blue.webp",
+          "x": 0.62,
+          "y": 0.61,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-green.webp",
+          "x": 0.71,
+          "y": 0.63,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-3-woman-teal.webp",
+          "x": 0.82,
+          "y": 0.64,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-4-woman-blue.webp",
+          "x": 0.24,
+          "y": 0.61,
+          "w": 0.3,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-33/cut-4-woman-green.webp",
+          "x": 0.47,
+          "y": 0.59,
+          "w": 0.29,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-33/cut-4-woman-olive.webp",
+          "x": 0.67,
+          "y": 0.61,
+          "w": 0.25,
+          "action": "leap"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-6-jesus.webp",
+          "x": 0.23,
+          "y": 0.51,
+          "w": 0.35,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-green.webp",
+          "x": 0.54,
+          "y": 0.62,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-yellow.webp",
+          "x": 0.67,
+          "y": 0.54,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-disciple-teal.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-6-food.webp",
+          "x": 0.7,
+          "y": 0.78,
+          "w": 0.35,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-33/cut-7-jesus.webp",
+          "x": 0.34,
+          "y": 0.47,
+          "w": 0.36,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-blue.webp",
+          "x": 0.53,
+          "y": 0.8,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-orange.webp",
+          "x": 0.63,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-purple.webp",
+          "x": 0.71,
+          "y": 0.78,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-yellow.webp",
+          "x": 0.79,
+          "y": 0.755,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-33/cut-7-friend-pink.webp",
+          "x": 0.87,
+          "y": 0.74,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "34": {
@@ -2190,12 +13114,608 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-34/scene-1.webp",
-      "../assets/images/story-34/scene-2.webp",
-      "../assets/images/story-34/scene-3.webp",
-      "../assets/images/story-34/scene-4.webp",
-      "../assets/images/story-34/scene-5.webp",
-      "../assets/images/story-34/scene-6.webp"
+      "../assets/images/story-34/bg-1.webp",
+      "../assets/images/story-34/bg-2.webp",
+      "../assets/images/story-34/bg-3.webp",
+      "../assets/images/story-34/bg-4.webp",
+      "../assets/images/story-34/bg-5.webp",
+      "../assets/images/story-34/bg-6.webp"
+    ],
+    "scenesEl": [
+      "../assets/images/story-34/bg-1.webp",
+      "../assets/images/story-34/bg-2.webp",
+      "../assets/images/story-34/bg-3.webp",
+      "../assets/images/story-34/bg-4.webp",
+      "../assets/images/story-34/bg-5.webp",
+      "../assets/images/story-34/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-34/cut-1-jesus.webp",
+          "x": 0.24,
+          "y": 0.52,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-mary.webp",
+          "x": 0.4,
+          "y": 0.62,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-purple.webp",
+          "x": 0.52,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-woman-orange.webp",
+          "x": 0.63,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-green.webp",
+          "x": 0.73,
+          "y": 0.64,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-maroon.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-2-jesus.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-dove.webp",
+          "x": 0.53,
+          "y": 0.15,
+          "w": 0.2,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-blue.webp",
+          "x": 0.53,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-purple.webp",
+          "x": 0.61,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-green.webp",
+          "x": 0.68,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-orange.webp",
+          "x": 0.75,
+          "y": 0.64,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-bluedress.webp",
+          "x": 0.85,
+          "y": 0.67,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-3-jesus.webp",
+          "x": 0.52,
+          "y": 0.3,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-blue.webp",
+          "x": 0.29,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-red.webp",
+          "x": 0.38,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-green.webp",
+          "x": 0.49,
+          "y": 0.8,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-purple.webp",
+          "x": 0.62,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-yellow.webp",
+          "x": 0.71,
+          "y": 0.75,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-4-manwhite-brown.webp",
+          "x": 0.64,
+          "y": 0.54,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-manwhite-dark.webp",
+          "x": 0.8,
+          "y": 0.53,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-blue.webp",
+          "x": 0.155,
+          "y": 0.78,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-boy-purple.webp",
+          "x": 0.235,
+          "y": 0.73,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-orange.webp",
+          "x": 0.335,
+          "y": 0.74,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-yellow.webp",
+          "x": 0.425,
+          "y": 0.7,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-boy-teal.webp",
+          "x": 0.49,
+          "y": 0.67,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-5-mary.webp",
+          "x": 0.215,
+          "y": 0.66,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-youngman.webp",
+          "x": 0.415,
+          "y": 0.69,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-woman.webp",
+          "x": 0.615,
+          "y": 0.73,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-peter.webp",
+          "x": 0.805,
+          "y": 0.61,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-6-girl-blue.webp",
+          "x": 0.205,
+          "y": 0.7,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-man-gold.webp",
+          "x": 0.365,
+          "y": 0.65,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-girl-orange.webp",
+          "x": 0.485,
+          "y": 0.72,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-woman-purple.webp",
+          "x": 0.625,
+          "y": 0.69,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-man-green.webp",
+          "x": 0.745,
+          "y": 0.7,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.235,
+          "y": 0.45,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.365,
+          "y": 0.4,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.49,
+          "y": 0.47,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.62,
+          "y": 0.44,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.735,
+          "y": 0.42,
+          "w": 0.06,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-34/cut-1-jesus.webp",
+          "x": 0.24,
+          "y": 0.52,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-mary.webp",
+          "x": 0.4,
+          "y": 0.62,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-purple.webp",
+          "x": 0.52,
+          "y": 0.62,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-woman-orange.webp",
+          "x": 0.63,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-green.webp",
+          "x": 0.73,
+          "y": 0.64,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-1-man-maroon.webp",
+          "x": 0.85,
+          "y": 0.68,
+          "w": 0.16,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-2-jesus.webp",
+          "x": 0.27,
+          "y": 0.55,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-dove.webp",
+          "x": 0.53,
+          "y": 0.15,
+          "w": 0.2,
+          "action": "fly"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-blue.webp",
+          "x": 0.53,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-purple.webp",
+          "x": 0.61,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-green.webp",
+          "x": 0.68,
+          "y": 0.63,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-orange.webp",
+          "x": 0.75,
+          "y": 0.64,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-2-friend-bluedress.webp",
+          "x": 0.85,
+          "y": 0.67,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-3-jesus.webp",
+          "x": 0.52,
+          "y": 0.3,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-blue.webp",
+          "x": 0.29,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-red.webp",
+          "x": 0.38,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-green.webp",
+          "x": 0.49,
+          "y": 0.8,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-purple.webp",
+          "x": 0.62,
+          "y": 0.79,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-3-friend-yellow.webp",
+          "x": 0.71,
+          "y": 0.75,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-4-manwhite-brown.webp",
+          "x": 0.64,
+          "y": 0.54,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-manwhite-dark.webp",
+          "x": 0.8,
+          "y": 0.53,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-blue.webp",
+          "x": 0.155,
+          "y": 0.78,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-boy-purple.webp",
+          "x": 0.235,
+          "y": 0.73,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-orange.webp",
+          "x": 0.335,
+          "y": 0.74,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-girl-yellow.webp",
+          "x": 0.425,
+          "y": 0.7,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-4-boy-teal.webp",
+          "x": 0.49,
+          "y": 0.67,
+          "w": 0.09,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-5-mary.webp",
+          "x": 0.215,
+          "y": 0.66,
+          "w": 0.26,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-youngman.webp",
+          "x": 0.415,
+          "y": 0.69,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-woman.webp",
+          "x": 0.615,
+          "y": 0.73,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-5-peter.webp",
+          "x": 0.805,
+          "y": 0.61,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-34/cut-6-girl-blue.webp",
+          "x": 0.205,
+          "y": 0.7,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-man-gold.webp",
+          "x": 0.365,
+          "y": 0.65,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-girl-orange.webp",
+          "x": 0.485,
+          "y": 0.72,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-woman-purple.webp",
+          "x": 0.625,
+          "y": 0.69,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-6-man-green.webp",
+          "x": 0.745,
+          "y": 0.7,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.235,
+          "y": 0.45,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.365,
+          "y": 0.4,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.49,
+          "y": 0.47,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.62,
+          "y": 0.44,
+          "w": 0.06,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-34/cut-flame.webp",
+          "x": 0.735,
+          "y": 0.42,
+          "w": 0.06,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "35": {
@@ -2252,19 +13772,759 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-35/scene-1.webp",
-      "../assets/images/story-35/scene-2.webp",
-      "../assets/images/story-35/scene-3.webp",
-      "../assets/images/story-35/scene-4.webp",
-      "../assets/images/story-35/scene-5.webp",
-      "../assets/images/story-35/scene-6.webp"
+      "../assets/images/story-35/bg-1.webp",
+      "../assets/images/story-35/bg-2.webp",
+      "../assets/images/story-35/bg-3.webp",
+      "../assets/images/story-35/bg-4.webp",
+      "../assets/images/story-35/bg-5.webp",
+      "../assets/images/story-35/bg-6.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-35/scene-1.webp",
-      "../assets/images/story-35/scene-2.webp",
-      "../assets/images/story-35/scene-4.webp",
-      "../assets/images/story-35/scene-5.webp",
-      "../assets/images/story-35/scene-6.webp"
+      "../assets/images/story-35/bg-1.webp",
+      "../assets/images/story-35/bg-2.webp",
+      "../assets/images/story-35/bg-4.webp",
+      "../assets/images/story-35/bg-5.webp",
+      "../assets/images/story-35/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-35/cut-1-man-green.webp",
+          "x": 0.145,
+          "y": 0.63,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-teal.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-grey.webp",
+          "x": 0.415,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-peter.webp",
+          "x": 0.505,
+          "y": 0.63,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-yellow.webp",
+          "x": 0.685,
+          "y": 0.61,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-greenbeard.webp",
+          "x": 0.845,
+          "y": 0.62,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-lamp.webp",
+          "x": 0.05,
+          "y": 0.42,
+          "w": 0.06,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-2-peter.webp",
+          "x": 0.21,
+          "y": 0.67,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-teal.webp",
+          "x": 0.41,
+          "y": 0.65,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-gold.webp",
+          "x": 0.55,
+          "y": 0.64,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-woman-green.webp",
+          "x": 0.675,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-green.webp",
+          "x": 0.82,
+          "y": 0.7,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.205,
+          "y": 0.28,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.375,
+          "y": 0.31,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.53,
+          "y": 0.35,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.675,
+          "y": 0.4,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.805,
+          "y": 0.39,
+          "w": 0.055,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-3-peter.webp",
+          "x": 0.165,
+          "y": 0.59,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-man-teal.webp",
+          "x": 0.285,
+          "y": 0.58,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-man-gold.webp",
+          "x": 0.395,
+          "y": 0.57,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-man-purple.webp",
+          "x": 0.495,
+          "y": 0.56,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-woman-pink.webp",
+          "x": 0.635,
+          "y": 0.6,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-oldman.webp",
+          "x": 0.715,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-woman-pink2.webp",
+          "x": 0.795,
+          "y": 0.62,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-3-woman-yellow.webp",
+          "x": 0.885,
+          "y": 0.64,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.175,
+          "y": 0.23,
+          "w": 0.05,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.285,
+          "y": 0.23,
+          "w": 0.05,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.385,
+          "y": 0.24,
+          "w": 0.05,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.485,
+          "y": 0.25,
+          "w": 0.05,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-4-woman-white.webp",
+          "x": 0.055,
+          "y": 0.5,
+          "w": 0.1,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-yellow.webp",
+          "x": 0.135,
+          "y": 0.57,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-man-purple.webp",
+          "x": 0.265,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-green.webp",
+          "x": 0.355,
+          "y": 0.61,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-purple.webp",
+          "x": 0.455,
+          "y": 0.62,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-woman-child.webp",
+          "x": 0.555,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-oldman-blue.webp",
+          "x": 0.655,
+          "y": 0.6,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-pink.webp",
+          "x": 0.735,
+          "y": 0.61,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-table.webp",
+          "x": 0.2,
+          "y": 0.82,
+          "w": 0.38,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-5-peter.webp",
+          "x": 0.365,
+          "y": 0.42,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-john.webp",
+          "x": 0.515,
+          "y": 0.4,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-yellow.webp",
+          "x": 0.09,
+          "y": 0.8,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-purple.webp",
+          "x": 0.15,
+          "y": 0.81,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-tan.webp",
+          "x": 0.2,
+          "y": 0.82,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-blue.webp",
+          "x": 0.28,
+          "y": 0.84,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-green.webp",
+          "x": 0.35,
+          "y": 0.86,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-greenboy.webp",
+          "x": 0.44,
+          "y": 0.86,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-pink.webp",
+          "x": 0.58,
+          "y": 0.87,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-oldman.webp",
+          "x": 0.88,
+          "y": 0.83,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-6-oldwoman.webp",
+          "x": 0.105,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-woman-pink.webp",
+          "x": 0.205,
+          "y": 0.56,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-girl-cream.webp",
+          "x": 0.255,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-green.webp",
+          "x": 0.325,
+          "y": 0.49,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-girl-pool.webp",
+          "x": 0.475,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-pouring.webp",
+          "x": 0.615,
+          "y": 0.48,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-woman-bread.webp",
+          "x": 0.775,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-yellow.webp",
+          "x": 0.895,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-table.webp",
+          "x": 0.75,
+          "y": 0.8,
+          "w": 0.36,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-35/cut-1-man-green.webp",
+          "x": 0.145,
+          "y": 0.63,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-teal.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-grey.webp",
+          "x": 0.415,
+          "y": 0.5,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-peter.webp",
+          "x": 0.505,
+          "y": 0.63,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-yellow.webp",
+          "x": 0.685,
+          "y": 0.61,
+          "w": 0.16,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-man-greenbeard.webp",
+          "x": 0.845,
+          "y": 0.62,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-1-lamp.webp",
+          "x": 0.05,
+          "y": 0.42,
+          "w": 0.06,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-2-peter.webp",
+          "x": 0.21,
+          "y": 0.67,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-teal.webp",
+          "x": 0.41,
+          "y": 0.65,
+          "w": 0.21,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-gold.webp",
+          "x": 0.55,
+          "y": 0.64,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-woman-green.webp",
+          "x": 0.675,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-2-man-green.webp",
+          "x": 0.82,
+          "y": 0.7,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.205,
+          "y": 0.28,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.375,
+          "y": 0.31,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.53,
+          "y": 0.35,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.675,
+          "y": 0.4,
+          "w": 0.055,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-35/cut-flame.webp",
+          "x": 0.805,
+          "y": 0.39,
+          "w": 0.055,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-4-woman-white.webp",
+          "x": 0.055,
+          "y": 0.5,
+          "w": 0.1,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-yellow.webp",
+          "x": 0.135,
+          "y": 0.57,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-man-purple.webp",
+          "x": 0.265,
+          "y": 0.55,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-green.webp",
+          "x": 0.355,
+          "y": 0.61,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-purple.webp",
+          "x": 0.455,
+          "y": 0.62,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-woman-child.webp",
+          "x": 0.555,
+          "y": 0.63,
+          "w": 0.13,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-oldman-blue.webp",
+          "x": 0.655,
+          "y": 0.6,
+          "w": 0.12,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-girl-pink.webp",
+          "x": 0.735,
+          "y": 0.61,
+          "w": 0.11,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-35/cut-4-table.webp",
+          "x": 0.2,
+          "y": 0.82,
+          "w": 0.38,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-5-peter.webp",
+          "x": 0.365,
+          "y": 0.42,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-john.webp",
+          "x": 0.515,
+          "y": 0.4,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-yellow.webp",
+          "x": 0.09,
+          "y": 0.8,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-purple.webp",
+          "x": 0.15,
+          "y": 0.81,
+          "w": 0.08,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-tan.webp",
+          "x": 0.2,
+          "y": 0.82,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-blue.webp",
+          "x": 0.28,
+          "y": 0.84,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-green.webp",
+          "x": 0.35,
+          "y": 0.86,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-greenboy.webp",
+          "x": 0.44,
+          "y": 0.86,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-pink.webp",
+          "x": 0.58,
+          "y": 0.87,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-5-listener-oldman.webp",
+          "x": 0.88,
+          "y": 0.83,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-35/cut-6-oldwoman.webp",
+          "x": 0.105,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-woman-pink.webp",
+          "x": 0.205,
+          "y": 0.56,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-girl-cream.webp",
+          "x": 0.255,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-green.webp",
+          "x": 0.325,
+          "y": 0.49,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-girl-pool.webp",
+          "x": 0.475,
+          "y": 0.59,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-pouring.webp",
+          "x": 0.615,
+          "y": 0.48,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-woman-bread.webp",
+          "x": 0.775,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-man-yellow.webp",
+          "x": 0.895,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-35/cut-6-table.webp",
+          "x": 0.75,
+          "y": 0.8,
+          "w": 0.36,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "36": {
@@ -2323,21 +14583,401 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-36/scene-1.webp",
-      "../assets/images/story-36/scene-2.webp",
-      "../assets/images/story-36/scene-3.webp",
-      "../assets/images/story-36/scene-4.webp",
-      "../assets/images/story-36/scene-5.webp",
-      "../assets/images/story-36/scene-6.webp",
-      "../assets/images/story-36/scene-7.webp"
+      "../assets/images/story-36/bg-1.webp",
+      "../assets/images/story-36/bg-2.webp",
+      "../assets/images/story-36/bg-3.webp",
+      "../assets/images/story-36/bg-4.webp",
+      "../assets/images/story-36/bg-5.webp",
+      "../assets/images/story-36/bg-6.webp",
+      "../assets/images/story-36/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-36/scene-1.webp",
-      "../assets/images/story-36/scene-2.webp",
-      "../assets/images/story-36/scene-3.webp",
-      "../assets/images/story-36/scene-4.webp",
-      "../assets/images/story-36/scene-6.webp",
-      "../assets/images/story-36/scene-7.webp"
+      "../assets/images/story-36/bg-1.webp",
+      "../assets/images/story-36/bg-2.webp",
+      "../assets/images/story-36/bg-3.webp",
+      "../assets/images/story-36/bg-4.webp",
+      "../assets/images/story-36/bg-6.webp",
+      "../assets/images/story-36/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-36/cut-1-peter.webp",
+          "x": 0.39,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-1-john.webp",
+          "x": 0.55,
+          "y": 0.53,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-2-lame-man.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-mat.webp",
+          "x": 0.27,
+          "y": 0.86,
+          "w": 0.52,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-friend1.webp",
+          "x": 0.66,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-friend2.webp",
+          "x": 0.8,
+          "y": 0.5,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-3-peter.webp",
+          "x": 0.25,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-john.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-lame-man.webp",
+          "x": 0.55,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-mat.webp",
+          "x": 0.52,
+          "y": 0.9,
+          "w": 0.37,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-4-peter.webp",
+          "x": 0.29,
+          "y": 0.53,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-john.webp",
+          "x": 0.56,
+          "y": 0.47,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-lame-man.webp",
+          "x": 0.75,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-mat.webp",
+          "x": 0.76,
+          "y": 0.91,
+          "w": 0.42,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-5-peter.webp",
+          "x": 0.24,
+          "y": 0.55,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-5-healed-man.webp",
+          "x": 0.55,
+          "y": 0.48,
+          "w": 0.28,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-36/cut-5-john.webp",
+          "x": 0.81,
+          "y": 0.57,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-5-mat.webp",
+          "x": 0.55,
+          "y": 0.9,
+          "w": 0.38,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-6-peter.webp",
+          "x": 0.22,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-john.webp",
+          "x": 0.38,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-healed-man.webp",
+          "x": 0.59,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-crowd.webp",
+          "x": 0.83,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-7-peter.webp",
+          "x": 0.32,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-healed-man.webp",
+          "x": 0.56,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-leader1.webp",
+          "x": 0.73,
+          "y": 0.49,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-leader2.webp",
+          "x": 0.84,
+          "y": 0.51,
+          "w": 0.16,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-john.webp",
+          "x": 0.94,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-36/cut-1-peter.webp",
+          "x": 0.39,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-1-john.webp",
+          "x": 0.55,
+          "y": 0.53,
+          "w": 0.17,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-2-lame-man.webp",
+          "x": 0.3,
+          "y": 0.6,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-mat.webp",
+          "x": 0.27,
+          "y": 0.86,
+          "w": 0.52,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-friend1.webp",
+          "x": 0.66,
+          "y": 0.5,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-2-friend2.webp",
+          "x": 0.8,
+          "y": 0.5,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-3-peter.webp",
+          "x": 0.25,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-john.webp",
+          "x": 0.8,
+          "y": 0.55,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-lame-man.webp",
+          "x": 0.55,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-3-mat.webp",
+          "x": 0.52,
+          "y": 0.9,
+          "w": 0.37,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-4-peter.webp",
+          "x": 0.29,
+          "y": 0.53,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-john.webp",
+          "x": 0.56,
+          "y": 0.47,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-lame-man.webp",
+          "x": 0.75,
+          "y": 0.68,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-4-mat.webp",
+          "x": 0.76,
+          "y": 0.91,
+          "w": 0.42,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-6-peter.webp",
+          "x": 0.22,
+          "y": 0.55,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-john.webp",
+          "x": 0.38,
+          "y": 0.55,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-healed-man.webp",
+          "x": 0.59,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-36/cut-6-crowd.webp",
+          "x": 0.83,
+          "y": 0.62,
+          "w": 0.3,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-36/cut-7-peter.webp",
+          "x": 0.32,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-healed-man.webp",
+          "x": 0.56,
+          "y": 0.6,
+          "w": 0.2,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-leader1.webp",
+          "x": 0.73,
+          "y": 0.49,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-leader2.webp",
+          "x": 0.84,
+          "y": 0.51,
+          "w": 0.16,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-36/cut-7-john.webp",
+          "x": 0.94,
+          "y": 0.57,
+          "w": 0.11,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "37": {
@@ -2397,22 +15037,369 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-37/scene-1.webp",
-      "../assets/images/story-37/scene-2.webp",
-      "../assets/images/story-37/scene-3.webp",
-      "../assets/images/story-37/scene-4.webp",
-      "../assets/images/story-37/scene-5.webp",
-      "../assets/images/story-37/scene-6.webp",
-      "../assets/images/story-37/scene-7.webp",
-      "../assets/images/story-37/scene-8.webp"
+      "../assets/images/story-37/bg-1.webp",
+      "../assets/images/story-37/bg-2.webp",
+      "../assets/images/story-37/bg-3.webp",
+      "../assets/images/story-37/bg-4.webp",
+      "../assets/images/story-37/bg-5.webp",
+      "../assets/images/story-37/bg-6.webp",
+      "../assets/images/story-37/bg-7.webp",
+      "../assets/images/story-37/bg-8.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-37/scene-1.webp",
-      "../assets/images/story-37/scene-3.webp",
-      "../assets/images/story-37/scene-4.webp",
-      "../assets/images/story-37/scene-5.webp",
-      "../assets/images/story-37/scene-6.webp",
-      "../assets/images/story-37/scene-7.webp"
+      "../assets/images/story-37/bg-1.webp",
+      "../assets/images/story-37/bg-3.webp",
+      "../assets/images/story-37/bg-4.webp",
+      "../assets/images/story-37/bg-5.webp",
+      "../assets/images/story-37/bg-6.webp",
+      "../assets/images/story-37/bg-7.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-37/cut-1-saul.webp",
+          "x": 0.31,
+          "y": 0.56,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-woman1.webp",
+          "x": 0.59,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-girl.webp",
+          "x": 0.71,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-woman2.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-2-saul.webp",
+          "x": 0.3,
+          "y": 0.58,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-2-priest.webp",
+          "x": 0.76,
+          "y": 0.55,
+          "w": 0.25,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-3-saul.webp",
+          "x": 0.33,
+          "y": 0.74,
+          "w": 0.42,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend1.webp",
+          "x": 0.63,
+          "y": 0.57,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend2.webp",
+          "x": 0.73,
+          "y": 0.56,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend3.webp",
+          "x": 0.85,
+          "y": 0.57,
+          "w": 0.17,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-4-saul.webp",
+          "x": 0.68,
+          "y": 0.65,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend1.webp",
+          "x": 0.16,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend2.webp",
+          "x": 0.25,
+          "y": 0.6,
+          "w": 0.1,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend3.webp",
+          "x": 0.33,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-5-friend1.webp",
+          "x": 0.26,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-5-saul.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-5-friend2.webp",
+          "x": 0.71,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-6-ananias.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-6-lamp.webp",
+          "x": 0.15,
+          "y": 0.32,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-7-ananias.webp",
+          "x": 0.36,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-7-saul.webp",
+          "x": 0.61,
+          "y": 0.64,
+          "w": 0.25,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-7-bench.webp",
+          "x": 0.68,
+          "y": 0.85,
+          "w": 0.5,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-8-paul.webp",
+          "x": 0.3,
+          "y": 0.54,
+          "w": 0.33,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-8-crowd.webp",
+          "x": 0.76,
+          "y": 0.49,
+          "w": 0.44,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-8-pool.webp",
+          "x": 0.71,
+          "y": 0.85,
+          "w": 0.58,
+          "action": "pop"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-37/cut-1-saul.webp",
+          "x": 0.31,
+          "y": 0.56,
+          "w": 0.36,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-woman1.webp",
+          "x": 0.59,
+          "y": 0.6,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-girl.webp",
+          "x": 0.71,
+          "y": 0.65,
+          "w": 0.17,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-1-woman2.webp",
+          "x": 0.84,
+          "y": 0.58,
+          "w": 0.14,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-3-saul.webp",
+          "x": 0.33,
+          "y": 0.74,
+          "w": 0.42,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend1.webp",
+          "x": 0.63,
+          "y": 0.57,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend2.webp",
+          "x": 0.73,
+          "y": 0.56,
+          "w": 0.15,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-3-friend3.webp",
+          "x": 0.85,
+          "y": 0.57,
+          "w": 0.17,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-4-saul.webp",
+          "x": 0.68,
+          "y": 0.65,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend1.webp",
+          "x": 0.16,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend2.webp",
+          "x": 0.25,
+          "y": 0.6,
+          "w": 0.1,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-37/cut-4-friend3.webp",
+          "x": 0.33,
+          "y": 0.6,
+          "w": 0.09,
+          "action": "startle"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-5-friend1.webp",
+          "x": 0.26,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-5-saul.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.22,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-5-friend2.webp",
+          "x": 0.71,
+          "y": 0.6,
+          "w": 0.24,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-6-ananias.webp",
+          "x": 0.5,
+          "y": 0.58,
+          "w": 0.32,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-6-lamp.webp",
+          "x": 0.15,
+          "y": 0.32,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-37/cut-7-ananias.webp",
+          "x": 0.36,
+          "y": 0.52,
+          "w": 0.27,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-37/cut-7-saul.webp",
+          "x": 0.61,
+          "y": 0.64,
+          "w": 0.25,
+          "action": "leap"
+        },
+        {
+          "src": "../assets/images/story-37/cut-7-bench.webp",
+          "x": 0.68,
+          "y": 0.85,
+          "w": 0.5,
+          "action": "pop"
+        }
+      ]
     ]
   },
   "38": {
@@ -2471,21 +15458,471 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-38/scene-1.webp",
-      "../assets/images/story-38/scene-2.webp",
-      "../assets/images/story-38/scene-3.webp",
-      "../assets/images/story-38/scene-4.webp",
-      "../assets/images/story-38/scene-5.webp",
-      "../assets/images/story-38/scene-6.webp",
-      "../assets/images/story-38/scene-7.webp"
+      "../assets/images/story-38/bg-1.webp",
+      "../assets/images/story-38/bg-2.webp",
+      "../assets/images/story-38/bg-3.webp",
+      "../assets/images/story-38/bg-4.webp",
+      "../assets/images/story-38/bg-5.webp",
+      "../assets/images/story-38/bg-6.webp",
+      "../assets/images/story-38/bg-7.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-38/scene-1.webp",
-      "../assets/images/story-38/scene-2.webp",
-      "../assets/images/story-38/scene-3.webp",
-      "../assets/images/story-38/scene-4.webp",
-      "../assets/images/story-38/scene-5.webp",
-      "../assets/images/story-38/scene-6.webp"
+      "../assets/images/story-38/bg-1.webp",
+      "../assets/images/story-38/bg-2.webp",
+      "../assets/images/story-38/bg-3.webp",
+      "../assets/images/story-38/bg-4.webp",
+      "../assets/images/story-38/bg-5.webp",
+      "../assets/images/story-38/bg-6.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-38/cut-1-cornelius.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-wife.webp",
+          "x": 0.54,
+          "y": 0.58,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-girl.webp",
+          "x": 0.63,
+          "y": 0.67,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-boy.webp",
+          "x": 0.75,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-basket.webp",
+          "x": 0.135,
+          "y": 0.87,
+          "w": 0.16,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-2-angel.webp",
+          "x": 0.69,
+          "y": 0.43,
+          "w": 0.49,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-38/cut-2-cornelius.webp",
+          "x": 0.28,
+          "y": 0.66,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-3-peter.webp",
+          "x": 0.44,
+          "y": 0.69,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-3-sheet.webp",
+          "x": 0.61,
+          "y": 0.17,
+          "w": 0.58,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-38/cut-3-bird.webp",
+          "x": 0.8,
+          "y": 0.76,
+          "w": 0.05,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-4-peter.webp",
+          "x": 0.74,
+          "y": 0.63,
+          "w": 0.21,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-38/cut-4-sheet.webp",
+          "x": 0.38,
+          "y": 0.32,
+          "w": 0.52,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-5-peter.webp",
+          "x": 0.26,
+          "y": 0.48,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-soldier.webp",
+          "x": 0.6,
+          "y": 0.6,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-man1.webp",
+          "x": 0.72,
+          "y": 0.63,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-man2.webp",
+          "x": 0.87,
+          "y": 0.66,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-6-peter.webp",
+          "x": 0.22,
+          "y": 0.54,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-oldwoman.webp",
+          "x": 0.42,
+          "y": 0.48,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-man.webp",
+          "x": 0.56,
+          "y": 0.41,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-woman-purple.webp",
+          "x": 0.69,
+          "y": 0.44,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-girl-green.webp",
+          "x": 0.8,
+          "y": 0.44,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-girl-yellow.webp",
+          "x": 0.36,
+          "y": 0.67,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-boy.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-cornelius.webp",
+          "x": 0.6,
+          "y": 0.66,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-woman-yellow.webp",
+          "x": 0.78,
+          "y": 0.71,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-oldman.webp",
+          "x": 0.91,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-7-peter.webp",
+          "x": 0.26,
+          "y": 0.5,
+          "w": 0.2,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-cornelius.webp",
+          "x": 0.5,
+          "y": 0.68,
+          "w": 0.18,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-girl.webp",
+          "x": 0.62,
+          "y": 0.54,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-woman.webp",
+          "x": 0.73,
+          "y": 0.48,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-oldman.webp",
+          "x": 0.85,
+          "y": 0.45,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-girl2.webp",
+          "x": 0.95,
+          "y": 0.49,
+          "w": 0.1,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-boy.webp",
+          "x": 0.79,
+          "y": 0.57,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-7-boy2.webp",
+          "x": 0.88,
+          "y": 0.61,
+          "w": 0.1,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-38/cut-1-cornelius.webp",
+          "x": 0.33,
+          "y": 0.55,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-wife.webp",
+          "x": 0.54,
+          "y": 0.58,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-girl.webp",
+          "x": 0.63,
+          "y": 0.67,
+          "w": 0.12,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-boy.webp",
+          "x": 0.75,
+          "y": 0.7,
+          "w": 0.13,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-1-basket.webp",
+          "x": 0.135,
+          "y": 0.87,
+          "w": 0.16,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-2-angel.webp",
+          "x": 0.69,
+          "y": 0.43,
+          "w": 0.49,
+          "action": "trumpet"
+        },
+        {
+          "src": "../assets/images/story-38/cut-2-cornelius.webp",
+          "x": 0.28,
+          "y": 0.66,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-3-peter.webp",
+          "x": 0.44,
+          "y": 0.69,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-3-sheet.webp",
+          "x": 0.61,
+          "y": 0.17,
+          "w": 0.58,
+          "action": "pop"
+        },
+        {
+          "src": "../assets/images/story-38/cut-3-bird.webp",
+          "x": 0.8,
+          "y": 0.76,
+          "w": 0.05,
+          "action": "fly"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-4-peter.webp",
+          "x": 0.74,
+          "y": 0.63,
+          "w": 0.21,
+          "action": "startle"
+        },
+        {
+          "src": "../assets/images/story-38/cut-4-sheet.webp",
+          "x": 0.38,
+          "y": 0.32,
+          "w": 0.52,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-5-peter.webp",
+          "x": 0.26,
+          "y": 0.48,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-soldier.webp",
+          "x": 0.6,
+          "y": 0.6,
+          "w": 0.17,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-man1.webp",
+          "x": 0.72,
+          "y": 0.63,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-5-man2.webp",
+          "x": 0.87,
+          "y": 0.66,
+          "w": 0.18,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-38/cut-6-peter.webp",
+          "x": 0.22,
+          "y": 0.54,
+          "w": 0.25,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-oldwoman.webp",
+          "x": 0.42,
+          "y": 0.48,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-man.webp",
+          "x": 0.56,
+          "y": 0.41,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-woman-purple.webp",
+          "x": 0.69,
+          "y": 0.44,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-girl-green.webp",
+          "x": 0.8,
+          "y": 0.44,
+          "w": 0.09,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-girl-yellow.webp",
+          "x": 0.36,
+          "y": 0.67,
+          "w": 0.15,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-boy.webp",
+          "x": 0.48,
+          "y": 0.7,
+          "w": 0.11,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-cornelius.webp",
+          "x": 0.6,
+          "y": 0.66,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-woman-yellow.webp",
+          "x": 0.78,
+          "y": 0.71,
+          "w": 0.19,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-38/cut-6-oldman.webp",
+          "x": 0.91,
+          "y": 0.68,
+          "w": 0.15,
+          "action": "wave"
+        }
+      ]
     ]
   },
   "39": {
@@ -2546,23 +15983,198 @@ const STORIES_DATA = {
       }
     ],
     "scenes": [
-      "../assets/images/story-39/scene-1.webp",
-      "../assets/images/story-39/scene-2.webp",
-      "../assets/images/story-39/scene-3.webp",
-      "../assets/images/story-39/scene-4.webp",
-      "../assets/images/story-39/scene-5.webp",
-      "../assets/images/story-39/scene-6.webp",
-      "../assets/images/story-39/scene-7.webp",
-      "../assets/images/story-39/scene-8.webp"
+      "../assets/images/story-39/bg-1.webp",
+      "../assets/images/story-39/bg-2.webp",
+      "../assets/images/story-39/bg-3.webp",
+      "../assets/images/story-39/bg-4.webp",
+      "../assets/images/story-39/bg-5.webp",
+      "../assets/images/story-39/bg-6.webp",
+      "../assets/images/story-39/bg-7.webp",
+      "../assets/images/story-39/bg-8.webp"
     ],
     "scenesEl": [
-      "../assets/images/story-39/scene-1.webp",
-      "../assets/images/story-39/scene-2.webp",
-      "../assets/images/story-39/scene-3.webp",
-      "../assets/images/story-39/scene-4.webp",
-      "../assets/images/story-39/scene-5.webp",
-      "../assets/images/story-39/scene-7.webp",
-      "../assets/images/story-39/scene-8.webp"
+      "../assets/images/story-39/bg-1.webp",
+      "../assets/images/story-39/bg-2.webp",
+      "../assets/images/story-39/bg-3.webp",
+      "../assets/images/story-39/bg-4.webp",
+      "../assets/images/story-39/bg-5.webp",
+      "../assets/images/story-39/bg-7.webp",
+      "../assets/images/story-39/bg-8.webp"
+    ],
+    "cutouts": [
+      [
+        {
+          "src": "../assets/images/story-39/cut-1-john.webp",
+          "x": 0.77,
+          "y": 0.53,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-1-lamp.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "src": "../assets/images/story-39/cut-4-oldman-child.webp",
+          "x": 0.24,
+          "y": 0.69,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-4-boys.webp",
+          "x": 0.62,
+          "y": 0.76,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-4-woman-girl.webp",
+          "x": 0.86,
+          "y": 0.71,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [],
+      [
+        {
+          "src": "../assets/images/story-39/cut-6-tree.webp",
+          "x": 0.4,
+          "y": 0.4,
+          "w": 0.8,
+          "action": "pop"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-39/cut-7-group-farleft.webp",
+          "x": 0.16,
+          "y": 0.71,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-left.webp",
+          "x": 0.32,
+          "y": 0.8,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-centre.webp",
+          "x": 0.51,
+          "y": 0.71,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-right.webp",
+          "x": 0.74,
+          "y": 0.78,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-39/cut-8-john.webp",
+          "x": 0.3,
+          "y": 0.5,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ]
+    ],
+    "cutoutsEl": [
+      [
+        {
+          "src": "../assets/images/story-39/cut-1-john.webp",
+          "x": 0.77,
+          "y": 0.53,
+          "w": 0.38,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-1-lamp.webp",
+          "x": 0.2,
+          "y": 0.6,
+          "w": 0.07,
+          "action": "pop"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "src": "../assets/images/story-39/cut-4-oldman-child.webp",
+          "x": 0.24,
+          "y": 0.69,
+          "w": 0.34,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-4-boys.webp",
+          "x": 0.62,
+          "y": 0.76,
+          "w": 0.23,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-4-woman-girl.webp",
+          "x": 0.86,
+          "y": 0.71,
+          "w": 0.26,
+          "action": "wave"
+        }
+      ],
+      [],
+      [
+        {
+          "src": "../assets/images/story-39/cut-7-group-farleft.webp",
+          "x": 0.16,
+          "y": 0.71,
+          "w": 0.07,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-left.webp",
+          "x": 0.32,
+          "y": 0.8,
+          "w": 0.24,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-centre.webp",
+          "x": 0.51,
+          "y": 0.71,
+          "w": 0.14,
+          "action": "wave"
+        },
+        {
+          "src": "../assets/images/story-39/cut-7-group-right.webp",
+          "x": 0.74,
+          "y": 0.78,
+          "w": 0.28,
+          "action": "wave"
+        }
+      ],
+      [
+        {
+          "src": "../assets/images/story-39/cut-8-john.webp",
+          "x": 0.3,
+          "y": 0.5,
+          "w": 0.36,
+          "action": "wave"
+        }
+      ]
     ]
   }
 };

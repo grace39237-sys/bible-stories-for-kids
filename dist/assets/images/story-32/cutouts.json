@@ -1,0 +1,191 @@
+{
+  "bg-1.webp": [
+    {
+      "action": "startle",
+      "src": "cut-1-leader-brown.webp",
+      "w": 0.11,
+      "x": 0.06,
+      "y": 0.51
+    },
+    {
+      "action": "startle",
+      "src": "cut-1-leader-green.webp",
+      "w": 0.12,
+      "x": 0.17,
+      "y": 0.5
+    },
+    {
+      "action": "startle",
+      "src": "cut-1-chief.webp",
+      "w": 0.31,
+      "x": 0.345,
+      "y": 0.56
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-jesus.webp",
+      "w": 0.15,
+      "x": 0.55,
+      "y": 0.52
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-pilate.webp",
+      "w": 0.25,
+      "x": 0.8,
+      "y": 0.56
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "action": "wave",
+      "src": "cut-2-jesus.webp",
+      "w": 0.1,
+      "x": 0.56,
+      "y": 0.32
+    },
+    {
+      "action": "wave",
+      "src": "cut-2-pilate.webp",
+      "w": 0.13,
+      "x": 0.68,
+      "y": 0.31
+    },
+    {
+      "action": "startle",
+      "src": "cut-2-crowd-left.webp",
+      "w": 0.35,
+      "x": 0.18,
+      "y": 0.75
+    },
+    {
+      "action": "startle",
+      "src": "cut-2-crowd-right.webp",
+      "w": 0.28,
+      "x": 0.84,
+      "y": 0.79
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "action": "wave",
+      "src": "cut-3-friends.webp",
+      "w": 0.09,
+      "x": 0.61,
+      "y": 0.84
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "action": "wave",
+      "src": "cut-4-burial.webp",
+      "w": 0.22,
+      "x": 0.32,
+      "y": 0.65
+    },
+    {
+      "action": "wave",
+      "src": "cut-4-rolling.webp",
+      "w": 0.24,
+      "x": 0.62,
+      "y": 0.73
+    },
+    {
+      "action": "wave",
+      "src": "cut-4-woman-green.webp",
+      "w": 0.065,
+      "x": 0.8,
+      "y": 0.68
+    },
+    {
+      "action": "wave",
+      "src": "cut-4-woman-blue.webp",
+      "w": 0.07,
+      "x": 0.85,
+      "y": 0.68
+    },
+    {
+      "action": "wave",
+      "src": "cut-4-woman-cream.webp",
+      "w": 0.065,
+      "x": 0.9,
+      "y": 0.69
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "action": "wave",
+      "src": "cut-5-woman-green.webp",
+      "w": 0.15,
+      "x": 0.28,
+      "y": 0.65
+    },
+    {
+      "action": "wave",
+      "src": "cut-5-woman-blue.webp",
+      "w": 0.15,
+      "x": 0.41,
+      "y": 0.64
+    },
+    {
+      "action": "wave",
+      "src": "cut-5-woman-tan.webp",
+      "w": 0.13,
+      "x": 0.52,
+      "y": 0.63
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "action": "startle",
+      "src": "cut-6-woman-green.webp",
+      "w": 0.13,
+      "x": 0.16,
+      "y": 0.6
+    },
+    {
+      "action": "startle",
+      "src": "cut-6-woman-blue.webp",
+      "w": 0.15,
+      "x": 0.3,
+      "y": 0.59
+    },
+    {
+      "action": "startle",
+      "src": "cut-6-woman-teal.webp",
+      "w": 0.13,
+      "x": 0.42,
+      "y": 0.6
+    },
+    {
+      "action": "pop",
+      "src": "cut-6-stone.webp",
+      "w": 0.15,
+      "x": 0.87,
+      "y": 0.71
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "action": "leap",
+      "src": "cut-7-woman-blue.webp",
+      "w": 0.24,
+      "x": 0.29,
+      "y": 0.62
+    },
+    {
+      "action": "leap",
+      "src": "cut-7-woman-green1.webp",
+      "w": 0.22,
+      "x": 0.47,
+      "y": 0.6
+    },
+    {
+      "action": "leap",
+      "src": "cut-7-woman-green2.webp",
+      "w": 0.22,
+      "x": 0.66,
+      "y": 0.59
+    }
+  ]
+}

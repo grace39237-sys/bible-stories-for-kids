@@ -1,0 +1,212 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-crowd-left.webp",
+      "x": 0.11,
+      "y": 0.62,
+      "w": 0.3,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-crowd-right.webp",
+      "x": 0.7,
+      "y": 0.58,
+      "w": 0.55,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-leaders.webp",
+      "x": 0.89,
+      "y": 0.4,
+      "w": 0.22,
+      "action": "startle"
+    },
+    {
+      "src": "cut-1-jesus.webp",
+      "x": 0.35,
+      "y": 0.57,
+      "w": 0.22,
+      "action": "wave"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-judas.webp",
+      "x": 0.27,
+      "y": 0.54,
+      "w": 0.19,
+      "action": "startle"
+    },
+    {
+      "src": "cut-2-chief.webp",
+      "x": 0.56,
+      "y": 0.52,
+      "w": 0.27,
+      "action": "startle"
+    },
+    {
+      "src": "cut-2-leader-green.webp",
+      "x": 0.72,
+      "y": 0.47,
+      "w": 0.14,
+      "action": "startle"
+    },
+    {
+      "src": "cut-2-leader-blue.webp",
+      "x": 0.85,
+      "y": 0.48,
+      "w": 0.15,
+      "action": "startle"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-disciples-left.webp",
+      "x": 0.2,
+      "y": 0.6,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-disciples-right.webp",
+      "x": 0.8,
+      "y": 0.6,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-table.webp",
+      "x": 0.5,
+      "y": 0.76,
+      "w": 0.78,
+      "action": "pop"
+    },
+    {
+      "src": "cut-3-jesus.webp",
+      "x": 0.5,
+      "y": 0.5,
+      "w": 0.16,
+      "action": "wave"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-disciples-left.webp",
+      "x": 0.2,
+      "y": 0.56,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-disciples-right.webp",
+      "x": 0.8,
+      "y": 0.58,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-table.webp",
+      "x": 0.5,
+      "y": 0.74,
+      "w": 0.8,
+      "action": "pop"
+    },
+    {
+      "src": "cut-4-jesus.webp",
+      "x": 0.5,
+      "y": 0.48,
+      "w": 0.18,
+      "action": "wave"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-disciples-left.webp",
+      "x": 0.2,
+      "y": 0.56,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-disciples-right.webp",
+      "x": 0.8,
+      "y": 0.58,
+      "w": 0.38,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-table.webp",
+      "x": 0.5,
+      "y": 0.75,
+      "w": 0.78,
+      "action": "pop"
+    },
+    {
+      "src": "cut-5-jesus.webp",
+      "x": 0.5,
+      "y": 0.47,
+      "w": 0.18,
+      "action": "wave"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-table.webp",
+      "x": 0.4,
+      "y": 0.84,
+      "w": 0.72,
+      "action": "pop"
+    },
+    {
+      "src": "cut-6-disciple-left1.webp",
+      "x": 0.1,
+      "y": 0.58,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-6-disciple-left2.webp",
+      "x": 0.24,
+      "y": 0.56,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-6-jesus.webp",
+      "x": 0.42,
+      "y": 0.53,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-6-disciple-right.webp",
+      "x": 0.59,
+      "y": 0.56,
+      "w": 0.24,
+      "action": "startle"
+    },
+    {
+      "src": "cut-6-judas.webp",
+      "x": 0.86,
+      "y": 0.56,
+      "w": 0.15,
+      "action": "hide"
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "src": "cut-7-sleepers.webp",
+      "x": 0.27,
+      "y": 0.69,
+      "w": 0.48,
+      "action": "wake"
+    },
+    {
+      "src": "cut-7-jesus.webp",
+      "x": 0.61,
+      "y": 0.64,
+      "w": 0.24,
+      "action": "wave"
+    }
+  ]
+}

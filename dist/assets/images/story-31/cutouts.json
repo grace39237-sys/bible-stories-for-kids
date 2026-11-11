@@ -1,0 +1,184 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-table.webp",
+      "x": 0.45,
+      "y": 0.82,
+      "w": 0.9,
+      "action": "pop"
+    },
+    {
+      "src": "cut-1-disciple-green.webp",
+      "x": 0.11,
+      "y": 0.6,
+      "w": 0.26,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-jesus.webp",
+      "x": 0.32,
+      "y": 0.58,
+      "w": 0.28,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-peter.webp",
+      "x": 0.59,
+      "y": 0.52,
+      "w": 0.2,
+      "action": "startle"
+    },
+    {
+      "src": "cut-1-disciple-blue.webp",
+      "x": 0.77,
+      "y": 0.6,
+      "w": 0.26,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-disciple-brown.webp",
+      "x": 0.91,
+      "y": 0.62,
+      "w": 0.26,
+      "action": "wave"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-rooster.webp",
+      "x": 0.45,
+      "y": 0.85,
+      "w": 0.17,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-2-lantern.webp",
+      "x": 0.92,
+      "y": 0.58,
+      "w": 0.1,
+      "action": "pop"
+    },
+    {
+      "src": "cut-2-jesus.webp",
+      "x": 0.31,
+      "y": 0.5,
+      "w": 0.25,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-peter.webp",
+      "x": 0.71,
+      "y": 0.52,
+      "w": 0.27,
+      "action": "startle"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-sleepers-left.webp",
+      "x": 0.21,
+      "y": 0.7,
+      "w": 0.34,
+      "action": "wake"
+    },
+    {
+      "src": "cut-3-sleeper-right.webp",
+      "x": 0.81,
+      "y": 0.63,
+      "w": 0.22,
+      "action": "wake"
+    },
+    {
+      "src": "cut-3-jesus.webp",
+      "x": 0.59,
+      "y": 0.62,
+      "w": 0.25,
+      "action": "wave"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-guards-left.webp",
+      "x": 0.18,
+      "y": 0.5,
+      "w": 0.3,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-guards-right.webp",
+      "x": 0.82,
+      "y": 0.52,
+      "w": 0.36,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-judas-jesus.webp",
+      "x": 0.47,
+      "y": 0.62,
+      "w": 0.42,
+      "action": "startle"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-fire.webp",
+      "x": 0.2,
+      "y": 0.68,
+      "w": 0.18,
+      "action": "pop"
+    },
+    {
+      "src": "cut-5-watchers.webp",
+      "x": 0.11,
+      "y": 0.5,
+      "w": 0.2,
+      "action": "startle"
+    },
+    {
+      "src": "cut-5-girl.webp",
+      "x": 0.4,
+      "y": 0.6,
+      "w": 0.23,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-peter.webp",
+      "x": 0.76,
+      "y": 0.56,
+      "w": 0.32,
+      "action": "startle"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-rooster.webp",
+      "x": 0.79,
+      "y": 0.42,
+      "w": 0.16,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-6-peter.webp",
+      "x": 0.36,
+      "y": 0.58,
+      "w": 0.24,
+      "action": "startle"
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "src": "cut-7-guards.webp",
+      "x": 0.46,
+      "y": 0.67,
+      "w": 0.2,
+      "action": "startle"
+    },
+    {
+      "src": "cut-7-jesus.webp",
+      "x": 0.29,
+      "y": 0.67,
+      "w": 0.17,
+      "action": "wave"
+    }
+  ]
+}

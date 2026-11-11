@@ -1,0 +1,156 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-moses.webp",
+      "x": 0.13,
+      "y": 0.55,
+      "w": 0.15,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-aaron.webp",
+      "x": 0.24,
+      "y": 0.55,
+      "w": 0.13,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-woman.webp",
+      "x": 0.06,
+      "y": 0.55,
+      "w": 0.1,
+      "action": "wave"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-moses.webp",
+      "x": 0.43,
+      "y": 0.55,
+      "w": 0.15,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-2-fish.webp",
+      "x": 0.3,
+      "y": 0.35,
+      "w": 0.06,
+      "action": "leap"
+    },
+    {
+      "src": "cut-2-family.webp",
+      "x": 0.5,
+      "y": 0.7,
+      "w": 0.16,
+      "action": "wave"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-moses.webp",
+      "x": 0.79,
+      "y": 0.62,
+      "w": 0.16,
+      "action": "wave"
+    },
+    {
+      "src": "cut-3-boy.webp",
+      "x": 0.87,
+      "y": 0.66,
+      "w": 0.1,
+      "action": "leap"
+    },
+    {
+      "src": "cut-3-girl.webp",
+      "x": 0.7,
+      "y": 0.62,
+      "w": 0.11,
+      "action": "wave"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-miriam.webp",
+      "x": 0.24,
+      "y": 0.58,
+      "w": 0.15,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-4-girl1.webp",
+      "x": 0.12,
+      "y": 0.58,
+      "w": 0.08,
+      "action": "leap"
+    },
+    {
+      "src": "cut-4-girl2.webp",
+      "x": 0.38,
+      "y": 0.58,
+      "w": 0.09,
+      "action": "leap"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-moses.webp",
+      "x": 0.68,
+      "y": 0.55,
+      "w": 0.18,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-mother.webp",
+      "x": 0.42,
+      "y": 0.6,
+      "w": 0.15,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-boy.webp",
+      "x": 0.33,
+      "y": 0.62,
+      "w": 0.08,
+      "action": "leap"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-moses.webp",
+      "x": 0.68,
+      "y": 0.45,
+      "w": 0.17,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-6-donkey.webp",
+      "x": 0.9,
+      "y": 0.58,
+      "w": 0.1,
+      "action": "wake"
+    },
+    {
+      "src": "cut-6-sheep.webp",
+      "x": 0.9,
+      "y": 0.7,
+      "w": 0.09,
+      "action": "wake"
+    },
+    {
+      "src": "cut-6-child.webp",
+      "x": 0.8,
+      "y": 0.62,
+      "w": 0.09,
+      "action": "wave"
+    }
+  ],
+  "bg-7.webp": [
+    {
+      "src": "cut-7-moses.webp",
+      "x": 0.19,
+      "y": 0.5,
+      "w": 0.14,
+      "action": "wave"
+    }
+  ]
+}

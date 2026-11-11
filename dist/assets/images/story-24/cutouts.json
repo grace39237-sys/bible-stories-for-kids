@@ -1,0 +1,217 @@
+{
+  "bg-1.webp": [
+    {
+      "action": "wave",
+      "src": "cut-1-jesus.webp",
+      "w": 0.2,
+      "x": 0.52,
+      "y": 0.59
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-oldman.webp",
+      "w": 0.13,
+      "x": 0.09,
+      "y": 0.77
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-woman-yellow.webp",
+      "w": 0.12,
+      "x": 0.31,
+      "y": 0.63
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-woman-doorway.webp",
+      "w": 0.1,
+      "x": 0.83,
+      "y": 0.57
+    },
+    {
+      "action": "wave",
+      "src": "cut-1-man-brown.webp",
+      "w": 0.13,
+      "x": 0.87,
+      "y": 0.79
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "action": "wave",
+      "src": "cut-2-friend-grey.webp",
+      "w": 0.16,
+      "x": 0.19,
+      "y": 0.7
+    },
+    {
+      "action": "wave",
+      "src": "cut-2-friend-yellow.webp",
+      "w": 0.16,
+      "x": 0.41,
+      "y": 0.66
+    },
+    {
+      "action": "wave",
+      "src": "cut-2-friend-brown.webp",
+      "w": 0.16,
+      "x": 0.61,
+      "y": 0.6
+    },
+    {
+      "action": "wave",
+      "src": "cut-2-friend-green.webp",
+      "w": 0.17,
+      "x": 0.8,
+      "y": 0.65
+    },
+    {
+      "action": "wave",
+      "src": "cut-2-crowd-door.webp",
+      "w": 0.24,
+      "x": 0.49,
+      "y": 0.44
+    },
+    {
+      "action": "leap",
+      "src": "cut-2-man-mat.webp",
+      "w": 0.55,
+      "x": 0.55,
+      "y": 0.8
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "action": "leap",
+      "src": "cut-3-man-mat.webp",
+      "w": 0.5,
+      "x": 0.52,
+      "y": 0.83
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-friend-grey.webp",
+      "w": 0.16,
+      "x": 0.29,
+      "y": 0.34
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-friend-yellow.webp",
+      "w": 0.14,
+      "x": 0.44,
+      "y": 0.32
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-friend-brown.webp",
+      "w": 0.14,
+      "x": 0.61,
+      "y": 0.32
+    },
+    {
+      "action": "wave",
+      "src": "cut-3-friend-green.webp",
+      "w": 0.15,
+      "x": 0.73,
+      "y": 0.34
+    },
+    {
+      "action": "pop",
+      "src": "cut-3-tiles.webp",
+      "w": 0.14,
+      "x": 0.07,
+      "y": 0.45
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "action": "wave",
+      "src": "cut-4-jesus.webp",
+      "w": 0.24,
+      "x": 0.67,
+      "y": 0.6
+    },
+    {
+      "action": "wake",
+      "src": "cut-4-man-mat.webp",
+      "w": 0.48,
+      "x": 0.33,
+      "y": 0.84
+    },
+    {
+      "action": "startle",
+      "src": "cut-4-pharisees.webp",
+      "w": 0.18,
+      "x": 0.88,
+      "y": 0.53
+    },
+    {
+      "action": "wave",
+      "src": "cut-4-woman-green.webp",
+      "w": 0.11,
+      "x": 0.13,
+      "y": 0.6
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "action": "wave",
+      "src": "cut-5-jesus.webp",
+      "w": 0.2,
+      "x": 0.36,
+      "y": 0.52
+    },
+    {
+      "action": "leap",
+      "src": "cut-5-man-mat.webp",
+      "w": 0.48,
+      "x": 0.62,
+      "y": 0.72
+    },
+    {
+      "action": "startle",
+      "src": "cut-5-pharisees.webp",
+      "w": 0.16,
+      "x": 0.88,
+      "y": 0.43
+    },
+    {
+      "action": "wave",
+      "src": "cut-5-woman-left.webp",
+      "w": 0.11,
+      "x": 0.06,
+      "y": 0.6
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "action": "leap",
+      "src": "cut-6-man-healed.webp",
+      "w": 0.26,
+      "x": 0.73,
+      "y": 0.59
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-jesus.webp",
+      "w": 0.14,
+      "x": 0.56,
+      "y": 0.57
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-friends.webp",
+      "w": 0.34,
+      "x": 0.3,
+      "y": 0.64
+    },
+    {
+      "action": "wave",
+      "src": "cut-6-crowd.webp",
+      "w": 0.14,
+      "x": 0.08,
+      "y": 0.59
+    }
+  ]
+}

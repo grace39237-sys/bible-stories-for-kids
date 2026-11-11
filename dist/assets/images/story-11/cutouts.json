@@ -1,0 +1,147 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-moses.webp",
+      "x": 0.13,
+      "y": 0.5,
+      "w": 0.17,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-joshua.webp",
+      "x": 0.27,
+      "y": 0.55,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-caleb.webp",
+      "x": 0.36,
+      "y": 0.55,
+      "w": 0.11,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-spy.webp",
+      "x": 0.48,
+      "y": 0.55,
+      "w": 0.09,
+      "action": "startle"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-joshua.webp",
+      "x": 0.38,
+      "y": 0.48,
+      "w": 0.17,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-donkey.webp",
+      "x": 0.47,
+      "y": 0.58,
+      "w": 0.12,
+      "action": "wake"
+    },
+    {
+      "src": "cut-2-family.webp",
+      "x": 0.58,
+      "y": 0.58,
+      "w": 0.14,
+      "action": "wave"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-spy1.webp",
+      "x": 0.68,
+      "y": 0.7,
+      "w": 0.11,
+      "action": "hide"
+    },
+    {
+      "src": "cut-3-spy2.webp",
+      "x": 0.76,
+      "y": 0.7,
+      "w": 0.11,
+      "action": "hide"
+    },
+    {
+      "src": "cut-3-rahab.webp",
+      "x": 0.84,
+      "y": 0.72,
+      "w": 0.15,
+      "action": "wave"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-priest.webp",
+      "x": 0.1,
+      "y": 0.78,
+      "w": 0.1,
+      "action": "wave"
+    },
+    {
+      "src": "cut-4-ark.webp",
+      "x": 0.21,
+      "y": 0.75,
+      "w": 0.28,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-4-priest.webp",
+      "x": 0.32,
+      "y": 0.8,
+      "w": 0.1,
+      "action": "wave"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-joshua.webp",
+      "x": 0.28,
+      "y": 0.72,
+      "w": 0.14,
+      "action": "wave"
+    },
+    {
+      "src": "cut-5-trumpeter.webp",
+      "x": 0.4,
+      "y": 0.72,
+      "w": 0.12,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-5-ark.webp",
+      "x": 0.68,
+      "y": 0.74,
+      "w": 0.2,
+      "action": "trumpet"
+    }
+  ],
+  "bg-6.webp": [
+    {
+      "src": "cut-6-joshua.webp",
+      "x": 0.18,
+      "y": 0.65,
+      "w": 0.15,
+      "action": "wave"
+    },
+    {
+      "src": "cut-6-trumpeter.webp",
+      "x": 0.42,
+      "y": 0.72,
+      "w": 0.12,
+      "action": "trumpet"
+    },
+    {
+      "src": "cut-6-crowd.webp",
+      "x": 0.88,
+      "y": 0.78,
+      "w": 0.18,
+      "action": "leap"
+    }
+  ]
+}

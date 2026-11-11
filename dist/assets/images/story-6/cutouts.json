@@ -1,0 +1,145 @@
+{
+  "bg-1.webp": [
+    {
+      "src": "cut-1-jacob.webp",
+      "x": 0.13,
+      "y": 0.55,
+      "w": 0.2,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-joseph.webp",
+      "x": 0.36,
+      "y": 0.58,
+      "w": 0.13,
+      "action": "wave"
+    },
+    {
+      "src": "cut-1-coat.webp",
+      "x": 0.28,
+      "y": 0.72,
+      "w": 0.13,
+      "action": "pop"
+    }
+  ],
+  "bg-2.webp": [
+    {
+      "src": "cut-2-joseph.webp",
+      "x": 0.42,
+      "y": 0.5,
+      "w": 0.18,
+      "action": "wave"
+    },
+    {
+      "src": "cut-2-sheep1.webp",
+      "x": 0.1,
+      "y": 0.62,
+      "w": 0.09,
+      "action": "leap"
+    },
+    {
+      "src": "cut-2-sheep2.webp",
+      "x": 0.66,
+      "y": 0.62,
+      "w": 0.3,
+      "action": "leap"
+    },
+    {
+      "src": "cut-2-brothers.webp",
+      "x": 0.55,
+      "y": 0.28,
+      "w": 0.09,
+      "action": "wave"
+    }
+  ],
+  "bg-3.webp": [
+    {
+      "src": "cut-3-joseph.webp",
+      "x": 0.3,
+      "y": 0.78,
+      "w": 0.36,
+      "action": "wake"
+    },
+    {
+      "src": "cut-3-sun.webp",
+      "x": 0.55,
+      "y": 0.18,
+      "w": 0.11,
+      "action": "pop"
+    },
+    {
+      "src": "cut-3-moon.webp",
+      "x": 0.82,
+      "y": 0.2,
+      "w": 0.09,
+      "action": "pop"
+    },
+    {
+      "src": "cut-3-stars.webp",
+      "x": 0.6,
+      "y": 0.4,
+      "w": 0.22,
+      "action": "pop"
+    },
+    {
+      "src": "cut-3-brothers.webp",
+      "x": 0.8,
+      "y": 0.55,
+      "w": 0.2,
+      "action": "startle"
+    }
+  ],
+  "bg-4.webp": [
+    {
+      "src": "cut-4-brothers.webp",
+      "x": 0.28,
+      "y": 0.6,
+      "w": 0.38,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-joseph.webp",
+      "x": 0.55,
+      "y": 0.55,
+      "w": 0.13,
+      "action": "startle"
+    },
+    {
+      "src": "cut-4-coat.webp",
+      "x": 0.46,
+      "y": 0.6,
+      "w": 0.15,
+      "action": "pop"
+    },
+    {
+      "src": "cut-4-well.webp",
+      "x": 0.82,
+      "y": 0.68,
+      "w": 0.2,
+      "action": "pop"
+    },
+    {
+      "src": "cut-4-camels.webp",
+      "x": 0.5,
+      "y": 0.18,
+      "w": 0.3,
+      "action": "leap"
+    }
+  ],
+  "bg-5.webp": [
+    {
+      "src": "cut-5-jacob.webp",
+      "x": 0.12,
+      "y": 0.68,
+      "w": 0.17,
+      "action": "hide"
+    },
+    {
+      "src": "cut-5-joseph.webp",
+      "x": 0.88,
+      "y": 0.55,
+      "w": 0.15,
+      "action": "wave"
+    }
+  ]
+}

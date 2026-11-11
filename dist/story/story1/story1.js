@@ -570,6 +570,10 @@ function playSentenceClip(page, idx) {
   highlightSentence(idx);
   const audio = new Audio(sentenceClipUrl(page, idx));
   state.narrationAudio = audio;
+  // Narration is a touch fast for young listeners — slow it to 0.85x.
+  // preservesPitch keeps the voice natural (default true, set explicitly).
+  audio.playbackRate = 0.85;
+  audio.preservesPitch = true;
   audio.addEventListener('ended', () => {
     if (state.narrationPlaying && state.narrationPageIdx === state.currentPage) {
       playSentenceClip(page, idx + 1);
