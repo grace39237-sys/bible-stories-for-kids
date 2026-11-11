@@ -102,12 +102,28 @@ def main():
         # needs its own order: an optional scenes-el.json in the same folder
         # (JSON array of scene filenames, e.g. ["scene-1.webp", ...,
         # "scene-6.webp"]) becomes "scenesEl", used for the old version.
+        # When KG skips a MIDDLE scene (an extra EL scene inserted
+        # mid-story, e.g. story 7 scene 3, story 15/16 scene 2,
+        # story 17 scene 3, story 21 scene 2), the sequential list is
+        # wrong for KG: an optional scenes-kg.json in the same folder
+        # overrides "scenes" with the KG order. When scenes-kg.json is
+        # present, EL can no longer fall back to "scenes", so that story
+        # MUST also have scenes-el.json (even if the EL order is
+        # sequential). When the extra scenes are all at the END (e.g.
+        # story 14 scene 7, story 27 scene 7), KG just uses the first
+        # KG entries of the sequential list and no scenes-kg.json is
+        # needed.
         scene_dir = ROOT / "dist" / "assets" / "images" / f"story-{num}"
-        scenes = []
-        i = 1
-        while (scene_dir / f"scene-{i}.webp").exists():
-            scenes.append(f"../assets/images/story-{num}/scene-{i}.webp")
-            i += 1
+        kg_map = scene_dir / "scenes-kg.json"
+        if kg_map.exists():
+            kg_files = json.loads(kg_map.read_text(encoding="utf-8"))
+            scenes = [f"../assets/images/story-{num}/{fn}" for fn in kg_files]
+        else:
+            scenes = []
+            i = 1
+            while (scene_dir / f"scene-{i}.webp").exists():
+                scenes.append(f"../assets/images/story-{num}/scene-{i}.webp")
+                i += 1
         entry = {
             "id": num,
             "title": app_title,
@@ -121,6 +137,8 @@ def main():
         if scenes:
             entry["scenes"] = scenes
             report[-1] += f" | scenes {len(scenes)}"
+            if kg_map.exists():
+                report[-1] += " (scenes-kg.json)"
         el_map = scene_dir / "scenes-el.json"
         if el_map.exists():
             el_files = json.loads(el_map.read_text(encoding="utf-8"))
