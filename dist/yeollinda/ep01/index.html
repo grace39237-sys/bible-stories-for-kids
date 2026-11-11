@@ -119,9 +119,10 @@
   <script src="vendor/gsap/MotionPathPlugin.min.js"></script>
   <script src="vendor/gsap/TextPlugin.min.js"></script>
   <script src="vendor/gsap/ScrambleTextPlugin.min.js"></script>
-  <script src="js/cues.js"></script>
+  <!-- cache-bust: bump the ?v= stamp on cues.js / player.js whenever either file changes, or browsers keep the old copy -->
+  <script src="js/cues.js?v=20261111b"></script>
   <script src="js/sync.js"></script>          <!-- measured phrase times (scripts/sync.mjs): cue(id).when() uses them -->
-  <script src="js/player.js"></script>
+  <script src="js/player.js?v=20261111b"></script>
   <script src="js/fxkit.js"></script>          <!-- optional effects kit: FXKit.install(ctx) — references/fx-kit.md -->
   <script src="js/typefx.js"></script>         <!-- expressive typography: TypeFX.install(ctx) — references/type-fx.md -->
   <script src="js/art/core.js"></script>       <!-- illustration modules: add js/art/<group>.js below — references/art-library.md -->
