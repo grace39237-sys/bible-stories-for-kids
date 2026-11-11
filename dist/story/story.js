@@ -102,7 +102,11 @@
   }
   function splitSentences(paragraph) {
     // One span per sentence, like Story 1 (narration highlight hooks later).
-    return paragraph.split(/(?<=[.!?])\s+/).filter(Boolean);
+    // Also split after a closing quote/paren following the punctuation
+    // (e.g. '...from one tree." Adam...' — the period is followed by a
+    // quote, not whitespace, so the plain pattern kept two sentences in
+    // one span and they showed together; found in live verification).
+    return paragraph.split(/(?<=[.!?]["')\]]?)\s+/).filter(Boolean);
   }
 
   // ---------- subtitles: one sentence at a time (owner, 2026-11-11) ----------
