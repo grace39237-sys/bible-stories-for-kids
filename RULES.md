@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-32** (2026-11-19).
+   Current version: **20261109-33** (2026-11-19).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -175,7 +175,11 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   removed the duplicate 🔊 hear-btn from the shared reader (story.html)
   so there is one audio button; in fullscreen the ✕ exit button was
   covering the 💬 subtitle button, so .stage-toggles now shifts left
-  (right: 60px) in fullscreen to clear it.
+  (right: 60px) in fullscreen to clear it. Fix (v33): background images
+  optimized for loading — 499 bg/scene files + map-bg resized to max
+  1280w (map 1600w), WebP/JPEG q80: 259.4 MB -> 70.7 MB (73% smaller);
+  quality verified visually; version bump busts the SW cache so the
+  smaller files are fetched.
 
 ## Open questions / TODO
 
