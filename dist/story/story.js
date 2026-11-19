@@ -536,10 +536,10 @@
           (nextId ? '<a href="story.html?id=' + nextId + '">Next story →</a>' : '') +
         '</p>';
       document.getElementById('version-young-btn').addEventListener('click', function () {
-        setVersion('young'); enterFullscreen(); goToPage(1);
+        setVersion('young'); goToPage(1); enterFullscreen();
       });
       document.getElementById('version-old-btn').addEventListener('click', function () {
-        setVersion('old'); enterFullscreen(); goToPage(1);
+        setVersion('old'); goToPage(1); enterFullscreen();
       });
     } else if (pageIdx === pageCount() - 1) {
       // END page
