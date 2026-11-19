@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-31** (2026-11-19).
+   Current version: **20261109-32** (2026-11-19).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -171,7 +171,11 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   the tap, after the page-transition setup. Fix (v31): requestFullscreen
   now passes { navigationUI: 'hide' } so the browser hides its own
   bottom fullscreen-exit hint bar; the bar is the browser's UI, not the
-  app's, so the app cannot timer/tap-dismiss it directly.
+  app's, so the app cannot timer/tap-dismiss it directly. Fix (v32):
+  removed the duplicate 🔊 hear-btn from the shared reader (story.html)
+  so there is one audio button; in fullscreen the ✕ exit button was
+  covering the 💬 subtitle button, so .stage-toggles now shifts left
+  (right: 60px) in fullscreen to clear it.
 
 ## Open questions / TODO
 

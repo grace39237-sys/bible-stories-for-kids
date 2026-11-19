@@ -428,6 +428,11 @@
   justify-content: center;
 }
 :fullscreen .fullscreen-exit-btn, :-webkit-full-screen .fullscreen-exit-btn { display: flex; }
+/* In fullscreen the ✕ exit button (fixed, top-right, z-index 60) sits
+   on top of the stage toggles' rightmost button (z-index 30), so
+   tapping 💬 hit ✕ and exited fullscreen. Shift the toggles left in
+   fullscreen so they clear the exit button. */
+:fullscreen .stage-toggles, :-webkit-full-screen .stage-toggles { right: 60px; }
 :fullscreen .page-nav, :-webkit-full-screen .page-nav { flex-shrink: 0; margin-bottom: 8px; }
 :fullscreen .page-nav .nav-btn, :-webkit-full-screen .page-nav .nav-btn { background: rgba(74, 144, 217, 0.9); }
 
