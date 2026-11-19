@@ -1114,8 +1114,8 @@ function renderPage(pageIdx) {
     els.textPanel.classList.add('panel-card');
     els.textPanel.classList.remove('subtitle-mode');
     els.sceneText.innerHTML = `<h1 class="sentence" data-i="0">${page.title}</h1><p>${page.subtitle}</p><p class="version-prompt">Choose your version</p><div class="version-choice"><button id="version-young-btn" class="version-btn${state.version === 'young' ? ' selected' : ''}"><span class="version-btn-title">🧒 Younger Kids</span><span class="version-btn-sub">Ages 4–7 · Short and simple</span></button><button id="version-old-btn" class="version-btn${state.version === 'old' ? ' selected' : ''}"><span class="version-btn-title">🧑 Older Kids</span><span class="version-btn-sub">Ages 8–12 · More detail</span></button></div>`;
-    document.getElementById('version-young-btn')?.addEventListener('click', () => { setVersion('young'); goToPage(1); });
-    document.getElementById('version-old-btn')?.addEventListener('click', () => { setVersion('old'); goToPage(1); });
+    document.getElementById('version-young-btn')?.addEventListener('click', () => { setVersion('young'); enterFullscreen(); goToPage(1); });
+    document.getElementById('version-old-btn')?.addEventListener('click', () => { setVersion('old'); enterFullscreen(); goToPage(1); });
     if (els.hearBtn) els.hearBtn.style.display = page.narrationId ? 'inline-flex' : 'none';
   } else if (page.type === 'end') {
     els.textPanel.classList.add('panel-card');
@@ -1519,6 +1519,14 @@ function toggleFullscreen() {
   } else {
     // Fullscreen the whole document so the trivia modal and activity view
     // (fixed elements) stay visible. Works on Android Chrome.
+    document.documentElement.requestFullscreen().catch(() => {});
+  }
+}
+// Enter fullscreen (owner, 2026-11-19): the version-choice tap starts the
+// story in fullscreen. Called from the tap handler, so the browser allows
+// it (a tap on this page is a valid gesture).
+function enterFullscreen() {
+  if (!document.fullscreenElement) {
     document.documentElement.requestFullscreen().catch(() => {});
   }
 }

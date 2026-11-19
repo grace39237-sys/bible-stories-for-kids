@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-2** (2026-11-09).
+   Current version: **20261109-29** (2026-11-19).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -161,6 +161,12 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   trigger, 4176177) also succeeded. Live site verified 2026-11-09 21:43.
 - 2026-11-09 TU: merged Mu's RULES.md (13b176b) into this file — one
   shared rulebook (this commit).
+- 2026-11-19 Mu: story opens in fullscreen (owner): the Younger/Older
+  version-choice tap now also enters fullscreen (enterFullscreen in
+  dist/story/story.js + dist/story/story1/story1.js), so the story starts
+  in fullscreen from the first page. The tap is the gesture that already
+  unlocks audio, so the browser allows it. ⛶ / ✕ buttons unchanged.
+  Version 20261109-29.
 
 ## Open questions / TODO
 

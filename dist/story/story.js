@@ -536,10 +536,10 @@
           (nextId ? '<a href="story.html?id=' + nextId + '">Next story →</a>' : '') +
         '</p>';
       document.getElementById('version-young-btn').addEventListener('click', function () {
-        setVersion('young'); goToPage(1);
+        setVersion('young'); enterFullscreen(); goToPage(1);
       });
       document.getElementById('version-old-btn').addEventListener('click', function () {
-        setVersion('old'); goToPage(1);
+        setVersion('old'); enterFullscreen(); goToPage(1);
       });
     } else if (pageIdx === pageCount() - 1) {
       // END page
@@ -670,6 +670,16 @@
   function toggleFullscreen() {
     if (document.fullscreenElement) document.exitFullscreen();
     else document.documentElement.requestFullscreen();
+  }
+  // Enter fullscreen (owner, 2026-11-19): the version-choice tap starts
+  // the story in fullscreen. Called from the tap handler, so the browser
+  // allows it (a tap on this page is a valid gesture). Failing silently
+  // is fine — the story still starts.
+  function enterFullscreen() {
+    if (!document.fullscreenElement) {
+      var p = document.documentElement.requestFullscreen();
+      if (p && p.catch) p.catch(function () {});
+    }
   }
 
   // ---------- init ----------
