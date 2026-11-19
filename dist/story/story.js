@@ -667,9 +667,11 @@
   }
 
   // ---------- fullscreen ----------
+  // navigationUI: 'hide' asks the browser to hide its own navigation UI
+  // (incl. the bottom fullscreen-exit hint bar) so fullscreen is clean.
   function toggleFullscreen() {
     if (document.fullscreenElement) document.exitFullscreen();
-    else document.documentElement.requestFullscreen();
+    else document.documentElement.requestFullscreen({ navigationUI: 'hide' });
   }
   // Enter fullscreen (owner, 2026-11-19): the version-choice tap starts
   // the story in fullscreen. Called from the tap handler, so the browser
@@ -677,7 +679,7 @@
   // is fine — the story still starts.
   function enterFullscreen() {
     if (!document.fullscreenElement) {
-      var p = document.documentElement.requestFullscreen();
+      var p = document.documentElement.requestFullscreen({ navigationUI: 'hide' });
       if (p && p.catch) p.catch(function () {});
     }
   }

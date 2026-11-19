@@ -1513,13 +1513,15 @@ function makeLayerDraggable(el) {
 }
 
 // ===== FULLSCREEN =====
+// navigationUI: 'hide' asks the browser to hide its own navigation UI
+// (incl. the bottom fullscreen-exit hint bar) so fullscreen is clean.
 function toggleFullscreen() {
   if (document.fullscreenElement) {
     document.exitFullscreen().catch(() => {});
   } else {
     // Fullscreen the whole document so the trivia modal and activity view
     // (fixed elements) stay visible. Works on Android Chrome.
-    document.documentElement.requestFullscreen().catch(() => {});
+    document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
   }
 }
 // Enter fullscreen (owner, 2026-11-19): the version-choice tap starts the
@@ -1527,7 +1529,7 @@ function toggleFullscreen() {
 // it (a tap on this page is a valid gesture).
 function enterFullscreen() {
   if (!document.fullscreenElement) {
-    document.documentElement.requestFullscreen().catch(() => {});
+    document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
   }
 }
 

@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-30** (2026-11-19).
+   Current version: **20261109-31** (2026-11-19).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -168,7 +168,10 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   unlocks audio, so the browser allows it. ⛶ / ✕ buttons unchanged.
   Version 20261109-29. Fix (v30): enterFullscreen is now called AFTER
   goToPage (was before) — the fullscreen request is the last action in
-  the tap, after the page-transition setup.
+  the tap, after the page-transition setup. Fix (v31): requestFullscreen
+  now passes { navigationUI: 'hide' } so the browser hides its own
+  bottom fullscreen-exit hint bar; the bar is the browser's UI, not the
+  app's, so the app cannot timer/tap-dismiss it directly.
 
 ## Open questions / TODO
 
