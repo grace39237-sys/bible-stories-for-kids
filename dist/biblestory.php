@@ -1,4 +1,4 @@
-<?php $APP_VERSION = '20261109-35'; ?>
+<?php $APP_VERSION = '20261109-36'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
