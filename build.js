@@ -1461,7 +1461,12 @@ function initStoryReader() {
 function renderStory(story) {
   const illustration = document.getElementById('story-illustration');
   if (illustration) {
-    illustration.src = 'assets/images/story-' + story.id + '.svg';
+    // Relative path: the reader lives in story/, so go up one level to
+    // bible/ first. (Was '/bible/...' absolute in dist/ — that resolves
+    // to file:///bible/... and 404s in the offline Windows app. The
+    // build.js template had plain 'assets/...', which resolves to
+    // story/assets/... and 404s everywhere.)
+    illustration.src = '../assets/images/story-' + story.id + '.svg';
     illustration.alt = 'Illustration for ' + story.title;
   }
   
@@ -1920,8 +1925,8 @@ const storyHtml = `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=20261109-33">
-  <link rel="manifest" href="../manifest.json?v=20261109-33">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-34">
+  <link rel="manifest" href="../manifest.json?v=20261109-34">
 </head>
 <body>
   <header class="header" role="banner">
@@ -1995,7 +2000,7 @@ const storyHtml = `<!DOCTYPE html>
     </div>
   </footer>
 
-  <script src="../js/app.js?v=20261109-33"></script>
+  <script src="../js/app.js?v=20261109-34"></script>
 </body>
 </html>`;
 
@@ -2055,7 +2060,7 @@ fs.writeFileSync('dist/assets/images/icon-192.svg', icon192);
 fs.writeFileSync('dist/assets/images/icon-512.svg', icon512);
 
 // Generate service worker
-const sw = `const CACHE_NAME = 'bible-stories-20261109-33';
+const sw = `const CACHE_NAME = 'bible-stories-20261109-34';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
