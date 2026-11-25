@@ -1558,7 +1558,11 @@ function cacheElements() {
 
 function detectPage() {
   const path = window.location.pathname;
-  if (path.includes('story.html')) {
+  // The story readers live in the story/ folder. (Was includes('story.html')
+  // — but 'biblestory.html' contains 'story.html' as a substring, so the
+  // map page was wrongly treated as a story reader and no stations were
+  // built. That is why the Bible map showed no stories in the offline app.)
+  if (path.includes('/story/')) {
     initStoryReader();
   } else {
     initHomePage();
@@ -2221,7 +2225,9 @@ function applyLanguage() {
   if (noticeTitle) noticeTitle.textContent = t.comingSoon;
   if (noticeText) noticeText.textContent = t.comingSoonDesc;
   
-  if (window.location.pathname.includes('story.html')) {
+  // (Was includes('story.html') — 'biblestory.html' contains that
+  // substring, so this wrongly ran on the map page too.)
+  if (window.location.pathname.includes('/story/')) {
     const params = new URLSearchParams(window.location.search);
     const storyId = parseInt(params.get('id') || '1', 10);
     const story = STORIES.find(s => s.id === storyId) || STORIES[0];
