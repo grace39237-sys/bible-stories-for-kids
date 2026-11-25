@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bible-stories-20261109-33';
+const CACHE_NAME = 'bible-stories-20261109-34';
 const urlsToCache = [
   '/bible/',
   '/bible/biblestory.php',
