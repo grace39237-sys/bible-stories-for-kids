@@ -221,15 +221,28 @@
     state.narrationPlaying = false;
     setHearBtnLabel();
   }
+  /* ---------- narration speed (5 levels; same key/rates as the WordWords books,
+     so a teacher's speed choice carries over between the two apps) ---------- */
+  var NARRATION_SPEED_RATES = [0.6, 0.7, 0.8, 0.85, 1.0];
+  var NARRATION_SPEED_LABELS = ['0.6×', '0.7×', '0.8×', '0.85×', '1×'];
+  var NARRATION_SPEED_KEY = 'wordwords.narrationSpeedLevel';
+  var NARRATION_SPEED_DEFAULT = 4; // 0.85x — the rate narration used before the stepper existed
+  function getNarrationSpeedLevel() { try { var v = parseInt(localStorage.getItem(NARRATION_SPEED_KEY), 10); if (v >= 1 && v <= 5) return v; } catch (e) {} return NARRATION_SPEED_DEFAULT; }
+  function getNarrationSpeedRate() { return NARRATION_SPEED_RATES[getNarrationSpeedLevel() - 1]; }
+  function setNarrationSpeedLevel(level) { level = parseInt(level, 10); if (isNaN(level)) level = NARRATION_SPEED_DEFAULT; level = Math.max(1, Math.min(5, level)); try { localStorage.setItem(NARRATION_SPEED_KEY, String(level)); } catch (e) {} applyNarrationSpeed(); updSpeedPill(); }
+  function applyNarrationSpeed() { try { if (state.narrationAudio) { state.narrationAudio.playbackRate = getNarrationSpeedRate(); state.narrationAudio.preservesPitch = true; } } catch (e) {} }
+  function updSpeedPill() { var lv = getNarrationSpeedLevel(); var n = document.getElementById('speed-level'); if (n) n.textContent = NARRATION_SPEED_LABELS[lv - 1]; var m = document.getElementById('speed-minus'); if (m) m.disabled = lv <= 1; var p = document.getElementById('speed-plus'); if (p) p.disabled = lv >= 5; }
+  function bindSpeedPill() { var m = document.getElementById('speed-minus'); if (m) m.addEventListener('click', function () { setNarrationSpeedLevel(getNarrationSpeedLevel() - 1); }); var p = document.getElementById('speed-plus'); if (p) p.addEventListener('click', function () { setNarrationSpeedLevel(getNarrationSpeedLevel() + 1); }); updSpeedPill(); }
   function playNarration() {
     // Shared by the Hear button and autoplay: play the current page's
     // paragraph clip. Returns nothing; errors hide the Hear button.
     if (!isStoryPage(state.currentPage) || state.narrationPlaying) return;
     var audio = new Audio(paragraphClipUrl());
     state.narrationAudio = audio;
-    // Narration is a touch fast for young listeners — slow it to 0.85x.
+    // Narration is a touch fast for young listeners — default 0.85x (level 4);
+    // the speed pill in the top-right lets the teacher change it.
     // preservesPitch keeps the voice natural (default true, set explicitly).
-    audio.playbackRate = 0.85;
+    audio.playbackRate = getNarrationSpeedRate();
     audio.preservesPitch = true;
     state.narrationPlaying = true;
     setHearBtnLabel();
@@ -693,6 +706,7 @@
     els.nextBtn.addEventListener('click', goNext);
     els.quizBtn.addEventListener('click', openQuiz);
     if (els.hearBtn) els.hearBtn.addEventListener('click', toggleNarration);
+    bindSpeedPill();
     // Speaker on/off (like Story 1): the global audio switch. Off stops
     // the narration; on plays the current page's clip.
     if (els.audioToggleBtn) els.audioToggleBtn.addEventListener('click', function () {
