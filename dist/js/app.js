@@ -1930,7 +1930,10 @@ function initStoryReader() {
 function renderStory(story) {
   const illustration = document.getElementById('story-illustration');
   if (illustration) {
-    illustration.src = '/bible/assets/images/story-' + story.id + '.svg';
+    // Relative path: the reader lives in story/, so go up one level to
+    // bible/ first. (Was '/bible/...' absolute — that resolves to
+    // file:///bible/... and 404s in the offline Windows app.)
+    illustration.src = '../assets/images/story-' + story.id + '.svg';
     illustration.alt = 'Illustration for ' + story.title;
   }
   
