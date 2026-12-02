@@ -997,6 +997,33 @@ p {
   white-space: nowrap;
 }
 
+/* Home button (owner, 2026-11-27): back to the WordWords home page
+   (where the quizzes are). Fixed to the viewport's top-left corner, so
+   it stays next to START on first view and stays visible while the map
+   scrolls sideways — unlike the in-map labels, which scroll away. */
+.map-home-btn {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #607D8B;
+  color: #FFFDF5;
+  font-weight: 800;
+  font-size: 0.9rem;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  box-shadow: 0 3px 10px rgba(74, 50, 38, 0.25);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.map-home-btn:hover {
+  background: #546E7A;
+}
+
 @media (max-width: 480px) {
   .map-stop {
     width: 56px;

@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-33** (2026-11-19).
+   Current version: **20261109-37** (2026-11-27).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -180,6 +180,18 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   1280w (map 1600w), WebP/JPEG q80: 259.4 MB -> 70.7 MB (73% smaller);
   quality verified visually; version bump busts the SW cache so the
   smaller files are fetched.
+- 2026-11-27 Mu: Home button on the map (owner): a "← Home" pill fixed
+  to the map viewport's top-left corner, linking to ../index.html (the
+  WordWords home page, where the quizzes are). Fixed, not in-map: the
+  in-map labels scroll away sideways, so a button glued to START would
+  disappear once you scroll. On first view it sits right next to START.
+  Version 20261109-37 (commit d889f47, one Git Data API commit for 6
+  files: biblestory.php, css/style.css, sw.js, story.html, story1.html,
+  build.js templates). Deploy run 46010969318 succeeded. Live check
+  PASSED 2026-11-27: Home button visible top-left next to START on first
+  view, stays fixed while scrolling, click goes to word.totalh.net
+  (WordWords home, quiz cards visible); map still works (39 stations,
+  station 28 opens).
 
 ## Open questions / TODO
 

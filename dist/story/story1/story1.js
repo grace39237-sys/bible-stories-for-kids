@@ -560,6 +560,19 @@ function playNarrationSentences(page) {
   playSentenceClip(page, 0);
 }
 
+// ---------- narration speed (5 levels; same key/rates as the WordWords books,
+// so a teacher's speed choice carries over between the two apps) ----------
+const NARRATION_SPEED_RATES = [0.6, 0.7, 0.8, 0.85, 1.0];
+const NARRATION_SPEED_LABELS = ['0.6×', '0.7×', '0.8×', '0.85×', '1×'];
+const NARRATION_SPEED_KEY = 'wordwords.narrationSpeedLevel';
+const NARRATION_SPEED_DEFAULT = 4; // 0.85x — the rate narration used before the stepper existed
+function getNarrationSpeedLevel() { try { const v = parseInt(localStorage.getItem(NARRATION_SPEED_KEY), 10); if (v >= 1 && v <= 5) return v; } catch (e) {} return NARRATION_SPEED_DEFAULT; }
+function getNarrationSpeedRate() { return NARRATION_SPEED_RATES[getNarrationSpeedLevel() - 1]; }
+function setNarrationSpeedLevel(level) { level = parseInt(level, 10); if (isNaN(level)) level = NARRATION_SPEED_DEFAULT; level = Math.max(1, Math.min(5, level)); try { localStorage.setItem(NARRATION_SPEED_KEY, String(level)); } catch (e) {} applyNarrationSpeed(); updSpeedPill(); }
+function applyNarrationSpeed() { try { if (state.narrationAudio) { state.narrationAudio.playbackRate = getNarrationSpeedRate(); state.narrationAudio.preservesPitch = true; } } catch (e) {} }
+function updSpeedPill() { const lv = getNarrationSpeedLevel(); const n = document.getElementById('speed-level'); if (n) n.textContent = NARRATION_SPEED_LABELS[lv - 1]; const m = document.getElementById('speed-minus'); if (m) m.disabled = lv <= 1; const p = document.getElementById('speed-plus'); if (p) p.disabled = lv >= 5; }
+function bindSpeedPill() { const m = document.getElementById('speed-minus'); if (m) m.addEventListener('click', () => setNarrationSpeedLevel(getNarrationSpeedLevel() - 1)); const p = document.getElementById('speed-plus'); if (p) p.addEventListener('click', () => setNarrationSpeedLevel(getNarrationSpeedLevel() + 1)); updSpeedPill(); }
+
 function playSentenceClip(page, idx) {
   if (!state.narrationPlaying || state.narrationPageIdx !== state.currentPage) return;
   if (idx >= pageSentences(page).length) {
@@ -570,9 +583,10 @@ function playSentenceClip(page, idx) {
   highlightSentence(idx);
   const audio = new Audio(sentenceClipUrl(page, idx));
   state.narrationAudio = audio;
-  // Narration is a touch fast for young listeners — slow it to 0.85x.
+  // Narration is a touch fast for young listeners — default 0.85x (level 4);
+  // the speed pill in the top-right lets the teacher change it.
   // preservesPitch keeps the voice natural (default true, set explicitly).
-  audio.playbackRate = 0.85;
+  audio.playbackRate = getNarrationSpeedRate();
   audio.preservesPitch = true;
   audio.addEventListener('ended', () => {
     if (state.narrationPlaying && state.narrationPageIdx === state.currentPage) {
@@ -1552,6 +1566,7 @@ function bindEvents() {
   els.audioToggleBtn.addEventListener('click', () => setAudioOn(!state.audioOn));
   els.autoAdvanceToggleBtn.addEventListener('click', () => setAutoAdvance(!state.autoAdvance));
   els.textToggleBtn.addEventListener('click', () => setTextOn(!state.textOn));
+  bindSpeedPill();
   // The toggles sit inside the stage: their clicks must not reach the
   // stage's day/night toggle (same as the text panel below).
   document.getElementById('stage-toggles').addEventListener('click', (e) => e.stopPropagation());

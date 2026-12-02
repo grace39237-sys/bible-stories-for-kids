@@ -1,4 +1,4 @@
-<?php $APP_VERSION = '20261109-35'; ?>
+<?php $APP_VERSION = '20261109-37'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -28,6 +28,7 @@
     </section>
     <div class="map-edge-fade left" aria-hidden="true"></div>
     <div class="map-edge-fade right" aria-hidden="true"></div>
+    <a href="../index.html" class="map-home-btn" aria-label="Back to WordWords home">← Home</a>
   </div>
 
   <script src="js/app.js?v=<?= $APP_VERSION ?>"></script>
