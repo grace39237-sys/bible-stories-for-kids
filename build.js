@@ -1,6 +1,14 @@
 const fs = require('fs');
 const path = require('path');
 
+// DEPRECATED (2026-12-02, v38 review): this generator is STALE — it writes
+// dist/story.html at the root and a manifest start_url of /biblestory.php,
+// but the live dist/ uses dist/story/story.html and /bible/biblestory.php
+// (plus story1/, stories-data.js, self-hosted fonts). DO NOT RUN node
+// build.js: it would overwrite the live layout with the old one.
+// dist/ is the source of truth now. Rebuilding this generator to match
+// dist/ is a separate job, only if Won asks for it.
+
 // Story data - 38 Bible stories with simple retellings
 const stories = [
   {

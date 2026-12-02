@@ -9,7 +9,7 @@
 //   * narration audio: one paragraph clip per page per version
 //     (assets/audio/story{N}/s{N}-p{page}-{kg|el}.mp3). The 🔊 Hear
 //     button shows on story pages only when that clip exists — it is
-//     probed once per story+version (Audio element) and hidden if the
+//     probed once per page+version (Audio element) and hidden if the
 //     file 404s, so the button stays invisible until the audio lands.
 // Data: stories-data.js (STORIES_DATA), generated from Mu's polished
 // texts + the 3 quiz questions per story from app.js. Do NOT hand-edit
@@ -43,7 +43,8 @@
     isTransitioning: false,
     narrationPlaying: false,
     narrationAudio: null,
-    audioAvailable: null, // null = not probed yet for this story+version
+    audioAvailableByPage: {}, // page -> true/false; absent = not probed yet, null = probing
+    readRecorded: false, // this session's read already counted for the map stars
     sentenceIdx: 0 // subtitle: which sentence of the current paragraph is shown
   };
 
@@ -57,6 +58,17 @@
     localStorage.setItem(LS_QUIZ_KEY, JSON.stringify({
       answered: Array.from(state.quiz.answered), stars: state.quiz.stars
     }));
+  }
+  function recordStoryRead() {
+    // Map stars (app.js readCounts: 1/5/10 reads = 1/2/3 stars).
+    // Count once per session, when the reader first reaches the end page.
+    if (state.readRecorded) return;
+    state.readRecorded = true;
+    try {
+      var counts = JSON.parse(localStorage.getItem('biblekids.readCounts') || '{}') || {};
+      counts[storyId] = (counts[storyId] || 0) + 1;
+      localStorage.setItem('biblekids.readCounts', JSON.stringify(counts));
+    } catch (e) { /* private mode etc: stars just don't persist */ }
   }
   function totalQuizStars() {
     var total = 0;
@@ -114,7 +126,10 @@
     // (e.g. '...from one tree." Adam...' — the period is followed by a
     // quote, not whitespace, so the plain pattern kept two sentences in
     // one span and they showed together; found in live verification).
-    return paragraph.split(/(?<=[.!?]["')\]]?)\s+/).filter(Boolean);
+    // No lookbehind (?<=...): it throws a SyntaxError and kills the whole
+    // script on older Safari/iOS (<16.4). Mark each sentence end with a
+    // newline instead, then split on it — same split points as before.
+    return paragraph.replace(/([.!?]["')\]]?)\s+/g, '$1\n').split('\n').filter(Boolean);
   }
 
   // ---------- subtitles: one sentence at a time (owner, 2026-11-11) ----------
@@ -153,7 +168,7 @@
   function setVersion(v) {
     state.version = v;
     localStorage.setItem(LS_VERSION_KEY, v);
-    state.audioAvailable = null; // re-probe for the new version
+    state.audioAvailableByPage = {}; // re-probe for the new version
   }
 
   // ---------- narration (paragraph clips, one per page per version) ----------
@@ -179,34 +194,39 @@
       els.hearBtn.style.display = 'none';
       return;
     }
-    if (state.audioAvailable === true) {
+    var avail = state.audioAvailableByPage[state.currentPage];
+    if (avail === true) {
       els.hearBtn.style.display = 'inline-flex';
       return;
     }
-    if (state.audioAvailable === false) {
+    if (avail === false) {
       els.hearBtn.style.display = 'none';
       return;
     }
-    // Not probed yet: hide until the HEAD probe confirms the clip exists.
+    // Not probed yet (or probing): hide until the probe confirms the clip exists.
     els.hearBtn.style.display = 'none';
     probeParagraphAudio();
   }
   function probeParagraphAudio() {
     // Probe with an Audio element (same pattern as Story 1's
     // checkSentenceClips): loadedmetadata = clip exists, error = 404.
-    if (state.audioAvailable !== null || !isStoryPage(state.currentPage)) return;
-    state.audioAvailable = false; // probing: do not re-probe this session
-    var probePage = state.currentPage;
+    // Availability is tracked PER PAGE: one page without audio must not
+    // hide the Hear button on later pages that do have audio.
+    if (!isStoryPage(state.currentPage)) return;
+    var page = state.currentPage;
+    if (state.audioAvailableByPage[page] !== undefined) return; // probed or probing
+    state.audioAvailableByPage[page] = null; // probing: do not re-probe
     var probe = new Audio(paragraphClipUrl());
     var settled = false;
     var done = function (ok) {
       if (settled) return;
       settled = true;
-      state.audioAvailable = ok;
-      refreshHearButton();
+      state.audioAvailableByPage[page] = ok;
+      // Only touch the button/autoplay if we are still on the probed page.
+      if (page === state.currentPage) refreshHearButton();
       // Autoplay (owner, 2026-11-11): when the probe confirms the clip
       // exists and we are still on the probed page, start it.
-      if (ok && probePage === state.currentPage) maybeAutoplayNarration();
+      if (ok && page === state.currentPage) maybeAutoplayNarration();
     };
     probe.addEventListener('loadedmetadata', function () { done(probe.duration > 0.3); });
     probe.addEventListener('error', function () { done(false); });
@@ -251,7 +271,7 @@
     audio.addEventListener('error', function () {
       // Clip missing after all (probe raced a partial batch): hide the
       // button instead of leaving a dead control.
-      state.audioAvailable = false;
+      state.audioAvailableByPage[state.currentPage] = false;
       stopNarration();
       refreshHearButton();
     });
@@ -269,8 +289,9 @@
   function maybeAutoplayNarration() {
     if (!state.audioOn || !isStoryPage(state.currentPage)) return;
     if (state.narrationPlaying) return;
-    if (state.audioAvailable === true) { playNarration(); return; }
-    if (state.audioAvailable === null) probeParagraphAudio();
+    var avail = state.audioAvailableByPage[state.currentPage];
+    if (avail === true) { playNarration(); return; }
+    if (avail === undefined) probeParagraphAudio();
   }
   function applyAudioToggle() {
     if (!els.audioToggleBtn) return;
@@ -591,6 +612,7 @@
     renderProgress();
     applyTextVisibility();
     applyAudioToggle();
+    if (pageIdx === pageCount() - 1) recordStoryRead();
     refreshHearButton();
     maybeAutoplayNarration();
   }
