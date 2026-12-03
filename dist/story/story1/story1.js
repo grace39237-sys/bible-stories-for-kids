@@ -327,6 +327,7 @@ const state = {
   isTransitioning: false,
   collectedStars: new Set(),
   quizStars: 0,
+  readRecorded: false, // this session's read already counted for the map stars
   activityStar: false,
   triviaAnswered: new Set(),
   triviaShown: new Set(),
@@ -826,6 +827,18 @@ function cancelAutoAdvance() {
 }
 
 // ===== STAR DISPLAY =====
+function recordStoryRead() {
+  // Map stars (app.js readCounts: 1/5/10 reads = 1/2/3 stars).
+  // Count once per session, when the reader first reaches the end page.
+  if (state.readRecorded) return;
+  state.readRecorded = true;
+  try {
+    var counts = JSON.parse(localStorage.getItem('biblekids.readCounts') || '{}') || {};
+    counts[1] = (counts[1] || 0) + 1;
+    localStorage.setItem('biblekids.readCounts', JSON.stringify(counts));
+  } catch (e) { /* private mode etc: stars just don't persist */ }
+}
+
 function updateStarDisplay() {
   els.quizStars.textContent = `★ ${state.quizStars} / 3`;
   els.collectStars.textContent = `★ ${state.collectedStars.size} / 6`;
@@ -1186,6 +1199,7 @@ function showPage(pageIdx) {
   setTimeout(() => {
     state.currentPage = pageIdx;
     renderPage(pageIdx);
+    if (pageIdx === STORY1.pages.length - 1) recordStoryRead();
     els.stage.classList.remove('fading');
     els.textPanel.classList.remove('transitioning');
     state.isTransitioning = false;

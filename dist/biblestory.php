@@ -1,4 +1,4 @@
-<?php $APP_VERSION = '20261109-37'; ?>
+<?php $APP_VERSION = '20261109-38'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,9 +7,6 @@
   <meta name="description" content="Bible Stories for Kids - A cheerful, responsive web app with 38 Bible stories, quizzes, and illustrations for children ages 4-10">
   <meta name="theme-color" content="#4A90D9">
   <title>Bible Story</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=<?= $APP_VERSION ?>">
   <link rel="manifest" href="manifest.json?v=<?= $APP_VERSION ?>">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg?v=<?= $APP_VERSION ?>">
