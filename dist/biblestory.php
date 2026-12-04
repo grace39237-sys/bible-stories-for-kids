@@ -1,4 +1,4 @@
-<?php $APP_VERSION = '20261109-38'; ?>
+<?php $APP_VERSION = '20261109-39'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -25,7 +25,22 @@
     </section>
     <div class="map-edge-fade left" aria-hidden="true"></div>
     <div class="map-edge-fade right" aria-hidden="true"></div>
-    <a href="../index.html" class="map-home-btn" aria-label="Back to WordWords home">← Home</a>
+    <div class="map-top-bar">
+      <a href="../index.html" class="map-home-btn" aria-label="Back to WordWords home">← Home</a>
+      <div class="map-level-switch" role="group" aria-label="Story level">
+        <button id="level-lower-btn" class="level-btn" type="button" aria-pressed="false">Lower</button>
+        <button id="level-upper-btn" class="level-btn" type="button" aria-pressed="true">Upper</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reader overlay (owner, 2026-12-04): tapping a story opens its
+       reader here, in fullscreen, instead of navigating away — a tap
+       on this page is the gesture that enters fullscreen, and the
+       level is already chosen above, so no version-choice screen. -->
+  <div id="reader-overlay" class="reader-overlay" hidden>
+    <iframe id="reader-frame" title="Bible story reader" allow="fullscreen"></iframe>
+    <button id="reader-close-btn" class="reader-close-btn" type="button" aria-label="Close story">✕</button>
   </div>
 
   <script src="js/app.js?v=<?= $APP_VERSION ?>"></script>

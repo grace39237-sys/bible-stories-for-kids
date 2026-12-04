@@ -345,7 +345,7 @@ const state = {
   audioOn: true,
   textOn: true,
   autoAdvance: true, // advance to the next scene when narration ends
-  version: 'young', // 'young' (KG) or 'old' (elementary); persisted below
+  version: 'old', // 'young' (KG) or 'old' (elementary); persisted below; default Upper (owner, 2026-12-04)
   autoAdvanceTimer: null, // pending setTimeout id, or null
   autoAdvanceWaitingTrivia: false, // narration ended while a trivia modal was open
   audioBlocked: false, // true when the browser refused autoplay (no gesture yet)
@@ -659,6 +659,24 @@ function loadPrefs() {
 // `sentencesOld` = older (elementary) text — needs its own clips
 //   (${narrationId}-old-N.mp3), not recorded yet.
 const LS_VERSION_KEY = 'biblekids.storyVersion';
+// Overlay mode (owner, 2026-12-04): the map opens this reader in a
+// fullscreen iframe and sets this flag just before; the level is
+// already chosen there, so the title page is skipped and "Back"
+// closes the overlay instead of navigating. A direct visit has no
+// flag (and no parent frame), so it keeps the old behaviour.
+const IS_OVERLAY = (() => {
+  try { return window.self !== window.top && sessionStorage.getItem('biblekids.overlay') === '1'; }
+  catch (e) { return false; }
+})();
+function closeToMap() {
+  if (IS_OVERLAY && window.parent) {
+    // Same-origin iframe we created; file:// has an opaque origin,
+    // so '*' is the only target that works everywhere here.
+    window.parent.postMessage({ type: 'bible-close-reader' }, '*');
+  } else {
+    window.location.href = '../biblestory.php';
+  }
+}
 function pageSentences(page) {
   if (!page) return [];
   if (state.version === 'old' && Array.isArray(page.sentencesOld) && page.sentencesOld.length) return page.sentencesOld;
@@ -1140,7 +1158,7 @@ function renderPage(pageIdx) {
   if (page.type === 'title') {
     els.textPanel.classList.add('panel-card');
     els.textPanel.classList.remove('subtitle-mode');
-    els.sceneText.innerHTML = `<h1 class="sentence" data-i="0">${page.title}</h1><p>${page.subtitle}</p><p class="version-prompt">Choose your version</p><div class="version-choice"><button id="version-young-btn" class="version-btn${state.version === 'young' ? ' selected' : ''}"><span class="version-btn-title">🧒 Younger Kids</span><span class="version-btn-sub">Ages 4–7 · Short and simple</span></button><button id="version-old-btn" class="version-btn${state.version === 'old' ? ' selected' : ''}"><span class="version-btn-title">🧑 Older Kids</span><span class="version-btn-sub">Ages 8–12 · More detail</span></button></div>`;
+    els.sceneText.innerHTML = `<h1 class="sentence" data-i="0">${page.title}</h1><p>${page.subtitle}</p><p class="version-prompt">Choose your version</p><div class="version-choice"><button id="version-young-btn" class="version-btn${state.version === 'young' ? ' selected' : ''}"><span class="version-btn-title">🧒 Lower</span><span class="version-btn-sub">Ages 4–7 · Short and simple</span></button><button id="version-old-btn" class="version-btn${state.version === 'old' ? ' selected' : ''}"><span class="version-btn-title">🧑 Upper</span><span class="version-btn-sub">Ages 8–12 · More detail</span></button></div>`;
     document.getElementById('version-young-btn')?.addEventListener('click', () => { setVersion('young'); goToPage(1); enterFullscreen(); });
     document.getElementById('version-old-btn')?.addEventListener('click', () => { setVersion('old'); goToPage(1); enterFullscreen(); });
     if (els.hearBtn) els.hearBtn.style.display = page.narrationId ? 'inline-flex' : 'none';
@@ -1150,7 +1168,7 @@ function renderPage(pageIdx) {
     els.sceneText.innerHTML = `<h1>${page.title}</h1><p>${page.text}</p><div class="end-buttons"><button id="play-again-btn" class="btn-primary">Play Again</button><button id="try-activity-btn" class="btn-secondary">Try the Activity</button><button id="back-stories-btn" class="btn-secondary">Back to Stories</button></div>`;
     document.getElementById('play-again-btn')?.addEventListener('click', () => goToPage(0));
     document.getElementById('try-activity-btn')?.addEventListener('click', () => showActivity());
-    document.getElementById('back-stories-btn')?.addEventListener('click', () => window.location.href = '../biblestory.php');
+    document.getElementById('back-stories-btn')?.addEventListener('click', () => closeToMap());
     if (els.hearBtn) els.hearBtn.style.display = 'none';
   } else {
     els.textPanel.classList.add('subtitle-mode');
@@ -1654,7 +1672,11 @@ async function runSelfTestStep() {
   
   const steps = [
     // Entry: autoplay must be attempted on load, before any page change.
-    async () => { await wait(600); logSelfTest('Autoplay attempted on entry', state.audioBlocked || state.narrationPlaying); },
+    // (Default is now Upper — owner, 2026-12-04 — whose narration clips
+    // do not exist yet, so there is nothing to attempt for it; the step
+    // passes when the current version has no audio, and still requires
+    // a real attempt when it does.)
+    async () => { await wait(600); logSelfTest('Autoplay attempted on entry', state.audioBlocked || state.narrationPlaying || !versionHasAudio()); },
     // Page 0: Title
     async () => { showPage(0); await wait(100); logSelfTest('Page 0 rendered'); },
     async () => { document.getElementById('version-young-btn')?.click(); await wait(500); logSelfTest('Version button clicked'); },
@@ -1965,13 +1987,22 @@ function init() {
   updateAutoAdvanceToggleBtn();
   updateTextToggleBtn();
   updateStarDisplay();
-  renderPage(0);
+  // Overlay mode (owner, 2026-12-04): the level is already chosen on
+  // the map, so start on the first scene instead of the title page.
+  if (IS_OVERLAY) {
+    state.currentPage = 1;
+    // In the overlay the header Home link must close the reader
+    // instead of loading the map inside the iframe.
+    const homeLink = document.querySelector('.home-btn');
+    if (homeLink) homeLink.addEventListener('click', (e) => { e.preventDefault(); closeToMap(); });
+  }
+  renderPage(state.currentPage);
   // Entry autoplay: the first scene must try to play when the reader
   // opens, not only on later page changes. Only attempt when the stage
   // is actually visible — in the embedded preview the view starts
   // hidden, and its view-show path calls maybeAutoplay instead.
   const stageRect = els.stage ? els.stage.getBoundingClientRect() : null;
-  if (stageRect && stageRect.width > 0) maybeAutoplayNarration(STORY1.pages[0]);
+  if (stageRect && stageRect.width > 0) maybeAutoplayNarration(STORY1.pages[state.currentPage]);
   initSelfTest();
 }
 

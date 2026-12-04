@@ -1569,8 +1569,101 @@ function detectPage() {
   }
 }
 
+/* Level switch + reader overlay (owner, 2026-12-04): the level is
+   chosen on this page (Lower = KG text, Upper = elementary text;
+   default Upper) and stored under the key the readers already use,
+   so a station tap can open its reader in fullscreen at once, with
+   no version-choice screen. The reader lives in an iframe overlay:
+   fullscreen cannot survive a navigation, so the tap's gesture
+   enters fullscreen here, on this document. */
+const LS_VERSION_KEY = 'biblekids.storyVersion'; // shared with the readers
+const LS_OVERLAY_KEY = 'biblekids.overlay';
+
+function getLevel() {
+  try {
+    const v = localStorage.getItem(LS_VERSION_KEY);
+    return v === 'young' ? 'young' : 'old'; // default Upper
+  } catch (e) { return 'old'; }
+}
+
+function updateLevelButtons() {
+  const v = getLevel();
+  const lo = document.getElementById('level-lower-btn');
+  const up = document.getElementById('level-upper-btn');
+  if (lo) {
+    lo.classList.toggle('selected', v === 'young');
+    lo.setAttribute('aria-pressed', String(v === 'young'));
+  }
+  if (up) {
+    up.classList.toggle('selected', v === 'old');
+    up.setAttribute('aria-pressed', String(v === 'old'));
+  }
+}
+
+function setLevel(v) {
+  v = v === 'young' ? 'young' : 'old';
+  try { localStorage.setItem(LS_VERSION_KEY, v); } catch (e) {}
+  updateLevelButtons();
+}
+
+function openReader(url) {
+  const overlay = document.getElementById('reader-overlay');
+  const frame = document.getElementById('reader-frame');
+  if (!overlay || !frame) { window.location.href = url; return; }
+  try { sessionStorage.setItem(LS_OVERLAY_KEY, '1'); } catch (e) {}
+  frame.src = url;
+  overlay.hidden = false;
+  const el = document.documentElement;
+  if (el.requestFullscreen) {
+    const p = el.requestFullscreen({ navigationUI: 'hide' });
+    if (p && p.catch) p.catch(function () {}); // e.g. iPhone: overlay still shows
+  }
+}
+
+function closeReader() {
+  const overlay = document.getElementById('reader-overlay');
+  const frame = document.getElementById('reader-frame');
+  if (overlay) overlay.hidden = true;
+  if (frame) frame.src = 'about:blank';
+  try { sessionStorage.removeItem(LS_OVERLAY_KEY); } catch (e) {}
+  if (document.fullscreenElement) {
+    const p = document.exitFullscreen();
+    if (p && p.catch) p.catch(function () {});
+  }
+}
+
+function initLevelSwitch() {
+  // Write the default (Upper) on first visit so the readers and the
+  // switch always agree, even before the first tap.
+  try {
+    if (localStorage.getItem(LS_VERSION_KEY) === null) {
+      localStorage.setItem(LS_VERSION_KEY, 'old');
+    }
+  } catch (e) {}
+  updateLevelButtons();
+  const lo = document.getElementById('level-lower-btn');
+  const up = document.getElementById('level-upper-btn');
+  if (lo) lo.addEventListener('click', () => setLevel('young'));
+  if (up) up.addEventListener('click', () => setLevel('old'));
+  const closeBtn = document.getElementById('reader-close-btn');
+  if (closeBtn) closeBtn.addEventListener('click', closeReader);
+  window.addEventListener('message', function (e) {
+    if (e.data && e.data.type === 'bible-close-reader') closeReader();
+  });
+  // Leaving fullscreen means leaving the reader: the overlay is the
+  // fullscreen presentation, so Esc (or the reader's exit button)
+  // closes it back to the map. The overlay is already hidden when
+  // closeReader itself exits fullscreen, so this is a no-op then.
+  document.addEventListener('fullscreenchange', function () {
+    if (document.fullscreenElement) return;
+    const overlay = document.getElementById('reader-overlay');
+    if (overlay && !overlay.hidden) closeReader();
+  });
+}
+
 function initHomePage() {
   buildMap();
+  initLevelSwitch();
   setupMapScroll();
   let resizeTimer = null;
   window.addEventListener('resize', () => {
@@ -1879,6 +1972,26 @@ function buildMap() {
     // Links are natively draggable: without this, a drag-to-scroll
     // turns into a link drag after the first move and swallows the rest.
     a.setAttribute('draggable', 'false');
+    // Tap opens the reader in the fullscreen overlay (owner,
+    // 2026-12-04) instead of navigating away — the tap is the
+    // gesture that enters fullscreen. A drag-to-scroll that ends on
+    // a station must not open it, so clicks that moved are ignored.
+    // (Keyboard Enter fires click with 0,0 coordinates, so it is
+    // never treated as a drag.)
+    let downX = 0, downY = 0, downMoved = false;
+    a.addEventListener('pointerdown', function (e) {
+      downX = e.clientX; downY = e.clientY; downMoved = false;
+    });
+    a.addEventListener('pointermove', function (e) {
+      if (Math.abs(e.clientX - downX) > 8 || Math.abs(e.clientY - downY) > 8) downMoved = true;
+    });
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      const wasDrag = downMoved && (e.clientX !== 0 || e.clientY !== 0);
+      downMoved = false;
+      if (wasDrag) return;
+      openReader(a.href);
+    });
     a.style.left = pts[i].x.toFixed(1) + 'px';
     a.style.top = pts[i].y.toFixed(1) + 'px';
     a.setAttribute('aria-label', 'Story ' + story.id + ': ' + story.title);

@@ -31,11 +31,29 @@
 
   // ---------- state ----------
   var LS_VERSION_KEY = 'biblekids.storyVersion'; // shared with Story 1
+  // Overlay mode (owner, 2026-12-04): the map opens this reader in a
+  // fullscreen iframe and sets this flag just before; the level is
+  // already chosen there, so the title page is skipped and "Back"
+  // closes the overlay instead of navigating. A direct visit has no
+  // flag (and no parent frame), so it keeps the old behaviour.
+  var IS_OVERLAY = false;
+  try {
+    IS_OVERLAY = window.self !== window.top && sessionStorage.getItem('biblekids.overlay') === '1';
+  } catch (e) {}
+  function closeToMap() {
+    if (IS_OVERLAY && window.parent) {
+      // Same-origin iframe we created; file:// has an opaque origin,
+      // so '*' is the only target that works everywhere here.
+      window.parent.postMessage({ type: 'bible-close-reader' }, '*');
+    } else {
+      window.location.href = '../biblestory.php';
+    }
+  }
   var LS_TEXT_KEY = 'biblekids.storyTextOn';
   var LS_AUDIO_KEY = 'biblekids.storyAudioOn'; // shared across stories 2-39
   var LS_QUIZ_KEY = 'biblekids.quizstars.' + storyId; // JSON: {answered:[i], stars:n}
   var state = {
-    version: localStorage.getItem(LS_VERSION_KEY) || 'young',
+    version: localStorage.getItem(LS_VERSION_KEY) || 'old', // default Upper (owner, 2026-12-04)
     textOn: localStorage.getItem(LS_TEXT_KEY) !== 'off',
     audioOn: localStorage.getItem(LS_AUDIO_KEY) !== 'off',
     currentPage: 0, // 0 = title, 1..N = paragraphs, N+1 = end
@@ -557,10 +575,10 @@
         '<p class="version-prompt">Choose your version</p>' +
         '<div class="version-choice">' +
           '<button id="version-young-btn" class="version-btn' + (state.version === 'young' ? ' selected' : '') + '">' +
-            '<span class="version-btn-title">🧒 Younger Kids</span>' +
+            '<span class="version-btn-title">🧒 Lower</span>' +
             '<span class="version-btn-sub">Ages 4–7 · Short and simple</span></button>' +
           '<button id="version-old-btn" class="version-btn' + (state.version === 'old' ? ' selected' : '') + '">' +
-            '<span class="version-btn-title">🧑 Older Kids</span>' +
+            '<span class="version-btn-title">🧑 Upper</span>' +
             '<span class="version-btn-sub">Ages 8–12 · More detail</span></button>' +
         '</div>' +
         '<p class="audio-note">🎧 Tap 🔊 Hear on a story page to listen.</p>' +
@@ -588,9 +606,7 @@
         '</div>';
       document.getElementById('play-again-btn').addEventListener('click', function () { goToPage(0); });
       document.getElementById('quiz-again-btn').addEventListener('click', openQuiz);
-      document.getElementById('back-stories-btn').addEventListener('click', function () {
-        window.location.href = '../biblestory.php';
-      });
+      document.getElementById('back-stories-btn').addEventListener('click', closeToMap);
     } else {
       // STORY page: one paragraph, split into sentence spans; only the
       // first sentence shows until the narration (or a tap) advances it.
@@ -723,7 +739,23 @@
   function init() {
     cacheEls();
     updateStarDisplay();
-    renderPage(0);
+    // Overlay mode: the level is already chosen on the map, so start
+    // on the first story page instead of the title page.
+    if (IS_OVERLAY) {
+      state.currentPage = 1;
+      renderPage(1);
+    } else {
+      renderPage(0);
+    }
+    // In the overlay the header Home link must close the reader
+    // instead of loading the map inside the iframe.
+    if (IS_OVERLAY) {
+      var homeLink = document.querySelector('.home-btn');
+      if (homeLink) homeLink.addEventListener('click', function (e) {
+        e.preventDefault();
+        closeToMap();
+      });
+    }
     els.prevBtn.addEventListener('click', goPrev);
     els.nextBtn.addEventListener('click', goNext);
     els.quizBtn.addEventListener('click', openQuiz);
