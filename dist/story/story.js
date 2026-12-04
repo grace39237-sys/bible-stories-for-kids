@@ -202,7 +202,7 @@
   }
   function setHearBtnLabel() {
     if (!els.hearBtn) return;
-    els.hearBtn.textContent = state.narrationPlaying ? '⏸' : '🔊';
+    els.hearBtn.textContent = state.narrationPlaying ? '⏸' : '▶️';
     els.hearBtn.setAttribute('aria-pressed', String(state.narrationPlaying));
     els.hearBtn.setAttribute('aria-label',
       state.narrationPlaying ? 'Stop the narration' : 'Hear the story');
@@ -582,7 +582,7 @@
             '<span class="version-btn-title">🧑 Upper</span>' +
             '<span class="version-btn-sub">Ages 8–12 · More detail</span></button>' +
         '</div>' +
-        '<p class="audio-note">🎧 Tap 🔊 Hear on a story page to listen.</p>' +
+        '<p class="audio-note">🎧 Tap ▶️ on a story page to hear it read aloud.</p>' +
         '<p class="story-nav-links">' +
           (prevId ? '<a href="story.html?id=' + prevId + '">← Previous story</a>' : '') +
           (prevId && nextId ? ' · ' : '') +
