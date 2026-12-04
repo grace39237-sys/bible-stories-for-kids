@@ -219,8 +219,10 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   Also `.icon-btn[hidden]` now really hides. Version 20261109-41.
 
 - 2026-12-04 (v42): Stories 2–39 showed two identical 🔊 buttons at the top
-  (master sound on/off + narration play). The narration button is now ▶️
-  (⏸ while playing); 🔊/🔇 stays the master sound switch. Version 20261109-42.
+  (master sound on/off + a separate narration button). Like Story 1, the
+  separate narration button is removed: each page is narrated automatically
+  and 🔊/🔇 is the only audio button (turning it back on replays the
+  page). Version 20261109-42.
 
 ## Open questions / TODO
 

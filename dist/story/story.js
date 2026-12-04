@@ -582,7 +582,7 @@
             '<span class="version-btn-title">🧑 Upper</span>' +
             '<span class="version-btn-sub">Ages 8–12 · More detail</span></button>' +
         '</div>' +
-        '<p class="audio-note">🎧 Tap ▶️ on a story page to hear it read aloud.</p>' +
+        '<p class="audio-note">🎧 Each page is read aloud automatically. Tap 🔊 to turn the sound off.</p>' +
         '<p class="story-nav-links">' +
           (prevId ? '<a href="story.html?id=' + prevId + '">← Previous story</a>' : '') +
           (prevId && nextId ? ' · ' : '') +
