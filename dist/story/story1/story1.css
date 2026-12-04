@@ -660,3 +660,45 @@
   font-weight: 600;
   color: #6B5847;
 }
+
+/* Overlay (map -> reader in an iframe, 2026-12-04): fullscreen is requested
+   on the PARENT page, so inside the iframe `:fullscreen` never matches and
+   the fullscreen layout above was skipped (big header with Home/Fullscreen
+   buttons, scene not filling the screen, huge Prev/Next). `body.in-overlay`
+   (set by story.js / story1.js) applies the same layout to the iframe.
+   The map's own round ✕ (top-right) closes the overlay, so this page's
+   header and ✕ are hidden and the toggles are shifted left to clear it. */
+body.in-overlay {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  margin: 0;
+  background: #000;
+}
+body.in-overlay main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+body.in-overlay .stage {
+  flex: 1;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: auto;
+  min-height: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+body.in-overlay .app-header,
+body.in-overlay .fullscreen-exit-btn { display: none; }
+body.in-overlay .stage-toggles { right: 64px; }
+body.in-overlay .stage-stars { top: 62px; }
+body.in-overlay .page-nav {
+  flex-shrink: 0;
+  margin: 6px 0 calc(8px + env(safe-area-inset-bottom));
+  gap: 8px;
+  padding: 0 8px;
+}
+body.in-overlay .page-nav { flex-wrap: wrap; }
+body.in-overlay .page-nav .nav-btn { flex: 1 1 0; min-width: 0; background: rgba(74, 144, 217, 0.95); padding: 10px 14px; font-size: 1rem; }
+body.in-overlay .progress-dots { margin-top: 2px; }
+/* the second 🔊 ("hear") button has the hidden attribute, but .icon-btn's
+   display rule overrides it; keep hidden buttons hidden (one audio button). */
+.icon-btn[hidden] { display: none; }

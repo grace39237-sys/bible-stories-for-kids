@@ -40,6 +40,7 @@
   try {
     IS_OVERLAY = window.self !== window.top && sessionStorage.getItem('biblekids.overlay') === '1';
   } catch (e) {}
+  if (IS_OVERLAY) document.body.classList.add('in-overlay');
   function closeToMap() {
     if (IS_OVERLAY && window.parent) {
       // Same-origin iframe we created; file:// has an opaque origin,

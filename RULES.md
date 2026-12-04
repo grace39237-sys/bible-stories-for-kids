@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-39** (2026-12-04).
+   Current version: **20261109-41** (2026-12-04).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -207,6 +207,16 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   view, stays fixed while scrolling, click goes to word.totalh.net
   (WordWords home, quiz cards visible); map still works (39 stations,
   station 28 opens).
+
+- 2026-12-04 Claude (owner request): story reader overlay layout. In the
+  map's iframe overlay, fullscreen is requested on the PARENT page, so
+  the reader's `:fullscreen` CSS never matched and the reader showed its
+  normal header (Home / Fullscreen buttons stacked on phones), a small
+  stage and huge Prev/Next. story.js and story1.js now add
+  `body.in-overlay`, and story1.css gives it the same layout as
+  `:fullscreen` (header hidden, stage fills the screen, Prev/Next side by
+  side, toggles clear the map's ✕, stars moved below the toggle row).
+  Also `.icon-btn[hidden]` now really hides. Version 20261109-41.
 
 ## Open questions / TODO
 
