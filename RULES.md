@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-37** (2026-11-27).
+   Current version: **20261109-39** (2026-12-04).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -100,12 +100,27 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
 
 ## Two-version stories (lower / upper grade)
 - Each story has 2 versions: younger kids (simpler, ages 4–7, "KG") and
-  older kids (more detail, ages 8–12, "elementary").
-- The story page shows the version choice INSTEAD of "Start the Story".
-  Tapping Younger Kids / Older Kids starts that version immediately.
-  The two buttons appear EVERY time the story title page opens; the saved
-  choice (localStorage `biblekids.storyVersion`) only marks the previously
-  chosen button as selected, it does not skip the choice screen.
+  older kids (more detail, ages 8–12, "elementary"). The buttons are
+  labelled **Lower** / **Upper** (owner, 2026-12-04).
+- **Level switch on the map** (owner, 2026-12-04): the start screen has
+  Lower / Upper buttons next to Home. **Default is Upper.** The choice
+  is stored in localStorage `biblekids.storyVersion` ('young' = Lower,
+  'old' = Upper); the selected button is filled blue, the other stays
+  cream with a blue outline.
+- **Story tap opens fullscreen at once** (owner, 2026-12-04): a station
+  tap loads the reader in a fullscreen iframe overlay on the map page
+  (`#reader-overlay`, `dist/js/app.js` openReader/closeReader) — the
+  tap is the gesture that enters fullscreen, and fullscreen cannot
+  survive a navigation, so the reader is NOT navigated to. The map
+  sets sessionStorage `biblekids.overlay` = '1' before loading the
+  iframe; the reader skips its title page and starts on the first
+  story page. "Back to Stories" and the reader's Home link post
+  `bible-close-reader` to the parent instead of navigating, and
+  leaving fullscreen (Esc / reader exit button) closes the overlay.
+- A **direct visit** to a reader (no overlay flag) keeps the old
+  behaviour: the title page shows the version choice every time, and
+  the saved choice only marks the previously chosen button. Tapping
+  Lower / Upper there starts that version in fullscreen.
 - **Data contract (Story 1, dist/story/story1/story1.js):** each scene page
   has `sentences` (younger / KG text — the existing narration clips match
   it) and optionally `sentencesOld` (older / elementary text). The reader
