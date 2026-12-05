@@ -702,3 +702,28 @@ body.in-overlay .progress-dots { margin-top: 2px; }
 /* the second 🔊 ("hear") button has the hidden attribute, but .icon-btn's
    display rule overrides it; keep hidden buttons hidden (one audio button). */
 .icon-btn[hidden] { display: none; }
+
+/* ===== Stage frame (v43) — see story/stage-frame.js =====
+   Only active when the stage is much taller/wider than the painting
+   (phones). Desktop-shaped stages never get `.framed`. */
+.stage-bgfill { display: none; }
+.stage.framed .stage-bgfill {
+  display: block;
+  position: absolute;
+  inset: -24px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(20px) brightness(0.92) saturate(1.1);
+}
+.stage.framed .stage-bg,
+.stage.framed .stage-cutouts,
+.stage.framed .stage-layers {
+  inset: auto;
+  top: var(--ft);
+  left: 50%;
+  width: var(--fw);
+  height: var(--fh);
+  margin-left: calc(var(--fw) / -2);
+}
+.stage.framed .stage-bg { box-shadow: 0 6px 22px rgba(0, 0, 0, 0.28); }
+.stage-layers .collect-star { pointer-events: auto; }

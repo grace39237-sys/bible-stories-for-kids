@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bible Stories for Kids</title>
-  <link rel="stylesheet" href="../css/style.css?v=20261109-42">
-  <link rel="stylesheet" href="story1/story1.css?v=20261109-42">
-  <link rel="stylesheet" href="story.css?v=20261109-42">
+  <link rel="stylesheet" href="../css/style.css?v=20261109-43">
+  <link rel="stylesheet" href="story1/story1.css?v=20261109-43">
+  <link rel="stylesheet" href="story.css?v=20261109-43">
 </head>
 <body>
   <header class="app-header">
@@ -21,7 +21,7 @@
   <button id="fullscreen-exit-btn" class="fullscreen-exit-btn" aria-label="Exit fullscreen">✕</button>
 
   <main>
-    <div id="stage" class="stage" role="img" aria-label="Story scene">
+    <div id="stage" class="stage" data-ar="1.5" role="img" aria-label="Story scene">
       <div class="stage-bg cover-art"></div>
       <!-- Floating stars + quiz button: they ride on the scene so they
            stay visible in fullscreen too (the header is hidden there). -->
@@ -56,7 +56,8 @@
 
   <div id="selftest" class="selftest" hidden></div>
 
-  <script src="stories-data.js?v=20261109-42"></script>
-  <script src="story.js?v=20261109-42"></script>
+  <script src="stories-data.js?v=20261109-43"></script>
+  <script src="story.js?v=20261109-43"></script>
+  <script src="stage-frame.js?v=20261109-43"></script>
 </body>
 </html>

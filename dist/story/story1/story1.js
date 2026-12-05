@@ -1056,7 +1056,7 @@ function showWakeBubbles() {
       bubble.textContent = 'Good morning!';
       el.parentNode.appendChild(bubble);
       const rect = el.getBoundingClientRect();
-      const stageRect = els.stage.getBoundingClientRect();
+      const stageRect = el.parentNode.getBoundingClientRect();
       bubble.style.left = (rect.left - stageRect.left + rect.width / 2) + 'px';
       bubble.style.top = (rect.top - stageRect.top) + 'px';
       setTimeout(() => bubble.remove(), 2000);
@@ -1076,7 +1076,7 @@ function avoidToggleOverlap(star) {
   const s = star.getBoundingClientRect();
   const overlap = s.left < t.right && s.right > t.left && s.top < t.bottom && s.bottom > t.top;
   if (overlap) {
-    const stageTop = els.stage.getBoundingClientRect().top;
+    const stageTop = star.parentNode.getBoundingClientRect().top;
     star.style.top = (t.bottom - stageTop + 8) + 'px';
     star.style.bottom = '';
   }
@@ -1149,7 +1149,7 @@ function renderPage(pageIdx) {
       e.stopPropagation();
       collectStar(pageIdx, star);
     });
-    els.stage.appendChild(star);
+    (els.stageLayers || els.stage).appendChild(star);
     avoidToggleOverlap(star);
   }
   

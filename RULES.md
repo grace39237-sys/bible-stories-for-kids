@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-42** (2026-12-04).
+   Current version: **20261109-43** (2026-12-04).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -223,6 +223,17 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   separate narration button is removed: each page is narrated automatically
   and 🔊/🔇 is the only audio button (turning it back on replays the
   page). Version 20261109-42.
+
+- 2026-12-05 (v43): Stage frame. On phones (upright or sideways) the painting
+  was cropped by `background-size: cover` while the characters were placed in
+  % of the stage, so characters floated off the ground (e.g. Noah's lions in
+  the air). `story/stage-frame.js` now adds `.framed` to `.stage` whenever the
+  stage ratio is more than 30% away from the painting's ratio (3:2 for stories
+  2–39, 16:9 for Story 1): the painting, `.stage-cutouts` and `.stage-layers`
+  share one frame with the painting's ratio, and the leftover space shows a
+  blurred copy of the painting (`.stage-bgfill`). Desktop-shaped stages never
+  get `.framed`, so PCs look exactly as before. Story 1's collectible star
+  now lives inside `.stage-layers` so it stays in the frame. Version 20261109-43.
 
 ## Open questions / TODO
 

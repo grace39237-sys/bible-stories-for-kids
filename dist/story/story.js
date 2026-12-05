@@ -484,7 +484,7 @@
   function makeCutoutDraggable(wrap) {
     var drag = null;
     wrap.addEventListener('pointerdown', function (e) {
-      var stageRect = els.stage.getBoundingClientRect();
+      var stageRect = els.cutouts.getBoundingClientRect();
       var r = wrap.getBoundingClientRect();
       drag = {
         startX: e.clientX, startY: e.clientY,
@@ -506,7 +506,7 @@
         drag.moved = true;
         wrap.classList.add('dragging');
       }
-      var stageRect = els.stage.getBoundingClientRect();
+      var stageRect = els.cutouts.getBoundingClientRect();
       var cx = drag.startCx + dx;
       var cy = drag.startCy + dy;
       // Keep the whole cutout inside the stage (clamp by its centre).
