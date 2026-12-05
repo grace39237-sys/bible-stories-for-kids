@@ -164,6 +164,35 @@
     spans.forEach(function (el) {
       el.classList.toggle('active', parseInt(el.dataset.i, 10) === state.sentenceIdx);
     });
+    reactToSentence(spans[state.sentenceIdx] ? spans[state.sentenceIdx].textContent : '');
+  }
+  // Scene motion (scene-motion.js): the characters named in the sentence
+  // that is now shown react once; rain falls while the sentence is about
+  // rain. Runs once per (page, sentence).
+  var reactKey = '', reactTimer = null;
+  function reactToSentence(text) {
+    var key = state.currentPage + ':' + state.sentenceIdx;
+    if (key === reactKey || !window.SceneMotion || !els.cutouts) return;
+    reactKey = key;
+    clearTimeout(reactTimer);
+    // short delay: on a page change the new cutouts are still being drawn
+    reactTimer = setTimeout(function () {
+      if (!els.cutouts) return;
+      var rain = els.cutouts.querySelector('.rain-fx');
+      if (rain) rain.classList.toggle('on', window.SceneMotion.wantsRain(text));
+      var items = [];
+      els.cutouts.querySelectorAll('.cutout').forEach(function (w) { if (w._sm) items.push(w._sm); });
+      window.SceneMotion.mentioned(text, items).forEach(function (it, n) {
+        setTimeout(function () {
+          var img = it.img; if (!img || !img.isConnected || img.className.indexOf('tap-') >= 0) return;
+          var cls = window.SceneMotion.reaction(it.meta, it.c.action);
+          img.classList.remove('react-nod', 'react-hop', 'react-flap');
+          void img.offsetWidth; // restart the animation
+          img.classList.add(cls);
+          setTimeout(function () { img.classList.remove(cls); }, 1000);
+        }, n * 180);
+      });
+    }, 320);
   }
   function updateSentenceFromAudio() {
     var audio = state.narrationAudio;
@@ -463,6 +492,15 @@
       img.alt = '';
       img.draggable = false;
       wrap.appendChild(img);
+      if (window.SceneMotion) {
+        var meta = window.SceneMotion.describe(c);
+        if (meta.idle) {
+          img.classList.add('idle-' + meta.idle);
+          // desynchronise the loops so a group does not move in lockstep
+          img.style.animationDelay = (-(Math.random() * 4)).toFixed(2) + 's';
+        }
+        wrap._sm = { c: c, img: img, meta: meta };
+      }
       wrap.addEventListener('click', function (e) {
         e.stopPropagation();
         if (wrap.dataset.justDragged === '1') {
@@ -474,6 +512,10 @@
       makeCutoutDraggable(wrap);
       els.cutouts.appendChild(wrap);
     });
+    var rainFx = document.createElement('div');
+    rainFx.className = 'rain-fx';
+    els.cutouts.insertBefore(rainFx, els.cutouts.firstChild);
+    reactKey = ''; // a new page: let its first sentence react again
   }
   function handleCutoutTap(cutout, img) {
     var a = TAP_ACTIONS[cutout.action] || TAP_ACTIONS.wave;

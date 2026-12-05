@@ -60,7 +60,7 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
    - dist/sw.js: `CACHE_NAME`
    - dist/story/story1.html, dist/story/story.html: `?v=` literals
    - build.js templates (sw + storyHtml)
-   Current version: **20261109-43** (2026-12-04).
+   Current version: **20261109-44** (2026-12-04).
 3. **Relative URLs in a JS file resolve against the HTML document that loads
    it, NOT the script's own folder.** (2026-11-09: story1.js used
    `../../assets/...` and every Story 1 image 404'd. The document is
@@ -234,6 +234,14 @@ This file lives at the repo root, NOT in dist/, so it is never deployed.
   blurred copy of the painting (`.stage-bgfill`). Desktop-shaped stages never
   get `.framed`, so PCs look exactly as before. Story 1's collectible star
   now lives inside `.stage-layers` so it stays in the frame. Version 20261109-43.
+
+- 2026-12-05 (v44): Scene motion for stories 2–39 (`story/scene-motion.js`,
+  styles in `story.css`). Idle loops per character (breathe / flutter / swim /
+  flicker / glow / sway / float, picked from the cutout file name + action),
+  a one-time reaction of the characters named in the sentence now shown
+  (max 3, via `reactToSentence` in `story.js`), and a rain layer while the
+  sentence is about rain or a storm. Tap animations still win while playing.
+  Off under `prefers-reduced-motion`. Guide: `SCENE_GUIDE.md` §4. Version 20261109-44.
 
 ## Open questions / TODO
 

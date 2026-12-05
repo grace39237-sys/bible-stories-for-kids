@@ -101,6 +101,50 @@
   filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.35));
   cursor: grabbing;
 }
+/* ---- Scene motion (v44): quiet idle loops, see story/scene-motion.js ----
+   Amplitudes are tiny on purpose. The tap rules below come later, so a tap
+   still wins while it plays and the idle loop resumes afterwards. */
+.cutout img { transform-origin: 50% 100%; }
+.cutout img.idle-breathe      { animation: idle-breathe 4.2s ease-in-out infinite; }
+.cutout img.idle-breathe-slow { animation: idle-breathe 6s ease-in-out infinite; }
+.cutout img.idle-flutter      { animation: idle-flutter 2.6s ease-in-out infinite; transform-origin: 50% 50%; }
+.cutout img.idle-swim         { animation: idle-swim 5s ease-in-out infinite; transform-origin: 50% 50%; }
+.cutout img.idle-flicker      { animation: idle-flicker 1.3s ease-in-out infinite; transform-origin: 50% 90%; }
+.cutout img.idle-glow         { animation: idle-glow 3.2s ease-in-out infinite; transform-origin: 50% 50%; }
+.cutout img.idle-sway         { animation: idle-sway 3.4s ease-in-out infinite; }
+.cutout img.idle-float        { animation: idle-float 4.6s ease-in-out infinite; transform-origin: 50% 50%; }
+@keyframes idle-breathe { 0%,100% { transform: scale(1, 1); } 50% { transform: scale(1.012, 1.022); } }
+@keyframes idle-flutter { 0%,100% { transform: translate(0, 0) rotate(0deg); } 25% { transform: translate(1.5%, -4%) rotate(-3deg); } 60% { transform: translate(-1.5%, 2%) rotate(3deg); } }
+@keyframes idle-swim    { 0%,100% { transform: translate(0, 0) rotate(0deg); } 50% { transform: translate(6%, -3%) rotate(-3deg); } }
+@keyframes idle-flicker { 0%,100% { transform: scale(1, 1); opacity: 1; } 30% { transform: scale(0.97, 1.05); opacity: 0.92; } 65% { transform: scale(1.02, 0.97); opacity: 1; } }
+@keyframes idle-glow    { 0%,100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.06); opacity: 1; } }
+@keyframes idle-sway    { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes idle-float   { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3.5%); } }
+
+/* A character the current sentence is about reacts once (gentle). */
+.cutout img.react-nod  { animation: react-nod 0.9s ease-in-out; }
+.cutout img.react-hop  { animation: react-hop 0.7s ease-out; }
+.cutout img.react-flap { animation: react-flap 0.8s ease-in-out; transform-origin: 50% 50%; }
+@keyframes react-nod  { 0%,100% { transform: translateY(0) scale(1); } 35% { transform: translateY(-2.5%) scale(1.045); } 65% { transform: translateY(0) scale(1.02) rotate(-1.5deg); } }
+@keyframes react-hop  { 0%,100% { transform: translateY(0); } 40% { transform: translateY(-9%) scale(1.03); } 70% { transform: translateY(0) scale(1, 0.97); } }
+@keyframes react-flap { 0%,100% { transform: translate(0,0) rotate(0); } 30% { transform: translate(2%, -9%) rotate(-6deg); } 65% { transform: translate(-2%, -4%) rotate(5deg); } }
+
+/* Rain while the sentence is about rain or a storm. */
+.rain-fx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 4; opacity: 0; transition: opacity 0.8s ease; }
+.rain-fx.on { opacity: 1; }
+.rain-fx::before, .rain-fx::after {
+  content: ''; position: absolute; inset: -20% 0;
+  background-image: repeating-linear-gradient(105deg, rgba(255,255,255,0) 0 14px, rgba(255,255,255,0.5) 14px 15px, rgba(255,255,255,0) 15px 34px);
+  background-size: 46px 100%;
+  animation: rain-fall 0.55s linear infinite;
+  opacity: 0.55;
+}
+.rain-fx::after { background-size: 31px 100%; animation-duration: 0.8s; opacity: 0.35; }
+@keyframes rain-fall { from { transform: translateY(-8%); } to { transform: translateY(8%); } }
+@media (prefers-reduced-motion: reduce) {
+  .cutout img[class*="idle-"], .cutout img[class*="react-"], .rain-fx::before, .rain-fx::after { animation: none !important; }
+}
+
 /* Tap animations reuse Story 1's keyframes (story1.css). */
 .cutout img.tap-wave { animation: tap-wave 0.6s ease; }
 .cutout img.tap-trumpet { animation: tap-trumpet 0.6s ease; }
